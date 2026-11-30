@@ -1,0 +1,718 @@
+{
+ "bluedoc_history": 1,
+ "created": "1.3.3-beta67",
+ "revs": [
+  {
+   "rev": "1",
+   "date": "2026-11-30",
+   "built": "2026-11-30T11:36:38+00:00",
+   "head": {
+    "id": "site",
+    "title": "horizonloop.com: brand sheet and pages",
+    "subtitle": "The brand sheet and the four first-version pages, with the live WebGL black hole and the scroll that falls through it.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Design",
+     "type": "design",
+     "rev": "1",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "hi-fi · live WebGL",
+      "kind": "info"
+     }
+    ],
+    "tldr": "Six hi-fi screens from your picks: a brand sheet, Home on desktop and phone, Work, Products and Contact. Scroll inside the Home frames to watch the camera fall into the hole, cross the horizon and meet it again at the end. Pick a hero line and the Work scope, then approve or send changes.",
+    "emoji": "🕳️"
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and make the first screen unforgettable.",
+     "blocks": [
+      "61cbb2e13c648e5e",
+      "ade9526248a4eb5c"
+     ]
+    },
+    {
+     "id": "screens",
+     "title": "Screens",
+     "lead": "Six screens: four desktop pages at 1440 px, Home on a phone, and the brand sheet. Home scrolls inside its frame; the others are full length.",
+     "blocks": [
+      "43c8d80109c3b476"
+     ]
+    }
+   ],
+   "screens": {
+    "home": "f39b32855d7b9786",
+    "home-mobile": "8e22d80de5009c96",
+    "contact": "b4ca8ab015360227",
+    "work": "0587f0e328edd1b3",
+    "products": "1c7515422ff9c4b5",
+    "brand": "fa92bbf8c4ec89bb"
+   },
+   "links": [
+    {
+     "from": "home",
+     "el": "nav-work",
+     "to": "work",
+     "kind": "push",
+     "label": "Open Work"
+    },
+    {
+     "from": "home",
+     "el": "nav-products",
+     "to": "products",
+     "kind": "push",
+     "label": "Open Products"
+    },
+    {
+     "from": "home",
+     "el": "nav-contact",
+     "to": "contact",
+     "kind": "push",
+     "label": "Open Contact"
+    },
+    {
+     "from": "home",
+     "el": "nav-cta",
+     "to": "contact",
+     "kind": "push",
+     "label": "Start a project"
+    },
+    {
+     "from": "home",
+     "el": "hero-secondary",
+     "to": "contact",
+     "kind": "push",
+     "label": "Start a project"
+    },
+    {
+     "from": "home",
+     "el": "work-all",
+     "to": "work",
+     "kind": "push",
+     "label": "All work"
+    },
+    {
+     "from": "home",
+     "el": "close-email",
+     "to": "contact",
+     "kind": "push",
+     "label": "Email"
+    },
+    {
+     "from": "home",
+     "el": "close-cal",
+     "to": "contact",
+     "kind": "push",
+     "label": "Book a call"
+    },
+    {
+     "from": "contact",
+     "el": "nav-home",
+     "to": "home",
+     "kind": "push",
+     "label": "Home"
+    },
+    {
+     "from": "contact",
+     "el": "nav-work",
+     "to": "work",
+     "kind": "push",
+     "label": "Open Work"
+    },
+    {
+     "from": "contact",
+     "el": "nav-products",
+     "to": "products",
+     "kind": "push",
+     "label": "Open Products"
+    },
+    {
+     "from": "work",
+     "el": "nav-home",
+     "to": "home",
+     "kind": "push",
+     "label": "Home"
+    },
+    {
+     "from": "work",
+     "el": "nav-products",
+     "to": "products",
+     "kind": "push",
+     "label": "Open Products"
+    },
+    {
+     "from": "work",
+     "el": "nav-contact",
+     "to": "contact",
+     "kind": "push",
+     "label": "Open Contact"
+    },
+    {
+     "from": "work",
+     "el": "nav-cta",
+     "to": "contact",
+     "kind": "push",
+     "label": "Start a project"
+    },
+    {
+     "from": "work",
+     "el": "yours-cta",
+     "to": "contact",
+     "kind": "push",
+     "label": "Start a project"
+    },
+    {
+     "from": "products",
+     "el": "nav-home",
+     "to": "home",
+     "kind": "push",
+     "label": "Home"
+    },
+    {
+     "from": "products",
+     "el": "nav-work",
+     "to": "work",
+     "kind": "push",
+     "label": "Open Work"
+    },
+    {
+     "from": "products",
+     "el": "nav-contact",
+     "to": "contact",
+     "kind": "push",
+     "label": "Open Contact"
+    },
+    {
+     "from": "products",
+     "el": "nav-cta",
+     "to": "contact",
+     "kind": "push",
+     "label": "Start a project"
+    }
+   ]
+  },
+  {
+   "rev": "2",
+   "date": "2026-11-30",
+   "built": "2026-11-30T11:45:33+00:00",
+   "head": {
+    "id": "site",
+    "title": "horizonloop.com: brand sheet and pages",
+    "subtitle": "The brand sheet and the four first-version pages, with the live WebGL black hole and the scroll that falls through it.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Design",
+     "type": "design",
+     "rev": "2",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "hi-fi · live WebGL",
+      "kind": "info"
+     }
+    ],
+    "tldr": "Six hi-fi screens from your picks: a brand sheet, Home on desktop and phone, Work, Products and Contact. Scroll inside the Home frames to watch the camera fall into the hole, cross the horizon and meet it again at the end. Pick a hero line and the Work scope, then approve or send changes.",
+    "emoji": "🕳️",
+    "changes": [
+     "Logo: the original 2024 lockup everywhere (mark + stencil wordmark), never retyped in Geist.",
+     "home: nav and footer use the original lockup.",
+     "home-mobile: nav and footer use the original lockup.",
+     "work: nav and footer use the original lockup.",
+     "products: nav and footer use the original lockup.",
+     "contact: nav and footer use the original lockup.",
+     "Lockups sized to fit their panels."
+    ],
+    "resolves": [
+     "cmx378x81nzjl"
+    ],
+    "threads": {
+     "cmx378x81nzjl": [
+      {
+       "rev": "2",
+       "md": "Done: every logo is now the original 2024 lockup, the mark and the stencil wordmark from the brand book's Horizontal Logo page, as vector. It sits in the nav, the footer and the brand sheet; nothing retypes the name in Geist."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and make the first screen unforgettable.",
+     "blocks": [
+      "40df59a92574a780",
+      "b0c47adbad7dda79"
+     ]
+    },
+    {
+     "id": "screens",
+     "title": "Screens",
+     "lead": "Six screens: four desktop pages at 1440 px, Home on a phone, and the brand sheet. Home scrolls inside its frame; the others are full length.",
+     "blocks": [
+      "43c8d80109c3b476"
+     ]
+    }
+   ],
+   "screens": {
+    "home": "f39b32855d7b9786",
+    "home-mobile": "910f40eda6c5e7bb",
+    "contact": "b4ca8ab015360227",
+    "work": "0587f0e328edd1b3",
+    "products": "1c7515422ff9c4b5",
+    "brand": "9aa8452da468ec9c"
+   },
+   "links": [
+    {
+     "from": "home",
+     "el": "nav-work",
+     "to": "work",
+     "kind": "push",
+     "label": "Open Work"
+    },
+    {
+     "from": "home",
+     "el": "nav-products",
+     "to": "products",
+     "kind": "push",
+     "label": "Open Products"
+    },
+    {
+     "from": "home",
+     "el": "nav-contact",
+     "to": "contact",
+     "kind": "push",
+     "label": "Open Contact"
+    },
+    {
+     "from": "home",
+     "el": "nav-cta",
+     "to": "contact",
+     "kind": "push",
+     "label": "Start a project"
+    },
+    {
+     "from": "home",
+     "el": "hero-secondary",
+     "to": "contact",
+     "kind": "push",
+     "label": "Start a project"
+    },
+    {
+     "from": "home",
+     "el": "work-all",
+     "to": "work",
+     "kind": "push",
+     "label": "All work"
+    },
+    {
+     "from": "home",
+     "el": "close-email",
+     "to": "contact",
+     "kind": "push",
+     "label": "Email"
+    },
+    {
+     "from": "home",
+     "el": "close-cal",
+     "to": "contact",
+     "kind": "push",
+     "label": "Book a call"
+    },
+    {
+     "from": "contact",
+     "el": "nav-home",
+     "to": "home",
+     "kind": "push",
+     "label": "Home"
+    },
+    {
+     "from": "contact",
+     "el": "nav-work",
+     "to": "work",
+     "kind": "push",
+     "label": "Open Work"
+    },
+    {
+     "from": "contact",
+     "el": "nav-products",
+     "to": "products",
+     "kind": "push",
+     "label": "Open Products"
+    },
+    {
+     "from": "work",
+     "el": "nav-home",
+     "to": "home",
+     "kind": "push",
+     "label": "Home"
+    },
+    {
+     "from": "work",
+     "el": "nav-products",
+     "to": "products",
+     "kind": "push",
+     "label": "Open Products"
+    },
+    {
+     "from": "work",
+     "el": "nav-contact",
+     "to": "contact",
+     "kind": "push",
+     "label": "Open Contact"
+    },
+    {
+     "from": "work",
+     "el": "nav-cta",
+     "to": "contact",
+     "kind": "push",
+     "label": "Start a project"
+    },
+    {
+     "from": "work",
+     "el": "yours-cta",
+     "to": "contact",
+     "kind": "push",
+     "label": "Start a project"
+    },
+    {
+     "from": "products",
+     "el": "nav-home",
+     "to": "home",
+     "kind": "push",
+     "label": "Home"
+    },
+    {
+     "from": "products",
+     "el": "nav-work",
+     "to": "work",
+     "kind": "push",
+     "label": "Open Work"
+    },
+    {
+     "from": "products",
+     "el": "nav-contact",
+     "to": "contact",
+     "kind": "push",
+     "label": "Open Contact"
+    },
+    {
+     "from": "products",
+     "el": "nav-cta",
+     "to": "contact",
+     "kind": "push",
+     "label": "Start a project"
+    }
+   ]
+  }
+ ],
+ "blocks": {
+  "ade9526248a4eb5c": {
+   "type": "checklist",
+   "id": "brief",
+   "title": "Picks",
+   "numbered": false,
+   "items": [
+    {
+     "id": "framework",
+     "text": "Which framework do the screens use?",
+     "sub": "Recommend the site's own CSS: these files become the real site's stylesheet and renderer.",
+     "recommend": "hl",
+     "choices": [
+      {
+       "id": "hl",
+       "label": "HorizonLoop site CSS",
+       "md": "`hl.css`, `hl-blackhole.js` and `hl-site.js` beside the screens: Geist, the space tokens and the WebGL hole. The screens look like the finished site, and the build reuses the files."
+      },
+      {
+       "id": "horizon",
+       "label": "HorizonUI kit",
+       "md": "The @horizonloop/ui components bluedoc ships. Buttons and cards would match HorizonUI exactly, but its Inter and IDE density fight a cinematic marketing page."
+      }
+     ],
+     "detail": "The screens load the three files declared on the board; fonts are Geist from horizon-native, OFL licensed."
+    },
+    {
+     "id": "theme",
+     "text": "Which theme?",
+     "sub": "You picked Violet, white-hot core on the board; Aurora is here to compare.",
+     "recommend": "violet",
+     "choices": [
+      {
+       "id": "violet",
+       "label": "Violet, white-hot core",
+       "md": "The mark's violet into periwinkle, burning white at the disk's inner edge. Your pick."
+      },
+      {
+       "id": "aurora",
+       "label": "HorizonUI aurora",
+       "md": "Indigo to violet to lilac, HorizonUI's hues 275 to 305. The disk, buttons and glows re-colour; the dust ring keeps its colours."
+      }
+     ],
+     "choice": "violet"
+    },
+    {
+     "id": "headline",
+     "text": "Which line leads the hero?",
+     "sub": "Recommend 'We build past the event horizon': it names the brand and splits around the hole.",
+     "recommend": "past",
+     "choices": [
+      {
+       "id": "past",
+       "label": "Past the event horizon",
+       "md": "'We build past / the event horizon.' Two lines either side of the hole, as eventide does. Says the name's meaning without explaining it."
+      },
+      {
+       "id": "gravity",
+       "label": "Software with gravity",
+       "md": "'Software / with gravity.' Shorter and punchier; reads as a slogan and says less about who we are."
+      },
+      {
+       "id": "pull",
+       "label": "Products that pull",
+       "md": "'Products that / pull you in.' Playful, ties to the hole's pull; risks sounding like growth marketing."
+      }
+     ]
+    },
+    {
+     "id": "workscope",
+     "text": "What goes on Work in the first version?",
+     "sub": "Recommend our own products only until client case studies are cleared to publish.",
+     "recommend": "own",
+     "choices": [
+      {
+       "id": "own",
+       "label": "Our products only",
+       "md": "Six cards: the HorizonUI site, docs, kitchen sink, Horizon Mobile, horizon-gpui and a 'Your product, next' card. Ships now; no client approvals needed."
+      },
+      {
+       "id": "clients",
+       "label": "Add client projects",
+       "md": "Name them in a comment with one line each and whether each client allows a logo. Each needs screenshots and a short story."
+      }
+     ]
+    }
+   ]
+  },
+  "43c8d80109c3b476": {
+   "type": "board",
+   "id": "main",
+   "targets": [
+    "web"
+   ],
+   "framework": "hl",
+   "themes": [
+    {
+     "id": "violet",
+     "label": "Violet, white-hot",
+     "tokens": {
+      "scheme": "dark",
+      "c0": "#2A0B6E",
+      "c1": "#5C21D4",
+      "c2": "#6E8CFF",
+      "c3": "#FFFFFF"
+     }
+    },
+    {
+     "id": "aurora",
+     "label": "HorizonUI aurora",
+     "tokens": {
+      "scheme": "dark",
+      "c0": "#292A86",
+      "c1": "#6672FF",
+      "c2": "#B55DFF",
+      "c3": "#EAD1FF"
+     }
+    }
+   ],
+   "motion": {
+    "fast": "160ms",
+    "base": "300ms",
+    "slow": "900ms",
+    "ease": "cubic-bezier(.2,0,0,1)"
+   },
+   "artboards": [
+    {
+     "id": "home",
+     "title": "Home, desktop: scroll inside the frame",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 900,
+     "x": 0,
+     "y": 0,
+     "notes": "The frame is one viewport; the page scrolls inside it. Scroll slowly through the first two screens to see the fall and the crossing, then to the bottom for the return."
+    },
+    {
+     "id": "home-mobile",
+     "title": "Home, phone",
+     "fidelity": "hifi",
+     "device": "phone"
+    },
+    {
+     "id": "contact",
+     "title": "Contact",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "id": "work",
+     "title": "Work",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 3260,
+     "x": 0,
+     "y": 1100
+    },
+    {
+     "id": "products",
+     "title": "Products: the HorizonUI family",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 3724
+    },
+    {
+     "id": "brand",
+     "title": "Brand sheet",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 2210
+    }
+   ],
+   "frameworks": [
+    {
+     "id": "hl",
+     "label": "HorizonLoop site CSS",
+     "files": [
+      "site.design/hl.css",
+      "site.design/hl-blackhole.js",
+      "site.design/hl-site.js"
+     ]
+    }
+   ],
+   "entry": [
+    "home",
+    "brand"
+   ]
+  },
+  "61cbb2e13c648e5e": {
+   "type": "text",
+   "md": "**Who:** founders and product teams deciding who builds their app, and developers checking out HorizonUI. Most arrive on a laptop; one in three on a phone `unverified`.\n\n**Each screen must let them:**\n- **Home:** grasp in five seconds that HorizonLoop makes HorizonUI and builds for clients, then reach Products, Work or Contact.\n- **Work:** see shipped proof, our products first.\n- **Products:** pick a HorizonUI runtime and jump to its site, npm or GitHub.\n- **Contact:** email hello@horizonloop.com or book through cal.com/horizonloop in one click.\n\n**From your picks:** a black hole hero in violet with a white-hot core, rendered live in WebGL, with cinematic scroll. The mark sits beside the name in Geist SemiBold; text is Geist and Geist Mono. The borrowed ideas: eventide's split headline, particle-waitlist's dust ring (Products), reflex's lit product cards, vesper's numbered services and work grid, project-cosmos's mono sky coordinates.\n\n**How the scroll plays (Home):** The camera falls toward the disk and tilts over it. At about 1.5 screens it crosses the horizon and the page goes black. The products rise out of a dust ring. At the close the hole returns, seen from below the disk. That return is the loop in HorizonLoop."
+  },
+  "40df59a92574a780": {
+   "type": "text",
+   "md": "**Who:** founders and product teams deciding who builds their app, and developers checking out HorizonUI. Most arrive on a laptop; one in three on a phone `unverified`.\n\n**Each screen must let them:**\n- **Home:** grasp in five seconds that HorizonLoop makes HorizonUI and builds for clients, then reach Products, Work or Contact.\n- **Work:** see shipped proof, our products first.\n- **Products:** pick a HorizonUI runtime and jump to its site, npm or GitHub.\n- **Contact:** email hello@horizonloop.com or book through cal.com/horizonloop in one click.\n\n**From your picks:** a black hole hero in violet with a white-hot core, rendered live in WebGL, with cinematic scroll. The logo is the 2024 lockup as drawn, stencil wordmark included; text is Geist and Geist Mono. The borrowed ideas: eventide's split headline, particle-waitlist's dust ring (Products), reflex's lit product cards, vesper's numbered services and work grid, project-cosmos's mono sky coordinates.\n\n**How the scroll plays (Home):** The camera falls toward the disk and tilts over it. At about 1.5 screens it crosses the horizon and the page goes black. The products rise out of a dust ring. At the close the hole returns, seen from below the disk. That return is the loop in HorizonLoop."
+  },
+  "b0c47adbad7dda79": {
+   "type": "checklist",
+   "id": "brief",
+   "title": "Picks",
+   "numbered": false,
+   "items": [
+    {
+     "id": "framework",
+     "text": "Which framework do the screens use?",
+     "sub": "Recommend the site's own CSS: these files become the real site's stylesheet and renderer.",
+     "recommend": "hl",
+     "choices": [
+      {
+       "id": "hl",
+       "label": "HorizonLoop site CSS",
+       "md": "`hl.css`, `hl-blackhole.js` and `hl-site.js` beside the screens: Geist, the space tokens and the WebGL hole. The screens look like the finished site, and the build reuses the files."
+      },
+      {
+       "id": "horizon",
+       "label": "HorizonUI kit",
+       "md": "The @horizonloop/ui components bluedoc ships. Buttons and cards would match HorizonUI exactly, but its Inter and IDE density fight a cinematic marketing page."
+      }
+     ],
+     "detail": "The screens load the three files declared on the board; fonts are Geist from horizon-native, OFL licensed.",
+     "choice": "hl"
+    },
+    {
+     "id": "theme",
+     "text": "Which theme?",
+     "sub": "You picked Violet, white-hot core on the board; Aurora is here to compare.",
+     "recommend": "violet",
+     "choices": [
+      {
+       "id": "violet",
+       "label": "Violet, white-hot core",
+       "md": "The mark's violet into periwinkle, burning white at the disk's inner edge. Your pick."
+      },
+      {
+       "id": "aurora",
+       "label": "HorizonUI aurora",
+       "md": "Indigo to violet to lilac, HorizonUI's hues 275 to 305. The disk, buttons and glows re-colour; the dust ring keeps its colours."
+      }
+     ],
+     "choice": "violet"
+    },
+    {
+     "id": "headline",
+     "text": "Which line leads the hero?",
+     "sub": "Recommend 'We build past the event horizon': it names the brand and splits around the hole.",
+     "recommend": "past",
+     "choices": [
+      {
+       "id": "past",
+       "label": "Past the event horizon",
+       "md": "'We build past / the event horizon.' Two lines either side of the hole, as eventide does. Says the name's meaning without explaining it."
+      },
+      {
+       "id": "gravity",
+       "label": "Software with gravity",
+       "md": "'Software / with gravity.' Shorter and punchier; reads as a slogan and says less about who we are."
+      },
+      {
+       "id": "pull",
+       "label": "Products that pull",
+       "md": "'Products that / pull you in.' Playful, ties to the hole's pull; risks sounding like growth marketing."
+      }
+     ],
+     "choice": "past"
+    },
+    {
+     "id": "workscope",
+     "text": "What goes on Work in the first version?",
+     "sub": "Recommend our own products only until client case studies are cleared to publish.",
+     "recommend": "own",
+     "choices": [
+      {
+       "id": "own",
+       "label": "Our products only",
+       "md": "Six cards: the HorizonUI site, docs, kitchen sink, Horizon Mobile, horizon-gpui and a 'Your product, next' card. Ships now; no client approvals needed."
+      },
+      {
+       "id": "clients",
+       "label": "Add client projects",
+       "md": "Name them in a comment with one line each and whether each client allows a logo. Each needs screenshots and a short story."
+      }
+     ],
+     "choice": "own",
+     "replies": [
+      {
+       "rev": "2",
+       "md": "Noted: our products only for v1. The Work grid is card-based with a filter row, so projects ported from andreiverdes.com drop in later as 'Client work' cards without a layout change."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "html": {
+  "f39b32855d7b9786": "<style>\n.hero { height: 100vh; position: relative; }\n.hero .top { position: absolute; top: 132px; left: var(--pad); }\n.hero .bottom { position: absolute; bottom: 120px; right: var(--pad); text-align: right; }\n.hero .side { position: absolute; left: var(--pad); bottom: 120px; width: 400px; display: grid; gap: 24px; }\n.hero .coords { position: absolute; top: 140px; right: var(--pad); text-align: right; line-height: 22px; }\n.hero .cue { position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; align-items: center; }\n.hero .cue i { width: 1px; height: 28px; background: linear-gradient(var(--fg), transparent); animation: drip 2.2s var(--ease) infinite; }\n@keyframes drip { 0% { transform: scaleY(0); transform-origin: top } 50% { transform: scaleY(1); transform-origin: top } 51% { transform-origin: bottom } 100% { transform: scaleY(0); transform-origin: bottom } }\n.cross { height: 120vh; display: grid; place-items: center; }\n.cross p { position: sticky; top: 46%; margin: 0; text-align: center; }\n.prod { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; margin-top: 72px; }\n.prod .hl-card { grid-column: span 3; }\n.prod .hl-card.third { grid-column: span 2; }\n.prod .hl-card.wide { grid-column: span 6; display: grid; grid-template-columns: 1fr 1.3fr; }\n.code { font: 13px/22px var(--mono); color: var(--muted); padding: 28px; margin: 0; height: 100%; background: radial-gradient(120% 100% at 100% 0, rgb(92 33 212 / .25), transparent 60%), var(--ink); }\n.code b { color: var(--c2); font-weight: 500 } .code em { color: #fff; font-style: normal }\n.phones { display: flex; gap: 14px; justify-content: center; align-items: end; height: 100%; padding: 24px 0 0;\n  background: radial-gradient(80% 90% at 50% 100%, rgb(110 140 255 / .25), transparent 70%), var(--ink); }\n.phones img { width: 34%; border-radius: 22px 22px 0 0; border: 1px solid var(--line-2); border-bottom: 0; display: block; }\n.agent { display: grid; gap: 10px; padding: 28px; align-content: center; background: radial-gradient(90% 120% at 0 50%, rgb(92 33 212 / .2), transparent 60%), var(--ink); }\n.agent .msg { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; font-size: 14px; line-height: 22px; color: var(--muted); background: rgb(255 255 255 / .02); }\n.agent .msg b { color: var(--fg); font-weight: 500 }\n.agent .run { font: 12px/18px var(--mono); color: var(--subtle); display: flex; gap: 10px; align-items: center }\n.agent .run i { width: 8px; height: 8px; border-radius: 50%; background: var(--c2); box-shadow: 0 0 8px var(--c2) }\n.next { display: grid; place-items: center; text-align: center; padding: 40px; min-height: 100%;\n  background: radial-gradient(70% 70% at 50% 50%, rgb(110 140 255 / .18), transparent 70%); }\n.close { height: 100vh; display: grid; align-content: end; padding-bottom: 110px; }\n.close .hl-h1 { font-size: 88px; }\n</style>\n\n<canvas class=\"hl-stage\" id=\"bh\" aria-hidden=\"true\"></canvas>\n<canvas class=\"hl-stage\" id=\"dust\" aria-hidden=\"true\" style=\"opacity:0\"></canvas>\n\n<header class=\"hl-nav\" data-bd=\"nav\">\n  <a data-bd=\"nav-home\" href=\"#\"><span data-logo></span></a>\n  <nav class=\"hl-links\">\n    <a data-bd=\"nav-work\" data-nav=\"work\" data-nav-label=\"Open Work\">Work</a>\n    <a data-bd=\"nav-products\" data-nav=\"products\" data-nav-label=\"Open Products\">Products</a>\n    <a data-bd=\"nav-contact\" data-nav=\"contact\" data-nav-label=\"Open Contact\">Contact</a>\n  </nav>\n  <a class=\"hl-btn sm\" data-bd=\"nav-cta\" data-nav=\"contact\" data-nav-label=\"Start a project\">Start a project <span class=\"arr\">→</span></a>\n</header>\n\n<div class=\"hl-scroll\" id=\"sc\" data-bd=\"home\">\n  <section class=\"hero\" data-bd=\"hero\">\n    <h1 class=\"hl-display top\" id=\"h-top\" data-bd=\"headline-top\">We build past</h1>\n    <h1 class=\"hl-display bottom\" id=\"h-bot\" data-bd=\"headline-bottom\">the event <span class=\"hl-glow-text\">horizon.</span></h1>\n    <div class=\"side\" id=\"h-side\">\n      <p class=\"hl-lead\" data-bd=\"hero-lead\" style=\"font-size:17px;line-height:28px\">HorizonLoop is a product studio. We make HorizonUI, a design system for React, Rust and native apps, and take on a few client builds a year.</p>\n      <div style=\"display:flex;gap:12px\">\n        <a class=\"hl-btn primary\" data-bd=\"hero-primary\" href=\"#products\">See what we build <span class=\"arr\">→</span></a>\n        <a class=\"hl-btn\" data-bd=\"hero-secondary\" data-nav=\"contact\" data-nav-label=\"Start a project\">Start a project</a>\n      </div>\n    </div>\n    <div class=\"coords hl-mono\" id=\"h-coords\" data-bd=\"coords\">Sgr A*<br>RA 17h 45m 40s<br>Dec −29° 00′ 28″</div>\n    <div class=\"cue hl-mono\" id=\"h-cue\" data-bd=\"scroll-cue\"><i></i>Scroll to cross the horizon</div>\n  </section>\n\n  <section class=\"cross\" data-bd=\"crossing\">\n    <p id=\"cross\"><span class=\"hl-eyebrow\" style=\"margin:0\">Crossing the event horizon</span></p>\n  </section>\n\n  <section class=\"hl-section\" id=\"products\" data-bd=\"products\">\n    <div class=\"hl-wrap\">\n      <div data-reveal>\n        <p class=\"hl-eyebrow\">What we build</p>\n        <h2 class=\"hl-h2\" style=\"max-width:12em\">One design system.<br><span style=\"color:var(--muted)\">Every surface you ship on.</span></h2>\n      </div>\n      <div class=\"prod\">\n        <article class=\"hl-card\" data-bd=\"p-horizonui\" data-reveal>\n          <div class=\"hl-shot\"><img src=\"img/hzui-kitchensink.webp\" alt=\"HorizonUI kitchen sink: every component live\"></div>\n          <div class=\"hl-meta\"><div class=\"hl-between\" style=\"align-items:center\"><h3 class=\"hl-h3\">HorizonUI</h3><span class=\"hl-chip\">npm · @horizonloop/ui</span></div>\n            <p class=\"hl-body\" style=\"margin-top:8px\">128 React components for IDEs, agent consoles and dense tools. Tailwind v4, Radix, light and dark.</p></div>\n        </article>\n        <article class=\"hl-card\" data-bd=\"p-gpui\" data-reveal>\n          <div class=\"hl-shot\"><pre class=\"code\"><b>use</b> horizon_core::{ActiveTheme, Theme, ThemeName, ThemeOptions};\n\n<em>horizon_core::infra::init</em>(\n    ThemeOptions::new(ThemeName::Dark).glass(<b>true</b>), cx);\n<b>let</b> root = <em>horizon_core::infra::window_root</em>(content, window, cx);\n\n<b>let</b> theme = cx.theme();\ntheme.color.fg_muted;      <span style=\"color:var(--subtle)\">// token `fg-muted`</span>\ntheme.depth.elevation[1];  <span style=\"color:var(--subtle)\">// `shadow-hz-1`</span>\nTheme::set(ThemeName::Light, cx);</pre></div>\n          <div class=\"hl-meta\"><div class=\"hl-between\" style=\"align-items:center\"><h3 class=\"hl-h3\">horizon-gpui</h3><span class=\"hl-chip\">Rust · GPUI</span></div>\n            <p class=\"hl-body\" style=\"margin-top:8px\">HorizonUI in plain Rust for native desktop apps, measured frame by frame against the web.</p></div>\n        </article>\n        <article class=\"hl-card third\" data-bd=\"p-native\" data-reveal>\n          <div class=\"hl-shot\"><div class=\"phones\"><img src=\"img/ios-session-dark.webp\" alt=\"Horizon Mobile on iOS\"><img src=\"img/android-agents-dark.webp\" alt=\"Horizon Mobile on Android\"></div></div>\n          <div class=\"hl-meta\"><h3 class=\"hl-h3\">Horizon Native</h3><p class=\"hl-body\" style=\"margin-top:8px\">SwiftUI and Jetpack Compose, from one token generator.</p></div>\n        </article>\n        <article class=\"hl-card third\" data-bd=\"p-desktop\" data-reveal>\n          <div class=\"hl-shot\"><div class=\"next\" style=\"background:radial-gradient(70% 80% at 50% 110%, rgb(92 33 212 / .45), transparent 70%), var(--ink)\"><span data-mark style=\"width:56px;height:56px;color:#fff;opacity:.9\"></span></div></div>\n          <div class=\"hl-meta\"><div class=\"hl-between\" style=\"align-items:center\"><h3 class=\"hl-h3\">Horizon Desktop</h3><span class=\"hl-chip\">In progress</span></div><p class=\"hl-body\" style=\"margin-top:8px\">Compose Desktop and SwiftUI for macOS, at web density.</p></div>\n        </article>\n        <article class=\"hl-card third\" data-bd=\"p-agents\" data-reveal>\n          <div class=\"hl-shot\"><div class=\"agent\">\n            <div class=\"msg\"><b>Apollo</b> · Add rate limiting to the billing API.</div>\n            <div class=\"run\"><i></i>tool run · edit RateLimiter.kt · 3 files</div>\n            <div class=\"msg\">Review changes <b>(2)</b> · Approve</div>\n          </div></div>\n          <div class=\"hl-meta\"><h3 class=\"hl-h3\">Agent interfaces</h3><p class=\"hl-body\" style=\"margin-top:8px\">Chat, thinking, tool runs, approvals and diffs.</p></div>\n        </article>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"hl-section\" data-bd=\"work\">\n    <div class=\"hl-wrap\">\n      <div class=\"hl-between\" data-reveal>\n        <div><p class=\"hl-eyebrow\">Selected work</p><h2 class=\"hl-h2\">Shipped, and still orbiting.</h2></div>\n        <a class=\"hl-btn\" data-bd=\"work-all\" data-nav=\"work\" data-nav-label=\"All work\">All work <span class=\"arr\">→</span></a>\n      </div>\n      <div class=\"hl-grid hl-cols-2\" style=\"margin-top:56px\">\n        <article class=\"hl-card\" data-bd=\"w-site\" data-reveal><div class=\"hl-shot\"><img src=\"img/hzui-home.webp\" alt=\"HorizonUI website home\"></div>\n          <div class=\"hl-meta\"><div class=\"hl-between\" style=\"align-items:center\"><span class=\"hl-tag\">Website · Docs</span><span class=\"hl-mono\">2026</span></div><h3 class=\"hl-h3\" style=\"margin-top:10px\">HorizonUI website and docs</h3></div></article>\n        <article class=\"hl-card\" data-bd=\"w-docs\" data-reveal><div class=\"hl-shot\"><img src=\"img/hzui-docs.webp\" alt=\"HorizonUI docs page\"></div>\n          <div class=\"hl-meta\"><div class=\"hl-between\" style=\"align-items:center\"><span class=\"hl-tag\">Design system</span><span class=\"hl-mono\">2026</span></div><h3 class=\"hl-h3\" style=\"margin-top:10px\">A page per component, live</h3></div></article>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"hl-section\" data-bd=\"services\">\n    <div class=\"hl-wrap\">\n      <div class=\"hl-between\" data-reveal style=\"margin-bottom:56px\">\n        <div><p class=\"hl-eyebrow\">Client work</p><h2 class=\"hl-h2\">We also build yours.</h2></div>\n        <p class=\"hl-body\" style=\"max-width:28em\">The same people and the same system, on your product. A few builds a year, end to end.</p>\n      </div>\n      <div class=\"hl-rows\">\n        <div class=\"hl-row\" data-bd=\"s-design\" data-reveal><span class=\"n\">01</span><span class=\"t\">Product design</span><span class=\"d\">From the first sketch to screens your team can ship.</span><span>→</span></div>\n        <div class=\"hl-row\" data-bd=\"s-web\" data-reveal><span class=\"n\">02</span><span class=\"t\">Web apps</span><span class=\"d\">React and TypeScript tools and dashboards that stay fast.</span><span>→</span></div>\n        <div class=\"hl-row\" data-bd=\"s-desktop\" data-reveal><span class=\"n\">03</span><span class=\"t\">Desktop apps</span><span class=\"d\">Native Rust on GPUI, or Compose and SwiftUI.</span><span>→</span></div>\n        <div class=\"hl-row\" data-bd=\"s-mobile\" data-reveal><span class=\"n\">04</span><span class=\"t\">Mobile apps</span><span class=\"d\">SwiftUI and Jetpack Compose, native behaviour per platform.</span><span>→</span></div>\n        <div class=\"hl-row\" data-bd=\"s-system\" data-reveal><span class=\"n\">05</span><span class=\"t\">Design systems</span><span class=\"d\">Tokens, components and docs for every runtime you ship.</span><span>→</span></div>\n        <div class=\"hl-row\" data-bd=\"s-agents\" data-reveal><span class=\"n\">06</span><span class=\"t\">Agent interfaces</span><span class=\"d\">Chat, tool runs, approvals and diffs people trust.</span><span>→</span></div>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"close\" id=\"close\" data-bd=\"close\">\n    <div class=\"hl-wrap\" style=\"display:grid;gap:28px;justify-items:start\">\n      <p class=\"hl-eyebrow\" style=\"margin:0\">Contact</p>\n      <h2 class=\"hl-h1\">Bring us<br>the hard one.</h2>\n      <p class=\"hl-lead\">Tell us what you're building, or book a call.</p>\n      <div style=\"display:flex;gap:12px\">\n        <a class=\"hl-btn primary\" data-bd=\"close-email\" data-nav=\"contact\" data-nav-label=\"Email\">hello@horizonloop.com <span class=\"arr\">→</span></a>\n        <a class=\"hl-btn\" data-bd=\"close-cal\" data-nav=\"contact\" data-nav-label=\"Book a call\">Book a call · cal.com/horizonloop</a>\n      </div>\n    </div>\n  </section>\n\n  <footer class=\"hl-foot\" data-bd=\"footer\"><div class=\"hl-wrap hl-between\" style=\"align-items:center\">\n    <span data-logo></span><span>Products: horizonui.dev · GitHub: horizon-loop</span><span>© 2026 HorizonLoop</span></div></footer>\n</div>\n\n<script>\nHL.paint();\nconst sc = document.getElementById('sc'), $ = (id) => document.getElementById(id);\nconst bh = HLBlackHole($('bh'), { scale: .6 }), dust = HL.dust($('dust'), { count: 2400, radius: .36, cx: .74, cy: .52 });\nconst sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };\nconst mix = (a, b, t) => a + (b - a) * t;\nfunction frame() {\n  const vh = sc.clientHeight, s = sc.scrollTop / vh;\n  const closeS = ($('close').offsetTop - sc.scrollTop) / vh;      // 0 when the close section's top meets the viewport top\n  // Act 1: the camera falls toward the hole, tilting over the disk, then crosses the horizon into black.\n  const e = sm(0, 1.7, s), dive = 1 - sm(1.25, 1.85, s);\n  // Act 3: the loop. The hole returns, seen from below the disk, as the page closes.\n  const back = 1 - sm(.15, 1, closeS);\n  const a1 = { dist: mix(28, 5.2, e), incl: mix(.09, .42, e), zoom: mix(1.7, 1.05, e), yaw: 0, shiftX: 0, shiftY: 0 };\n  const a3 = { dist: 30, incl: -.13, zoom: 1.9, yaw: .55, shiftX: .36, shiftY: .06 };\n  bh.set({ ...(back > dive ? a3 : a1), fade: Math.max(dive, back), glow: 1 });\n  const prod = $('products'), pEnd = (prod.offsetTop + prod.offsetHeight - sc.scrollTop) / vh;\n  $('dust').style.opacity = sm(1.8, 2.5, s) * sm(.2, .9, pEnd); dust.set({ form: sm(1.8, 2.9, s) });\n  const fadeHero = 1 - sm(0, .55, s);\n  ['h-top', 'h-side', 'h-coords', 'h-cue'].forEach((id) => { $(id).style.opacity = fadeHero; });\n  $('h-top').style.transform = `translateY(${-s * 120}px)`;\n  $('h-bot').style.opacity = fadeHero; $('h-bot').style.transform = `translateY(${s * 60}px)`;\n  $('cross').style.opacity = sm(1.0, 1.4, s) * (1 - sm(1.75, 2.1, s));\n}\nsc.addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });\nframe(); HL.reveal(sc);\n</script>\n",
+  "8e22d80de5009c96": "<style>\n:root { --pad: 22px; }\n.m-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 20; height: 64px; padding: 0 var(--pad); display: flex; align-items: center; justify-content: space-between;\n  background: linear-gradient(var(--space), rgb(5 4 11 / 0)); }\n.m-nav .hl-logo { font-size: 16px; } .m-nav .hl-logo svg { width: 22px; height: 22px; }\n.burger { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-content: center; gap: 5px; background: rgb(255 255 255 / .03); }\n.burger i { width: 16px; height: 1.5px; background: var(--fg); display: block; }\n.hero { height: 100vh; position: relative; padding: 0 var(--pad); }\n.hero h1 { position: absolute; left: var(--pad); right: var(--pad); font: 500 52px/.96 var(--sans); letter-spacing: -.045em; margin: 0; }\n.hero .t { top: 96px; } .hero .b { bottom: 210px; text-align: right; }\n.hero .side { position: absolute; left: var(--pad); right: var(--pad); bottom: 48px; display: grid; gap: 18px; }\n.hero .side p { margin: 0; color: var(--muted); font-size: 15px; line-height: 24px; }\n.cross { height: 110vh; display: grid; place-items: center; } .cross p { position: sticky; top: 46%; margin: 0; }\n.sec { padding: 96px var(--pad); position: relative; }\n.sec h2 { font: 500 36px/1.05 var(--sans); letter-spacing: -.035em; margin: 0 0 28px; }\n.stack { display: grid; gap: 14px; }\n.hl-card .hl-meta { padding: 16px 18px 20px; } .hl-card .hl-h3 { font-size: 21px; }\n.rows .hl-row { grid-template-columns: 36px 1fr 20px; padding: 18px 0; gap: 12px; } .rows .hl-row .t { font-size: 19px; } .rows .hl-row .d { display: none; }\n.close { height: 100vh; display: grid; align-content: end; padding: 0 var(--pad) 64px; gap: 20px; }\n.close h2 { font: 500 52px/.98 var(--sans); letter-spacing: -.045em; margin: 0; }\n.hl-btn { justify-content: center; }\n</style>\n<canvas class=\"hl-stage\" id=\"bh\" aria-hidden=\"true\"></canvas>\n<canvas class=\"hl-stage\" id=\"dust\" aria-hidden=\"true\" style=\"opacity:0\"></canvas>\n<header class=\"m-nav\" data-bd=\"nav\"><span data-logo></span><button class=\"burger\" data-bd=\"menu\" aria-label=\"Menu\"><i></i><i></i></button></header>\n<div class=\"hl-scroll\" id=\"sc\" data-bd=\"home-mobile\">\n  <section class=\"hero\" data-bd=\"hero\">\n    <h1 class=\"t\" id=\"h-top\" data-bd=\"headline-top\">We build past</h1>\n    <h1 class=\"b\" id=\"h-bot\" data-bd=\"headline-bottom\">the event <span class=\"hl-glow-text\">horizon.</span></h1>\n    <div class=\"side\" id=\"h-side\">\n      <p data-bd=\"hero-lead\">A product studio. We make HorizonUI for React, Rust and native apps, and take on a few client builds a year.</p>\n      <a class=\"hl-btn primary\" data-bd=\"hero-primary\">See what we build <span class=\"arr\">→</span></a>\n    </div>\n  </section>\n  <section class=\"cross\" data-bd=\"crossing\"><p id=\"cross\"><span class=\"hl-eyebrow\" style=\"margin:0\">Crossing the event horizon</span></p></section>\n  <section class=\"sec\" id=\"products\" data-bd=\"products\">\n    <p class=\"hl-eyebrow\">What we build</p><h2>One design system.<br><span style=\"color:var(--muted)\">Every surface.</span></h2>\n    <div class=\"stack\">\n      <article class=\"hl-card\" data-bd=\"p-horizonui\" data-reveal><div class=\"hl-shot\"><img src=\"img/hzui-kitchensink.webp\" alt=\"HorizonUI kitchen sink\"></div><div class=\"hl-meta\"><span class=\"hl-tag\">React · npm</span><h3 class=\"hl-h3\" style=\"margin-top:6px\">HorizonUI</h3></div></article>\n      <article class=\"hl-card\" data-bd=\"p-native\" data-reveal><div class=\"hl-shot\" style=\"display:flex;gap:10px;justify-content:center;align-items:end;padding-top:18px;background:radial-gradient(70% 90% at 50% 100%,rgb(110 140 255 / .3),transparent 70%),var(--ink)\"><img src=\"img/ios-session-dark.webp\" alt=\"iOS\" style=\"width:36%;height:auto;border-radius:16px 16px 0 0;border:1px solid var(--line-2)\"><img src=\"img/android-agents-dark.webp\" alt=\"Android\" style=\"width:36%;height:auto;border-radius:16px 16px 0 0;border:1px solid var(--line-2)\"></div><div class=\"hl-meta\"><span class=\"hl-tag\">SwiftUI · Compose</span><h3 class=\"hl-h3\" style=\"margin-top:6px\">Horizon Native</h3></div></article>\n      <article class=\"hl-card\" data-bd=\"p-gpui\" data-reveal><div class=\"hl-meta\"><span class=\"hl-tag\">Rust · GPUI</span><h3 class=\"hl-h3\" style=\"margin-top:6px\">horizon-gpui</h3><p class=\"hl-body\" style=\"font-size:15px;margin-top:6px\">HorizonUI in plain Rust for native desktop apps.</p></div></article>\n    </div>\n  </section>\n  <section class=\"sec\" data-bd=\"services\">\n    <p class=\"hl-eyebrow\">Client work</p><h2>We also build yours.</h2>\n    <div class=\"hl-rows rows\">\n      <div class=\"hl-row\" data-bd=\"s-design\"><span class=\"n\">01</span><span class=\"t\">Product design</span><span>→</span></div>\n      <div class=\"hl-row\" data-bd=\"s-web\"><span class=\"n\">02</span><span class=\"t\">Web apps</span><span>→</span></div>\n      <div class=\"hl-row\" data-bd=\"s-desktop\"><span class=\"n\">03</span><span class=\"t\">Desktop apps</span><span>→</span></div>\n      <div class=\"hl-row\" data-bd=\"s-mobile\"><span class=\"n\">04</span><span class=\"t\">Mobile apps</span><span>→</span></div>\n      <div class=\"hl-row\" data-bd=\"s-system\"><span class=\"n\">05</span><span class=\"t\">Design systems</span><span>→</span></div>\n      <div class=\"hl-row\" data-bd=\"s-agents\"><span class=\"n\">06</span><span class=\"t\">Agent interfaces</span><span>→</span></div>\n    </div>\n  </section>\n  <section class=\"close\" id=\"close\" data-bd=\"close\">\n    <p class=\"hl-eyebrow\" style=\"margin:0\">Contact</p><h2>Bring us<br>the hard one.</h2>\n    <a class=\"hl-btn primary\" data-bd=\"close-email\">hello@horizonloop.com</a>\n    <a class=\"hl-btn\" data-bd=\"close-cal\">Book a call</a>\n  </section>\n</div>\n<script>\nHL.paint();\nconst sc = document.getElementById('sc'), $ = (id) => document.getElementById(id);\nconst bh = HLBlackHole($('bh'), { scale: .55 }), dust = HL.dust($('dust'), { count: 1200, radius: .44, cx: .5, cy: .3 });\nconst sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };\nconst mix = (a, b, t) => a + (b - a) * t;\nfunction frame() {\n  const vh = sc.clientHeight, s = sc.scrollTop / vh, closeS = ($('close').offsetTop - sc.scrollTop) / vh;\n  const e = sm(0, 1.7, s), dive = 1 - sm(1.25, 1.85, s), back = 1 - sm(.15, 1, closeS);\n  const a1 = { dist: mix(30, 5.2, e), incl: mix(.12, .42, e), zoom: mix(1.15, .85, e), yaw: 0, shiftX: 0, shiftY: .02 };\n  const a3 = { dist: 30, incl: -.13, zoom: 1.2, yaw: .55, shiftX: .05, shiftY: .2 };\n  bh.set({ ...(back > dive ? a3 : a1), fade: Math.max(dive, back), glow: 1 });\n  const prod = $('products'), pEnd = (prod.offsetTop + prod.offsetHeight - sc.scrollTop) / vh;\n  $('dust').style.opacity = sm(1.8, 2.4, s) * sm(.2, .9, pEnd); dust.set({ form: sm(1.8, 2.8, s) });\n  const f = 1 - sm(0, .5, s);\n  ['h-top', 'h-bot', 'h-side'].forEach((id) => { $(id).style.opacity = f; });\n  $('cross').style.opacity = sm(1.0, 1.4, s) * (1 - sm(1.75, 2.1, s));\n}\nsc.addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });\nframe(); HL.reveal(sc);\n</script>\n",
+  "b4ca8ab015360227": "<style>\n.c { position: relative; min-height: 100vh; }\n.c canvas { position: absolute; inset: 0; width: 100%; height: 100%; }\n.c .hl-wrap { position: relative; padding-top: 168px; padding-bottom: 96px; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }\n.ways { display: grid; gap: 16px; margin-top: 44px; max-width: 520px; }\n.way { display: grid; grid-template-columns: 1fr auto; gap: 4px 20px; align-items: center; padding: 24px 26px; border-radius: 20px;\n  border: 1px solid var(--line-2); background: rgb(11 9 24 / .72); backdrop-filter: blur(14px); }\n.way b { font: 500 22px/28px var(--sans); letter-spacing: -.01em; } .way span.hl-mono { grid-column: 1; }\n.way .go { grid-row: 1 / 3; grid-column: 2; }\n.tips { margin: 40px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; color: var(--muted); font-size: 15px; }\n.tips li::before { content: \"→ \"; color: var(--c2); }\n.cal { align-self: end; justify-self: end; width: 420px; border-radius: 22px; border: 1px solid var(--line-2); background: rgb(11 9 24 / .78);\n  backdrop-filter: blur(16px); padding: 24px; display: grid; gap: 18px; }\n.days { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }\n.days button { height: 58px; border-radius: 12px; border: 1px solid var(--line); background: transparent; color: var(--fg); font: 500 14px/18px var(--sans); }\n.days button small { display: block; font: 500 10px/14px var(--mono); color: var(--subtle); letter-spacing: .1em; }\n.days button[aria-pressed=true] { background: #fff; color: #07051a; border-color: #fff; } .days button[aria-pressed=true] small { color: #555; }\n.slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }\n.slots button { height: 40px; border-radius: 10px; border: 1px solid var(--line); background: rgb(255 255 255 / .02); color: var(--fg); font: 13px/1 var(--mono); }\n.slots button:hover { border-color: var(--c2); }\n</style>\n<header class=\"hl-nav\" data-bd=\"nav\">\n  <a data-bd=\"nav-home\" data-nav=\"home\" data-nav-label=\"Home\"><span data-logo></span></a>\n  <nav class=\"hl-links\">\n    <a data-bd=\"nav-work\" data-nav=\"work\" data-nav-label=\"Open Work\">Work</a>\n    <a data-bd=\"nav-products\" data-nav=\"products\" data-nav-label=\"Open Products\">Products</a>\n    <a data-bd=\"nav-contact\" aria-current=\"page\">Contact</a>\n  </nav>\n</header>\n<main class=\"c\" data-bd=\"contact\">\n  <canvas id=\"bh\" aria-hidden=\"true\"></canvas>\n  <div class=\"hl-wrap\">\n    <div>\n      <p class=\"hl-eyebrow\">Contact</p>\n      <h1 class=\"hl-h1\" style=\"font-size:88px\">Bring us<br>the hard one.</h1>\n      <div class=\"ways\">\n        <a class=\"way\" data-bd=\"email\"><b>hello@horizonloop.com</b><span class=\"hl-mono\">Email</span><span class=\"hl-btn sm go\">Copy</span></a>\n        <a class=\"way\" data-bd=\"call\"><b>Book a call</b><span class=\"hl-mono\">cal.com/horizonloop</span><span class=\"hl-btn sm primary go\">Open <span class=\"arr\">→</span></span></a>\n      </div>\n      <ul class=\"tips\" data-bd=\"tips\">\n        <li>What you're building, and for whom</li>\n        <li>Which platforms: web, desktop, phone</li>\n        <li>When it needs to ship</li>\n      </ul>\n    </div>\n    <aside class=\"cal\" data-bd=\"cal-preview\">\n      <div class=\"hl-between\" style=\"align-items:center\"><span class=\"hl-mono\">Intro call · cal.com</span><span class=\"hl-chip\">Preview</span></div>\n      <div class=\"days\" data-bd=\"days\">\n        <button aria-pressed=\"true\"><small>MON</small>7</button><button><small>TUE</small>8</button><button><small>WED</small>9</button><button><small>THU</small>10</button><button><small>FRI</small>11</button>\n      </div>\n      <div class=\"slots\" data-bd=\"slots\"><button>10:00</button><button>11:30</button><button>14:00</button><button>15:30</button><button>16:00</button><button>17:30</button></div>\n      <p class=\"hl-body\" style=\"font-size:13px;line-height:20px\">Times come from cal.com when the page loads; picking one opens the booking there.</p>\n    </aside>\n  </div>\n</main>\n<script>\nHL.paint();\nHLBlackHole(document.getElementById('bh'), { scale: .6, params: { dist: 22, incl: .2, zoom: 1.6, yaw: .3, shiftX: .38, shiftY: .14 } });\n</script>\n",
+  "0587f0e328edd1b3": "<style>\n.band { position: relative; height: 560px; overflow: hidden; border-bottom: 1px solid var(--line); }\n.band canvas { position: absolute; inset: 0; width: 100%; height: 100%; }\n.band .hl-wrap { position: absolute; bottom: 64px; left: 0; right: 0; }\n.filters { display: flex; gap: 8px; margin: 48px 0 32px; }\n.filters .hl-chip { height: 34px; padding: 0 14px; font-size: 12px; cursor: pointer; }\n.filters .hl-chip[aria-pressed=true] { background: #fff; color: #07051a; border-color: #fff; }\n.cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; padding-bottom: 120px; }\n.cases .hl-card .hl-shot { aspect-ratio: 16 / 11; }\n.cases .big { grid-column: span 2; } .cases .big .hl-shot { aspect-ratio: 21 / 9; }\n.cases .hl-meta { display: grid; grid-template-columns: 1fr auto; gap: 6px 24px; align-items: start; }\n.cases .hl-meta p { grid-column: 1; }\n.phones { display: flex; gap: 18px; justify-content: center; align-items: end; height: 100%; padding-top: 28px;\n  background: radial-gradient(70% 90% at 50% 100%, rgb(110 140 255 / .28), transparent 70%), var(--ink); }\n.phones img { width: 30%; border-radius: 26px 26px 0 0; border: 1px solid var(--line-2); border-bottom: 0; }\n.code { font: 14px/24px var(--mono); color: var(--muted); padding: 36px; margin: 0; height: 100%;\n  background: radial-gradient(120% 100% at 100% 0, rgb(92 33 212 / .3), transparent 60%), var(--ink); }\n.code b { color: var(--c2); font-weight: 500 } .code em { color: #fff; font-style: normal }\n.yours { display: grid; place-items: center; text-align: center; height: 100%; gap: 18px; padding: 32px;\n  background: radial-gradient(60% 70% at 50% 50%, rgb(92 33 212 / .3), transparent 70%), var(--ink); }\n</style>\n<header class=\"hl-nav\" data-bd=\"nav\">\n  <a data-bd=\"nav-home\" data-nav=\"home\" data-nav-label=\"Home\"><span data-logo></span></a>\n  <nav class=\"hl-links\">\n    <a data-bd=\"nav-work\" aria-current=\"page\">Work</a>\n    <a data-bd=\"nav-products\" data-nav=\"products\" data-nav-label=\"Open Products\">Products</a>\n    <a data-bd=\"nav-contact\" data-nav=\"contact\" data-nav-label=\"Open Contact\">Contact</a>\n  </nav>\n  <a class=\"hl-btn sm\" data-bd=\"nav-cta\" data-nav=\"contact\" data-nav-label=\"Start a project\">Start a project <span class=\"arr\">→</span></a>\n</header>\n<main data-bd=\"work\">\n  <section class=\"band\" data-bd=\"work-hero\"><canvas id=\"bh\" aria-hidden=\"true\"></canvas>\n    <div class=\"hl-wrap\"><p class=\"hl-eyebrow\">Work</p><h1 class=\"hl-h1\">Shipped, and<br>still orbiting.</h1>\n      <p class=\"hl-lead\" style=\"margin-top:20px\">Our own products first: they are the proof. Client builds sit beside them.</p></div>\n  </section>\n  <div class=\"hl-wrap\">\n    <div class=\"filters\" data-bd=\"filters\">\n      <button class=\"hl-chip\" aria-pressed=\"true\" data-bd=\"f-all\">All</button>\n      <button class=\"hl-chip\" data-bd=\"f-products\">Our products</button>\n      <button class=\"hl-chip\" data-bd=\"f-client\">Client work</button>\n      <button class=\"hl-chip\" data-bd=\"f-oss\">Open source</button>\n    </div>\n    <div class=\"cases\">\n      <article class=\"hl-card big\" data-bd=\"c-site\" data-reveal><div class=\"hl-shot\"><img src=\"img/hzui-home.webp\" alt=\"HorizonUI website home: tactile UI for IDEs\"></div>\n        <div class=\"hl-meta\"><span class=\"hl-tag\">Website · Brand · 2026</span><span class=\"hl-mono\">horizonui.dev</span>\n          <h3 class=\"hl-h3\">HorizonUI website</h3><p class=\"hl-body\">A planet-edge hero, a live IDE window and a docs app with a page per component.</p></div></article>\n      <article class=\"hl-card\" data-bd=\"c-docs\" data-reveal><div class=\"hl-shot\"><img src=\"img/hzui-docs.webp\" alt=\"HorizonUI docs: Getting started\"></div>\n        <div class=\"hl-meta\"><span class=\"hl-tag\">Docs · 2026</span><span class=\"hl-mono\">React</span>\n          <h3 class=\"hl-h3\">Docs, a page per component</h3><p class=\"hl-body\">Live preview, examples, props, keyboard and runtimes for each of 128 components.</p></div></article>\n      <article class=\"hl-card\" data-bd=\"c-kitchen\" data-reveal><div class=\"hl-shot\"><img src=\"img/hzui-kitchensink.webp\" alt=\"HorizonUI kitchen sink\"></div>\n        <div class=\"hl-meta\"><span class=\"hl-tag\">Design system · 2026</span><span class=\"hl-mono\">Open source</span>\n          <h3 class=\"hl-h3\">Every component, live</h3><p class=\"hl-body\">The kitchen sink: every variant, size and state, light and dark, side by side.</p></div></article>\n      <article class=\"hl-card\" data-bd=\"c-mobile\" data-reveal><div class=\"hl-shot\"><div class=\"phones\"><img src=\"img/ios-session-dark.webp\" alt=\"Horizon Mobile session screen on iOS\"><img src=\"img/android-agents-dark.webp\" alt=\"Horizon Mobile agents screen on Android\"></div></div>\n        <div class=\"hl-meta\"><span class=\"hl-tag\">Mobile · 2026</span><span class=\"hl-mono\">SwiftUI · Compose</span>\n          <h3 class=\"hl-h3\">Horizon Mobile</h3><p class=\"hl-body\">HorizonUI on the phone: 44pt targets, one raised tray per screen, native behaviour.</p></div></article>\n      <article class=\"hl-card\" data-bd=\"c-gpui\" data-reveal><div class=\"hl-shot\"><pre class=\"code\"><b>use</b> horizon_core::{ActiveTheme, Theme, ThemeName, ThemeOptions};\n\n<em>horizon_core::infra::init</em>(ThemeOptions::new(ThemeName::Dark).glass(<b>true</b>), cx);\n<b>let</b> root = <em>horizon_core::infra::window_root</em>(content, window, cx);\nButton::new(<span style=\"color:#fff\">\"after\"</span>, <span style=\"color:#fff\">\"After\"</span>).on_click(|_, _, _| { /* … */ });\nTheme::set(ThemeName::Light, cx);</pre></div>\n        <div class=\"hl-meta\"><span class=\"hl-tag\">Desktop · 2026</span><span class=\"hl-mono\">Rust · GPUI</span>\n          <h3 class=\"hl-h3\">horizon-gpui</h3><p class=\"hl-body\">The design system in plain Rust, with frame-time checks and web-vs-native pixel diffs.</p></div></article>\n      <article class=\"hl-card big\" data-bd=\"c-yours\" data-reveal><div class=\"hl-shot\" style=\"aspect-ratio:21/6\"><div class=\"yours\">\n        <span data-mark style=\"width:48px;height:48px;color:#fff\"></span>\n        <h3 class=\"hl-h2\" style=\"font-size:40px\">Your product, next.</h3>\n        <a class=\"hl-btn primary\" data-bd=\"yours-cta\" data-nav=\"contact\" data-nav-label=\"Start a project\">Start a project <span class=\"arr\">→</span></a></div></div></article>\n    </div>\n  </div>\n  <footer class=\"hl-foot\" data-bd=\"footer\"><div class=\"hl-wrap hl-between\" style=\"align-items:center\">\n    <span data-logo></span><span>Products: horizonui.dev · GitHub: horizon-loop</span><span>© 2026 HorizonLoop</span></div></footer>\n</main>\n<script>\nHL.paint(); HL.reveal();\nHLBlackHole(document.getElementById('bh'), { scale: .6, params: { dist: 34, incl: .06, zoom: 2.1, yaw: .2, shiftX: .55, shiftY: .02 } });\n</script>\n",
+  "1c7515422ff9c4b5": "<style>\n.band { position: relative; height: 720px; overflow: hidden; }\n.band canvas { position: absolute; inset: 0; width: 100%; height: 100%; }\n.band .hl-wrap { position: absolute; top: 180px; left: 0; right: 0; }\n.tokens { display: grid; grid-template-columns: 1.1fr repeat(4, 1fr); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; margin-top: -80px; position: relative; background: var(--space); }\n.tokens > div { padding: 24px; border-left: 1px solid var(--line); display: grid; gap: 6px; }\n.tokens > div:first-child { border: 0; background: linear-gradient(90deg, rgb(92 33 212 / .22), transparent); }\n.tokens b { font: 500 18px/24px var(--sans); }\n.panel { display: grid; grid-template-columns: 1fr 1.25fr; gap: 64px; align-items: center; padding: 120px 0; border-bottom: 1px solid var(--line); }\n.panel.flip { grid-template-columns: 1.25fr 1fr; } .panel.flip .vis { order: -1; }\n.panel .txt { display: grid; gap: 20px; justify-items: start; }\n.vis { border: 1px solid var(--line); border-radius: 24px; overflow: hidden; background: var(--ink); aspect-ratio: 16 / 11; position: relative; }\n.vis img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }\n.vis::after { content: \"\"; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; box-shadow: inset 0 1px 0 rgb(255 255 255 / .08); }\n.phones { display: flex; gap: 22px; justify-content: center; align-items: end; height: 100%; padding-top: 40px;\n  background: radial-gradient(70% 90% at 50% 100%, rgb(110 140 255 / .3), transparent 70%); }\n.phones img { width: 32%; border-radius: 28px 28px 0 0; border: 1px solid var(--line-2); border-bottom: 0; }\n.facts { display: flex; gap: 32px; } .facts div { display: grid; } .facts b { font: 500 32px/1.1 var(--sans); letter-spacing: -.02em; }\n.facts span { font: 500 11px/16px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--subtle); }\n.soon { display: grid; place-items: center; height: 100%; background: radial-gradient(60% 70% at 50% 105%, var(--c1), transparent 70%), var(--ink); }\n.soon .win { width: 70%; height: 62%; border-radius: 14px; border: 1px solid var(--line-2); background: rgb(11 9 24 / .8); display: grid; grid-template-columns: 26% 1fr; overflow: hidden; }\n.soon .win i { border-right: 1px solid var(--line); background: rgb(255 255 255 / .02); }\n</style>\n<header class=\"hl-nav\" data-bd=\"nav\">\n  <a data-bd=\"nav-home\" data-nav=\"home\" data-nav-label=\"Home\"><span data-logo></span></a>\n  <nav class=\"hl-links\">\n    <a data-bd=\"nav-work\" data-nav=\"work\" data-nav-label=\"Open Work\">Work</a>\n    <a data-bd=\"nav-products\" aria-current=\"page\">Products</a>\n    <a data-bd=\"nav-contact\" data-nav=\"contact\" data-nav-label=\"Open Contact\">Contact</a>\n  </nav>\n  <a class=\"hl-btn sm\" data-bd=\"nav-cta\" data-nav=\"contact\" data-nav-label=\"Start a project\">Start a project <span class=\"arr\">→</span></a>\n</header>\n<main data-bd=\"products\">\n  <section class=\"band\" data-bd=\"products-hero\"><canvas id=\"dust\" aria-hidden=\"true\"></canvas>\n    <div class=\"hl-wrap\"><p class=\"hl-eyebrow\">Products</p><h1 class=\"hl-h1\">The HorizonUI<br>family.</h1>\n      <p class=\"hl-lead\" style=\"margin-top:20px;max-width:26em\">One set of tokens, four runtimes. Built for our own IDE-style and agent apps, published for yours.</p></div>\n  </section>\n  <div class=\"hl-wrap\">\n    <div class=\"tokens\" data-bd=\"runtimes\">\n      <div><span class=\"hl-mono\">One token generator</span><b>HorizonUI 1.1 · soft depth</b></div>\n      <div><span class=\"hl-mono\">Web</span><b>React 19</b></div>\n      <div><span class=\"hl-mono\">Desktop</span><b>Rust · GPUI</b></div>\n      <div><span class=\"hl-mono\">Phone</span><b>SwiftUI · Compose</b></div>\n      <div><span class=\"hl-mono\">Desktop, next</span><b>Compose Desktop</b></div>\n    </div>\n\n    <section class=\"panel\" data-bd=\"horizonui\" data-reveal>\n      <div class=\"txt\"><span class=\"hl-tag\">Web · the source of truth</span><h2 class=\"hl-h2\">HorizonUI</h2>\n        <p class=\"hl-body\">A React 19 design system for desktop tooling and AI-assisted development apps: window chrome, dock panels, a code editor surface, data grids and a full set of agent components.</p>\n        <div class=\"facts\"><div><b>128</b><span>components</span></div><div><b>2</b><span>themes</span></div><div><b>2</b><span>densities</span></div></div>\n        <div style=\"display:flex;gap:12px\"><a class=\"hl-btn primary\" data-bd=\"hzui-site\">horizonui.dev <span class=\"arr\">→</span></a><a class=\"hl-btn\" data-bd=\"hzui-npm\">npm i @horizonloop/ui</a></div></div>\n      <div class=\"vis\"><img src=\"img/hzui-home.webp\" alt=\"HorizonUI website: tactile UI for IDEs\"></div>\n    </section>\n\n    <section class=\"panel flip\" data-bd=\"gpui\" data-reveal>\n      <div class=\"txt\"><span class=\"hl-tag\">Desktop · Rust</span><h2 class=\"hl-h2\">horizon-gpui</h2>\n        <p class=\"hl-body\">HorizonUI in plain Rust on GPUI, one crate per component family, with a glass kitchen-sink app and the tooling that keeps the port honest: frame times, headless shots, pixel diffs against the web.</p>\n        <a class=\"hl-btn\" data-bd=\"gpui-gh\">github.com/horizon-loop/horizon-gpui</a></div>\n      <div class=\"vis\"><img src=\"img/hzui-kitchensink.webp\" alt=\"HorizonUI kitchen sink, the visual target for the GPUI port\"></div>\n    </section>\n\n    <section class=\"panel\" data-bd=\"native\" data-reveal>\n      <div class=\"txt\"><span class=\"hl-tag\">Phone · native</span><h2 class=\"hl-h2\">Horizon Native</h2>\n        <p class=\"hl-body\">SwiftUI for iOS and macOS, Jetpack Compose for Android. 44pt touch targets, one raised tray per screen, Geist, and native behaviour on each platform.</p>\n        <a class=\"hl-btn\" data-bd=\"native-gh\">github.com/horizon-loop/horizon-native</a></div>\n      <div class=\"vis\"><div class=\"phones\"><img src=\"img/ios-session-dark.webp\" alt=\"iOS session screen\"><img src=\"img/android-agents-dark.webp\" alt=\"Android agents screen\"></div></div>\n    </section>\n\n    <section class=\"panel flip\" data-bd=\"desktop\" data-reveal>\n      <div class=\"txt\"><span class=\"hl-tag\">Desktop · in progress</span><h2 class=\"hl-h2\">Horizon Desktop</h2>\n        <p class=\"hl-body\">Compose Desktop for macOS, Windows and Linux, and SwiftUI for macOS, at the web's density. The web screens are the visual target.</p>\n        <span class=\"hl-chip\">In progress</span></div>\n      <div class=\"vis\"><div class=\"soon\"><div class=\"win\"><i></i><span></span></div></div></div>\n    </section>\n  </div>\n  <footer class=\"hl-foot\" data-bd=\"footer\"><div class=\"hl-wrap hl-between\" style=\"align-items:center\">\n    <span data-logo></span><span>Products: horizonui.dev · GitHub: horizon-loop</span><span>© 2026 HorizonLoop</span></div></footer>\n</main>\n<script>\nHL.paint(); HL.reveal();\nHL.dust(document.getElementById('dust'), { count: 2600, radius: .42, cx: .72, cy: .5, tilt: .3 });\n</script>\n",
+  "fa92bbf8c4ec89bb": "<style>\n.b { padding: 72px var(--pad) 96px; display: grid; gap: 28px; }\n.panel { border: 1px solid var(--line); border-radius: 24px; background: rgb(255 255 255 / .02); padding: 36px; position: relative; overflow: hidden; }\n.k { margin: 0 0 22px; }\n.grid12 { display: grid; grid-template-columns: repeat(12, 1fr); gap: 28px; }\n.lock { display: grid; place-items: center; height: 220px; border-radius: 18px; border: 1px solid var(--line); }\n.lock .hl-logo { font-size: 40px; gap: 18px; } .lock .hl-logo svg { width: 56px; height: 56px; }\n.lock.light { background: #f4f2fb; color: #07051a; } .lock.space { background: var(--space); }\n.lock.glow { background: radial-gradient(60% 90% at 50% 120%, var(--c1), transparent 70%), var(--space); }\n.icon { width: 120px; height: 120px; border-radius: 28px; display: grid; place-items: center; color: #fff;\n  background: radial-gradient(90% 90% at 50% 110%, var(--c2), var(--c1) 45%, var(--c0) 80%); box-shadow: inset 0 1px 0 rgb(255 255 255 / .25), 0 20px 60px -20px var(--c1); }\n.icon svg { width: 64px; height: 64px; }\n.sizes { display: flex; gap: 24px; align-items: end; color: var(--fg); }\n.anat { display: grid; grid-template-columns: 200px 1fr; gap: 28px; align-items: center; }\n.anat .m { width: 200px; height: 200px; color: #fff; filter: drop-shadow(0 0 24px var(--c1)); }\n.anat dl { margin: 0; display: grid; gap: 14px; } .anat dt { font: 500 12px/16px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c2); }\n.anat dd { margin: 2px 0 0; color: var(--muted); font-size: 15px; line-height: 24px; }\n.sw { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }\n.sw div { height: 112px; border-radius: 14px; border: 1px solid var(--line); padding: 12px; display: flex; flex-direction: column; justify-content: end; font: 12px/18px var(--mono); }\n.ramp { height: 64px; border-radius: 14px; background: linear-gradient(90deg, var(--space), var(--c0) 18%, var(--c1) 42%, var(--c2) 72%, #fff); margin-top: 12px; }\n.spec { display: grid; gap: 18px; } .spec div { display: grid; grid-template-columns: 170px 1fr; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 18px; }\n.bhwrap { height: 360px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); position: relative; }\n.bhwrap canvas { width: 100%; height: 100%; display: block; }\n.rules { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; } .rules li { display: grid; grid-template-columns: 28px 1fr; color: var(--muted); font-size: 15px; line-height: 24px; }\n.rules b { color: var(--fg); font-weight: 500; }\n</style>\n<main class=\"b\" data-bd=\"brand\">\n  <header class=\"hl-between\" data-bd=\"brand-head\">\n    <div><p class=\"hl-eyebrow\">Brand sheet · v2 · November 2026</p><h1 class=\"hl-h1\">HorizonLoop</h1></div>\n    <p class=\"hl-body\" style=\"max-width:30em\">A product studio named after the edge of a black hole. Space black, one light, Geist. The mark stays; everything around it is new.</p>\n  </header>\n\n  <section class=\"panel\" data-bd=\"lockups\">\n    <p class=\"hl-mono k\">01 · Logo</p>\n    <div class=\"grid12\">\n      <div class=\"lock space\" style=\"grid-column:span 4\" data-bd=\"lock-space\"><span data-logo></span></div>\n      <div class=\"lock glow\" style=\"grid-column:span 4\" data-bd=\"lock-glow\"><span data-logo></span></div>\n      <div class=\"lock light\" style=\"grid-column:span 4\" data-bd=\"lock-light\"><span data-logo></span></div>\n    </div>\n    <div class=\"hl-between\" style=\"margin-top:28px;align-items:center\">\n      <div class=\"sizes\" data-bd=\"sizes\"><span data-mark style=\"width:16px;height:16px\"></span><span data-mark style=\"width:24px;height:24px\"></span><span data-mark style=\"width:32px;height:32px\"></span><span data-mark style=\"width:48px;height:48px\"></span><span class=\"hl-mono\">16 · 24 · 32 · 48 px</span></div>\n      <div style=\"display:flex;gap:20px;align-items:center\"><div class=\"icon\" data-bd=\"app-icon\"><span data-mark style=\"width:64px;height:64px\"></span></div><span class=\"hl-mono\">App icon</span></div>\n    </div>\n    <p class=\"hl-body\" style=\"margin-top:20px;font-size:15px\">The name is set in Geist SemiBold at the mark's height, tracking −2%. The stencil wordmark from the 2024 brand book is retired.</p>\n  </section>\n\n  <div class=\"grid12\">\n    <section class=\"panel\" style=\"grid-column:span 6\" data-bd=\"anatomy\">\n      <p class=\"hl-mono k\">02 · The mark is a black hole</p>\n      <div class=\"anat\"><span class=\"m\" data-mark></span>\n        <dl><div><dt>Singularity</dt><dd>The solid core: what we build starts from one idea.</dd></div>\n          <div><dt>Accretion disk</dt><dd>The two swept blades: matter in orbit, lit by speed.</dd></div>\n          <div><dt>Event horizon</dt><dd>The ring between them: the line past which a product is real.</dd></div></dl></div>\n    </section>\n    <section class=\"panel\" style=\"grid-column:span 6;padding:0\" data-bd=\"motif\">\n      <div class=\"bhwrap\" style=\"border:0;border-radius:0;height:100%;min-height:340px\"><canvas id=\"bh\"></canvas>\n        <p class=\"hl-mono\" style=\"position:absolute;left:28px;top:24px;margin:0\">03 · Motif: the lensed disk, live WebGL</p></div>\n    </section>\n  </div>\n\n  <section class=\"panel\" data-bd=\"colour\">\n    <p class=\"hl-mono k\">04 · Colour: space, and one light</p>\n    <div class=\"sw\">\n      <div style=\"background:#05040b\"><b>Space</b>#05040B · page</div>\n      <div style=\"background:#0b0918\"><b>Ink</b>#0B0918 · surfaces</div>\n      <div style=\"background:#f2f0fa;color:#07051a\"><b>Starlight</b>#F2F0FA · text</div>\n      <div style=\"background:#a29ebb;color:#07051a\"><b>Dust</b>#A29EBB · muted text</div>\n      <div style=\"background:rgb(255 255 255 / .08)\"><b>Line</b>white 8% · borders</div>\n    </div>\n    <div class=\"sw\" style=\"margin-top:12px;grid-template-columns:repeat(4,1fr)\">\n      <div style=\"background:#2a0b6e\"><b>Deep violet</b>#2A0B6E · outer disk</div>\n      <div style=\"background:#5c21d4\"><b>Violet</b>#5C21D4 · the mark's violet</div>\n      <div style=\"background:#6e8cff;color:#07051a\"><b>Periwinkle</b>#6E8CFF · inner disk, links</div>\n      <div style=\"background:#fff;color:#07051a\"><b>White-hot</b>#FFFFFF · the core, primary button</div>\n    </div>\n    <div class=\"ramp\" data-bd=\"ramp\"></div>\n    <p class=\"hl-body\" style=\"margin-top:16px;font-size:15px\">Light only ever comes from the disk: gradients run dark violet to white, never the other way, and never on text longer than one word.</p>\n  </section>\n\n  <div class=\"grid12\">\n    <section class=\"panel\" style=\"grid-column:span 7\" data-bd=\"type\">\n      <p class=\"hl-mono k\">05 · Type: Geist and Geist Mono</p>\n      <div class=\"spec\">\n        <div><span class=\"hl-mono\">Display 96</span><span class=\"hl-display\" style=\"font-size:72px\">Past the horizon</span></div>\n        <div><span class=\"hl-mono\">H2 52</span><span class=\"hl-h2\" style=\"font-size:40px\">One design system</span></div>\n        <div><span class=\"hl-mono\">H3 26</span><span class=\"hl-h3\">Every surface you ship on</span></div>\n        <div><span class=\"hl-mono\">Body 17</span><span class=\"hl-body\">HorizonLoop is a product studio. We make HorizonUI and take on a few client builds a year.</span></div>\n        <div style=\"border:0;padding:0\"><span class=\"hl-mono\">Mono 12</span><span class=\"hl-eyebrow\" style=\"margin:0\">Sgr A* · RA 17h 45m 40s</span></div>\n      </div>\n    </section>\n    <section class=\"panel\" style=\"grid-column:span 5\" data-bd=\"motion\">\n      <p class=\"hl-mono k\">06 · Motion</p>\n      <ul class=\"rules\">\n        <li><span class=\"hl-mono\">01</span><span><b>Things orbit; nothing bounces.</b> Ease out on a long curve, cubic-bezier(.2, 0, 0, 1).</span></li>\n        <li><span class=\"hl-mono\">02</span><span><b>Scroll moves the camera.</b> The page falls toward the hole, crosses it, and meets it again at the end.</span></li>\n        <li><span class=\"hl-mono\">03</span><span><b>Particles are matter.</b> Dust rings orbit at Keplerian speed: inner fast, outer slow.</span></li>\n        <li><span class=\"hl-mono\">04</span><span><b>Reduced motion gets one still frame.</b> Every scene has a static pose.</span></li>\n      </ul>\n      <div style=\"display:flex;gap:10px;margin-top:28px;flex-wrap:wrap\" data-bd=\"ui\">\n        <a class=\"hl-btn primary\">Primary <span class=\"arr\">→</span></a><a class=\"hl-btn\">Secondary</a><span class=\"hl-chip\" style=\"align-self:center\">Chip</span>\n      </div>\n    </section>\n  </div>\n</main>\n<script>\nHL.paint();\nHLBlackHole(document.getElementById('bh'), { scale: .8, params: { dist: 24, incl: .14, zoom: 1.5 } });\n</script>\n",
+  "910f40eda6c5e7bb": "<style>\n:root { --pad: 22px; }\n.m-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 20; height: 64px; padding: 0 var(--pad); display: flex; align-items: center; justify-content: space-between;\n  background: linear-gradient(var(--space), rgb(5 4 11 / 0)); }\n.m-nav .hl-logo { height: 18px; }\n.burger { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-content: center; gap: 5px; background: rgb(255 255 255 / .03); }\n.burger i { width: 16px; height: 1.5px; background: var(--fg); display: block; }\n.hero { height: 100vh; position: relative; padding: 0 var(--pad); }\n.hero h1 { position: absolute; left: var(--pad); right: var(--pad); font: 500 52px/.96 var(--sans); letter-spacing: -.045em; margin: 0; }\n.hero .t { top: 96px; } .hero .b { bottom: 210px; text-align: right; }\n.hero .side { position: absolute; left: var(--pad); right: var(--pad); bottom: 48px; display: grid; gap: 18px; }\n.hero .side p { margin: 0; color: var(--muted); font-size: 15px; line-height: 24px; }\n.cross { height: 110vh; display: grid; place-items: center; } .cross p { position: sticky; top: 46%; margin: 0; }\n.sec { padding: 96px var(--pad); position: relative; }\n.sec h2 { font: 500 36px/1.05 var(--sans); letter-spacing: -.035em; margin: 0 0 28px; }\n.stack { display: grid; gap: 14px; }\n.hl-card .hl-meta { padding: 16px 18px 20px; } .hl-card .hl-h3 { font-size: 21px; }\n.rows .hl-row { grid-template-columns: 36px 1fr 20px; padding: 18px 0; gap: 12px; } .rows .hl-row .t { font-size: 19px; } .rows .hl-row .d { display: none; }\n.close { height: 100vh; display: grid; align-content: end; padding: 0 var(--pad) 64px; gap: 20px; }\n.close h2 { font: 500 52px/.98 var(--sans); letter-spacing: -.045em; margin: 0; }\n.hl-btn { justify-content: center; }\n</style>\n<canvas class=\"hl-stage\" id=\"bh\" aria-hidden=\"true\"></canvas>\n<canvas class=\"hl-stage\" id=\"dust\" aria-hidden=\"true\" style=\"opacity:0\"></canvas>\n<header class=\"m-nav\" data-bd=\"nav\"><span data-logo></span><button class=\"burger\" data-bd=\"menu\" aria-label=\"Menu\"><i></i><i></i></button></header>\n<div class=\"hl-scroll\" id=\"sc\" data-bd=\"home-mobile\">\n  <section class=\"hero\" data-bd=\"hero\">\n    <h1 class=\"t\" id=\"h-top\" data-bd=\"headline-top\">We build past</h1>\n    <h1 class=\"b\" id=\"h-bot\" data-bd=\"headline-bottom\">the event <span class=\"hl-glow-text\">horizon.</span></h1>\n    <div class=\"side\" id=\"h-side\">\n      <p data-bd=\"hero-lead\">A product studio. We make HorizonUI for React, Rust and native apps, and take on a few client builds a year.</p>\n      <a class=\"hl-btn primary\" data-bd=\"hero-primary\">See what we build <span class=\"arr\">→</span></a>\n    </div>\n  </section>\n  <section class=\"cross\" data-bd=\"crossing\"><p id=\"cross\"><span class=\"hl-eyebrow\" style=\"margin:0\">Crossing the event horizon</span></p></section>\n  <section class=\"sec\" id=\"products\" data-bd=\"products\">\n    <p class=\"hl-eyebrow\">What we build</p><h2>One design system.<br><span style=\"color:var(--muted)\">Every surface.</span></h2>\n    <div class=\"stack\">\n      <article class=\"hl-card\" data-bd=\"p-horizonui\" data-reveal><div class=\"hl-shot\"><img src=\"img/hzui-kitchensink.webp\" alt=\"HorizonUI kitchen sink\"></div><div class=\"hl-meta\"><span class=\"hl-tag\">React · npm</span><h3 class=\"hl-h3\" style=\"margin-top:6px\">HorizonUI</h3></div></article>\n      <article class=\"hl-card\" data-bd=\"p-native\" data-reveal><div class=\"hl-shot\" style=\"display:flex;gap:10px;justify-content:center;align-items:end;padding-top:18px;background:radial-gradient(70% 90% at 50% 100%,rgb(110 140 255 / .3),transparent 70%),var(--ink)\"><img src=\"img/ios-session-dark.webp\" alt=\"iOS\" style=\"width:36%;height:auto;border-radius:16px 16px 0 0;border:1px solid var(--line-2)\"><img src=\"img/android-agents-dark.webp\" alt=\"Android\" style=\"width:36%;height:auto;border-radius:16px 16px 0 0;border:1px solid var(--line-2)\"></div><div class=\"hl-meta\"><span class=\"hl-tag\">SwiftUI · Compose</span><h3 class=\"hl-h3\" style=\"margin-top:6px\">Horizon Native</h3></div></article>\n      <article class=\"hl-card\" data-bd=\"p-gpui\" data-reveal><div class=\"hl-meta\"><span class=\"hl-tag\">Rust · GPUI</span><h3 class=\"hl-h3\" style=\"margin-top:6px\">horizon-gpui</h3><p class=\"hl-body\" style=\"font-size:15px;margin-top:6px\">HorizonUI in plain Rust for native desktop apps.</p></div></article>\n    </div>\n  </section>\n  <section class=\"sec\" data-bd=\"services\">\n    <p class=\"hl-eyebrow\">Client work</p><h2>We also build yours.</h2>\n    <div class=\"hl-rows rows\">\n      <div class=\"hl-row\" data-bd=\"s-design\"><span class=\"n\">01</span><span class=\"t\">Product design</span><span>→</span></div>\n      <div class=\"hl-row\" data-bd=\"s-web\"><span class=\"n\">02</span><span class=\"t\">Web apps</span><span>→</span></div>\n      <div class=\"hl-row\" data-bd=\"s-desktop\"><span class=\"n\">03</span><span class=\"t\">Desktop apps</span><span>→</span></div>\n      <div class=\"hl-row\" data-bd=\"s-mobile\"><span class=\"n\">04</span><span class=\"t\">Mobile apps</span><span>→</span></div>\n      <div class=\"hl-row\" data-bd=\"s-system\"><span class=\"n\">05</span><span class=\"t\">Design systems</span><span>→</span></div>\n      <div class=\"hl-row\" data-bd=\"s-agents\"><span class=\"n\">06</span><span class=\"t\">Agent interfaces</span><span>→</span></div>\n    </div>\n  </section>\n  <section class=\"close\" id=\"close\" data-bd=\"close\">\n    <p class=\"hl-eyebrow\" style=\"margin:0\">Contact</p><h2>Bring us<br>the hard one.</h2>\n    <a class=\"hl-btn primary\" data-bd=\"close-email\">hello@horizonloop.com</a>\n    <a class=\"hl-btn\" data-bd=\"close-cal\">Book a call</a>\n  </section>\n</div>\n<script>\nHL.paint();\nconst sc = document.getElementById('sc'), $ = (id) => document.getElementById(id);\nconst bh = HLBlackHole($('bh'), { scale: .55 }), dust = HL.dust($('dust'), { count: 1200, radius: .44, cx: .5, cy: .3 });\nconst sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };\nconst mix = (a, b, t) => a + (b - a) * t;\nfunction frame() {\n  const vh = sc.clientHeight, s = sc.scrollTop / vh, closeS = ($('close').offsetTop - sc.scrollTop) / vh;\n  const e = sm(0, 1.7, s), dive = 1 - sm(1.25, 1.85, s), back = 1 - sm(.15, 1, closeS);\n  const a1 = { dist: mix(30, 5.2, e), incl: mix(.12, .42, e), zoom: mix(1.15, .85, e), yaw: 0, shiftX: 0, shiftY: .02 };\n  const a3 = { dist: 30, incl: -.13, zoom: 1.2, yaw: .55, shiftX: .05, shiftY: .2 };\n  bh.set({ ...(back > dive ? a3 : a1), fade: Math.max(dive, back), glow: 1 });\n  const prod = $('products'), pEnd = (prod.offsetTop + prod.offsetHeight - sc.scrollTop) / vh;\n  $('dust').style.opacity = sm(1.8, 2.4, s) * sm(.2, .9, pEnd); dust.set({ form: sm(1.8, 2.8, s) });\n  const f = 1 - sm(0, .5, s);\n  ['h-top', 'h-bot', 'h-side'].forEach((id) => { $(id).style.opacity = f; });\n  $('cross').style.opacity = sm(1.0, 1.4, s) * (1 - sm(1.75, 2.1, s));\n}\nsc.addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });\nframe(); HL.reveal(sc);\n</script>\n",
+  "9aa8452da468ec9c": "<style>\n.b { padding: 72px var(--pad) 96px; display: grid; gap: 28px; }\n.panel { border: 1px solid var(--line); border-radius: 24px; background: rgb(255 255 255 / .02); padding: 36px; position: relative; overflow: hidden; }\n.k { margin: 0 0 22px; }\n.grid12 { display: grid; grid-template-columns: repeat(12, 1fr); gap: 28px; }\n.lock { display: grid; place-items: center; height: 220px; border-radius: 18px; border: 1px solid var(--line); }\n.lock .hl-logo { height: 36px; } .b > header .hl-logo { height: 64px; }\n.lock.light { background: #f4f2fb; color: #07051a; } .lock.space { background: var(--space); }\n.lock.glow { background: radial-gradient(60% 90% at 50% 120%, var(--c1), transparent 70%), var(--space); }\n.icon { width: 120px; height: 120px; border-radius: 28px; display: grid; place-items: center; color: #fff;\n  background: radial-gradient(90% 90% at 50% 110%, var(--c2), var(--c1) 45%, var(--c0) 80%); box-shadow: inset 0 1px 0 rgb(255 255 255 / .25), 0 20px 60px -20px var(--c1); }\n.icon svg { width: 64px; height: 64px; }\n.sizes { display: flex; gap: 24px; align-items: end; color: var(--fg); }\n.anat { display: grid; grid-template-columns: 200px 1fr; gap: 28px; align-items: center; }\n.anat .m { width: 200px; height: 200px; color: #fff; filter: drop-shadow(0 0 24px var(--c1)); }\n.anat dl { margin: 0; display: grid; gap: 14px; } .anat dt { font: 500 12px/16px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c2); }\n.anat dd { margin: 2px 0 0; color: var(--muted); font-size: 15px; line-height: 24px; }\n.sw { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }\n.sw div { height: 112px; border-radius: 14px; border: 1px solid var(--line); padding: 12px; display: flex; flex-direction: column; justify-content: end; font: 12px/18px var(--mono); }\n.ramp { height: 64px; border-radius: 14px; background: linear-gradient(90deg, var(--space), var(--c0) 18%, var(--c1) 42%, var(--c2) 72%, #fff); margin-top: 12px; }\n.spec { display: grid; gap: 18px; } .spec div { display: grid; grid-template-columns: 170px 1fr; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 18px; }\n.bhwrap { height: 360px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); position: relative; }\n.bhwrap canvas { width: 100%; height: 100%; display: block; }\n.rules { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; } .rules li { display: grid; grid-template-columns: 28px 1fr; color: var(--muted); font-size: 15px; line-height: 24px; }\n.rules b { color: var(--fg); font-weight: 500; }\n</style>\n<main class=\"b\" data-bd=\"brand\">\n  <header class=\"hl-between\" data-bd=\"brand-head\">\n    <div><p class=\"hl-eyebrow\">Brand sheet · v2 · November 2026</p><h1 style=\"margin:0;line-height:0\"><span data-logo></span></h1></div>\n    <p class=\"hl-body\" style=\"max-width:30em\">A product studio named after the edge of a black hole. Space black, one light, Geist. The logo stays as drawn; everything around it is new.</p>\n  </header>\n\n  <section class=\"panel\" data-bd=\"lockups\">\n    <p class=\"hl-mono k\">01 · Logo</p>\n    <div class=\"grid12\">\n      <div class=\"lock space\" style=\"grid-column:span 4\" data-bd=\"lock-space\"><span data-logo></span></div>\n      <div class=\"lock glow\" style=\"grid-column:span 4\" data-bd=\"lock-glow\"><span data-logo></span></div>\n      <div class=\"lock light\" style=\"grid-column:span 4\" data-bd=\"lock-light\"><span data-logo></span></div>\n    </div>\n    <div class=\"hl-between\" style=\"margin-top:28px;align-items:center\">\n      <div class=\"sizes\" data-bd=\"sizes\"><span data-mark style=\"width:16px;height:16px\"></span><span data-mark style=\"width:24px;height:24px\"></span><span data-mark style=\"width:32px;height:32px\"></span><span data-mark style=\"width:48px;height:48px\"></span><span class=\"hl-mono\">16 · 24 · 32 · 48 px</span></div>\n      <div style=\"display:flex;gap:20px;align-items:center\"><div class=\"icon\" data-bd=\"app-icon\"><span data-mark style=\"width:64px;height:64px\"></span></div><span class=\"hl-mono\">App icon</span></div>\n    </div>\n    <p class=\"hl-body\" style=\"margin-top:20px;font-size:15px\">The 2024 lockup, unchanged: the mark and the stencil wordmark, with LOOP's double O drawn as one track. Use it as drawn; never retype the name.</p>\n  </section>\n\n  <div class=\"grid12\">\n    <section class=\"panel\" style=\"grid-column:span 6\" data-bd=\"anatomy\">\n      <p class=\"hl-mono k\">02 · The mark is a black hole</p>\n      <div class=\"anat\"><span class=\"m\" data-mark></span>\n        <dl><div><dt>Singularity</dt><dd>The solid core: what we build starts from one idea.</dd></div>\n          <div><dt>Accretion disk</dt><dd>The two swept blades: matter in orbit, lit by speed.</dd></div>\n          <div><dt>Event horizon</dt><dd>The ring between them: the line past which a product is real.</dd></div></dl></div>\n    </section>\n    <section class=\"panel\" style=\"grid-column:span 6;padding:0\" data-bd=\"motif\">\n      <div class=\"bhwrap\" style=\"border:0;border-radius:0;height:100%;min-height:340px\"><canvas id=\"bh\"></canvas>\n        <p class=\"hl-mono\" style=\"position:absolute;left:28px;top:24px;margin:0\">03 · Motif: the lensed disk, live WebGL</p></div>\n    </section>\n  </div>\n\n  <section class=\"panel\" data-bd=\"colour\">\n    <p class=\"hl-mono k\">04 · Colour: space, and one light</p>\n    <div class=\"sw\">\n      <div style=\"background:#05040b\"><b>Space</b>#05040B · page</div>\n      <div style=\"background:#0b0918\"><b>Ink</b>#0B0918 · surfaces</div>\n      <div style=\"background:#f2f0fa;color:#07051a\"><b>Starlight</b>#F2F0FA · text</div>\n      <div style=\"background:#a29ebb;color:#07051a\"><b>Dust</b>#A29EBB · muted text</div>\n      <div style=\"background:rgb(255 255 255 / .08)\"><b>Line</b>white 8% · borders</div>\n    </div>\n    <div class=\"sw\" style=\"margin-top:12px;grid-template-columns:repeat(4,1fr)\">\n      <div style=\"background:#2a0b6e\"><b>Deep violet</b>#2A0B6E · outer disk</div>\n      <div style=\"background:#5c21d4\"><b>Violet</b>#5C21D4 · the mark's violet</div>\n      <div style=\"background:#6e8cff;color:#07051a\"><b>Periwinkle</b>#6E8CFF · inner disk, links</div>\n      <div style=\"background:#fff;color:#07051a\"><b>White-hot</b>#FFFFFF · the core, primary button</div>\n    </div>\n    <div class=\"ramp\" data-bd=\"ramp\"></div>\n    <p class=\"hl-body\" style=\"margin-top:16px;font-size:15px\">Light only ever comes from the disk: gradients run dark violet to white, never the other way, and never on text longer than one word.</p>\n  </section>\n\n  <div class=\"grid12\">\n    <section class=\"panel\" style=\"grid-column:span 7\" data-bd=\"type\">\n      <p class=\"hl-mono k\">05 · Type: Geist and Geist Mono</p>\n      <div class=\"spec\">\n        <div><span class=\"hl-mono\">Display 96</span><span class=\"hl-display\" style=\"font-size:72px\">Past the horizon</span></div>\n        <div><span class=\"hl-mono\">H2 52</span><span class=\"hl-h2\" style=\"font-size:40px\">One design system</span></div>\n        <div><span class=\"hl-mono\">H3 26</span><span class=\"hl-h3\">Every surface you ship on</span></div>\n        <div><span class=\"hl-mono\">Body 17</span><span class=\"hl-body\">HorizonLoop is a product studio. We make HorizonUI and take on a few client builds a year.</span></div>\n        <div style=\"border:0;padding:0\"><span class=\"hl-mono\">Mono 12</span><span class=\"hl-eyebrow\" style=\"margin:0\">Sgr A* · RA 17h 45m 40s</span></div>\n      </div>\n    </section>\n    <section class=\"panel\" style=\"grid-column:span 5\" data-bd=\"motion\">\n      <p class=\"hl-mono k\">06 · Motion</p>\n      <ul class=\"rules\">\n        <li><span class=\"hl-mono\">01</span><span><b>Things orbit; nothing bounces.</b> Ease out on a long curve, cubic-bezier(.2, 0, 0, 1).</span></li>\n        <li><span class=\"hl-mono\">02</span><span><b>Scroll moves the camera.</b> The page falls toward the hole, crosses it, and meets it again at the end.</span></li>\n        <li><span class=\"hl-mono\">03</span><span><b>Particles are matter.</b> Dust rings orbit at Keplerian speed: inner fast, outer slow.</span></li>\n        <li><span class=\"hl-mono\">04</span><span><b>Reduced motion gets one still frame.</b> Every scene has a static pose.</span></li>\n      </ul>\n      <div style=\"display:flex;gap:10px;margin-top:28px;flex-wrap:wrap\" data-bd=\"ui\">\n        <a class=\"hl-btn primary\">Primary <span class=\"arr\">→</span></a><a class=\"hl-btn\">Secondary</a><span class=\"hl-chip\" style=\"align-self:center\">Chip</span>\n      </div>\n    </section>\n  </div>\n</main>\n<script>\nHL.paint();\nHLBlackHole(document.getElementById('bh'), { scale: .8, params: { dist: 24, incl: .14, zoom: 1.5 } });\n</script>\n"
+ }
+}

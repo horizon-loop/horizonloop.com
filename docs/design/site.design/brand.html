@@ -1,0 +1,108 @@
+<style>
+.b { padding: 72px var(--pad) 96px; display: grid; gap: 28px; }
+.panel { border: 1px solid var(--line); border-radius: 24px; background: rgb(255 255 255 / .02); padding: 36px; position: relative; overflow: hidden; }
+.k { margin: 0 0 22px; }
+.grid12 { display: grid; grid-template-columns: repeat(12, 1fr); gap: 28px; }
+.lock { display: grid; place-items: center; height: 220px; border-radius: 18px; border: 1px solid var(--line); }
+.lock .hl-logo { height: 36px; } .b > header .hl-logo { height: 64px; }
+.lock.light { background: #f4f2fb; color: #07051a; } .lock.space { background: var(--space); }
+.lock.glow { background: radial-gradient(60% 90% at 50% 120%, var(--c1), transparent 70%), var(--space); }
+.icon { width: 120px; height: 120px; border-radius: 28px; display: grid; place-items: center; color: #fff;
+  background: radial-gradient(90% 90% at 50% 110%, var(--c2), var(--c1) 45%, var(--c0) 80%); box-shadow: inset 0 1px 0 rgb(255 255 255 / .25), 0 20px 60px -20px var(--c1); }
+.icon svg { width: 64px; height: 64px; }
+.sizes { display: flex; gap: 24px; align-items: end; color: var(--fg); }
+.anat { display: grid; grid-template-columns: 200px 1fr; gap: 28px; align-items: center; }
+.anat .m { width: 200px; height: 200px; color: #fff; filter: drop-shadow(0 0 24px var(--c1)); }
+.anat dl { margin: 0; display: grid; gap: 14px; } .anat dt { font: 500 12px/16px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c2); }
+.anat dd { margin: 2px 0 0; color: var(--muted); font-size: 15px; line-height: 24px; }
+.sw { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.sw div { height: 112px; border-radius: 14px; border: 1px solid var(--line); padding: 12px; display: flex; flex-direction: column; justify-content: end; font: 12px/18px var(--mono); }
+.ramp { height: 64px; border-radius: 14px; background: linear-gradient(90deg, var(--space), var(--c0) 18%, var(--c1) 42%, var(--c2) 72%, #fff); margin-top: 12px; }
+.spec { display: grid; gap: 18px; } .spec div { display: grid; grid-template-columns: 170px 1fr; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 18px; }
+.bhwrap { height: 360px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); position: relative; }
+.bhwrap canvas { width: 100%; height: 100%; display: block; }
+.rules { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; } .rules li { display: grid; grid-template-columns: 28px 1fr; color: var(--muted); font-size: 15px; line-height: 24px; }
+.rules b { color: var(--fg); font-weight: 500; }
+</style>
+<main class="b" data-bd="brand">
+  <header class="hl-between" data-bd="brand-head">
+    <div><p class="hl-eyebrow">Brand sheet · v2 · November 2026</p><h1 style="margin:0;line-height:0"><span data-logo></span></h1></div>
+    <p class="hl-body" style="max-width:30em">A product studio named after the edge of a black hole. Space black, one light, Geist. The logo stays as drawn; everything around it is new.</p>
+  </header>
+
+  <section class="panel" data-bd="lockups">
+    <p class="hl-mono k">01 · Logo</p>
+    <div class="grid12">
+      <div class="lock space" style="grid-column:span 4" data-bd="lock-space"><span data-logo></span></div>
+      <div class="lock glow" style="grid-column:span 4" data-bd="lock-glow"><span data-logo></span></div>
+      <div class="lock light" style="grid-column:span 4" data-bd="lock-light"><span data-logo></span></div>
+    </div>
+    <div class="hl-between" style="margin-top:28px;align-items:center">
+      <div class="sizes" data-bd="sizes"><span data-mark style="width:16px;height:16px"></span><span data-mark style="width:24px;height:24px"></span><span data-mark style="width:32px;height:32px"></span><span data-mark style="width:48px;height:48px"></span><span class="hl-mono">16 · 24 · 32 · 48 px</span></div>
+      <div style="display:flex;gap:20px;align-items:center"><div class="icon" data-bd="app-icon"><span data-mark style="width:64px;height:64px"></span></div><span class="hl-mono">App icon</span></div>
+    </div>
+    <p class="hl-body" style="margin-top:20px;font-size:15px">The 2024 lockup, unchanged: the mark and the stencil wordmark, with LOOP's double O drawn as one track. Use it as drawn; never retype the name.</p>
+  </section>
+
+  <div class="grid12">
+    <section class="panel" style="grid-column:span 6" data-bd="anatomy">
+      <p class="hl-mono k">02 · The mark is a black hole</p>
+      <div class="anat"><span class="m" data-mark></span>
+        <dl><div><dt>Singularity</dt><dd>The solid core: what we build starts from one idea.</dd></div>
+          <div><dt>Accretion disk</dt><dd>The two swept blades: matter in orbit, lit by speed.</dd></div>
+          <div><dt>Event horizon</dt><dd>The ring between them: the line past which a product is real.</dd></div></dl></div>
+    </section>
+    <section class="panel" style="grid-column:span 6;padding:0" data-bd="motif">
+      <div class="bhwrap" style="border:0;border-radius:0;height:100%;min-height:340px"><canvas id="bh"></canvas>
+        <p class="hl-mono" style="position:absolute;left:28px;top:24px;margin:0">03 · Motif: the lensed disk, live WebGL</p></div>
+    </section>
+  </div>
+
+  <section class="panel" data-bd="colour">
+    <p class="hl-mono k">04 · Colour: space, and one light</p>
+    <div class="sw">
+      <div style="background:#05040b"><b>Space</b>#05040B · page</div>
+      <div style="background:#0b0918"><b>Ink</b>#0B0918 · surfaces</div>
+      <div style="background:#f2f0fa;color:#07051a"><b>Starlight</b>#F2F0FA · text</div>
+      <div style="background:#a29ebb;color:#07051a"><b>Dust</b>#A29EBB · muted text</div>
+      <div style="background:rgb(255 255 255 / .08)"><b>Line</b>white 8% · borders</div>
+    </div>
+    <div class="sw" style="margin-top:12px;grid-template-columns:repeat(4,1fr)">
+      <div style="background:#2a0b6e"><b>Deep violet</b>#2A0B6E · outer disk</div>
+      <div style="background:#5c21d4"><b>Violet</b>#5C21D4 · the mark's violet</div>
+      <div style="background:#6e8cff;color:#07051a"><b>Periwinkle</b>#6E8CFF · inner disk, links</div>
+      <div style="background:#fff;color:#07051a"><b>White-hot</b>#FFFFFF · the core, primary button</div>
+    </div>
+    <div class="ramp" data-bd="ramp"></div>
+    <p class="hl-body" style="margin-top:16px;font-size:15px">Light only ever comes from the disk: gradients run dark violet to white, never the other way, and never on text longer than one word.</p>
+  </section>
+
+  <div class="grid12">
+    <section class="panel" style="grid-column:span 7" data-bd="type">
+      <p class="hl-mono k">05 · Type: Geist and Geist Mono</p>
+      <div class="spec">
+        <div><span class="hl-mono">Display 96</span><span class="hl-display" style="font-size:72px">Past the horizon</span></div>
+        <div><span class="hl-mono">H2 52</span><span class="hl-h2" style="font-size:40px">One design system</span></div>
+        <div><span class="hl-mono">H3 26</span><span class="hl-h3">Every surface you ship on</span></div>
+        <div><span class="hl-mono">Body 17</span><span class="hl-body">HorizonLoop is a product studio. We make HorizonUI and take on a few client builds a year.</span></div>
+        <div style="border:0;padding:0"><span class="hl-mono">Mono 12</span><span class="hl-eyebrow" style="margin:0">Sgr A* · RA 17h 45m 40s</span></div>
+      </div>
+    </section>
+    <section class="panel" style="grid-column:span 5" data-bd="motion">
+      <p class="hl-mono k">06 · Motion</p>
+      <ul class="rules">
+        <li><span class="hl-mono">01</span><span><b>Things orbit; nothing bounces.</b> Ease out on a long curve, cubic-bezier(.2, 0, 0, 1).</span></li>
+        <li><span class="hl-mono">02</span><span><b>Scroll moves the camera.</b> The page falls toward the hole, crosses it, and meets it again at the end.</span></li>
+        <li><span class="hl-mono">03</span><span><b>Particles are matter.</b> Dust rings orbit at Keplerian speed: inner fast, outer slow.</span></li>
+        <li><span class="hl-mono">04</span><span><b>Reduced motion gets one still frame.</b> Every scene has a static pose.</span></li>
+      </ul>
+      <div style="display:flex;gap:10px;margin-top:28px;flex-wrap:wrap" data-bd="ui">
+        <a class="hl-btn primary">Primary <span class="arr">→</span></a><a class="hl-btn">Secondary</a><span class="hl-chip" style="align-self:center">Chip</span>
+      </div>
+    </section>
+  </div>
+</main>
+<script>
+HL.paint();
+HLBlackHole(document.getElementById('bh'), { scale: .8, params: { dist: 24, incl: .14, zoom: 1.5 } });
+</script>

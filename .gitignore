@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+# The 2024 brand book PDFs stay private.
+*.pdf
+# bluedoc page snapshots (140 MB of review renders) stay local.
+docs/website.bluedoc.snapshots/

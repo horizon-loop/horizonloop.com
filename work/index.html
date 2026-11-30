@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work · HorizonLoop</title>
+  <meta name="description" content="Shipped work from HorizonLoop: Apollo and HorizonUI's agent components, CRISP for Claude, the HorizonUI website and docs, Horizon Mobile and horizon-gpui.">
+  <meta property="og:title" content="Work · HorizonLoop">
+  <meta property="og:image" content="https://horizonloop.com/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#05040b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/pages/work.js"></script>
+</head>
+<body>
+  <!-- @nav:work -->
+  <main>
+    <section class="band band-work"><canvas id="bh" aria-hidden="true"></canvas>
+      <div class="hl-wrap"><p class="hl-eyebrow">Work</p><h1 class="hl-h1">Shipped, and<br>still orbiting.</h1>
+        <p class="hl-lead" style="margin-top:20px">Agents and the tools around them first, then the kit we build them with. Client builds join them here.</p></div>
+    </section>
+    <div class="hl-wrap">
+      <div class="cases">
+        <a class="hl-card big" href="https://horizonui.dev/" data-reveal><div class="hl-shot"><img src="/src/assets/img/apollo.webp" alt="Apollo working in an IDE: editing InvoiceService.kt and asking before it runs the tests"></div>
+          <div class="hl-meta"><span class="hl-tag">Agent interface · 2026</span><span class="hl-mono">HorizonUI</span>
+            <h2 class="hl-h3">Apollo: an agent that asks first</h2><p class="hl-body">HorizonUI's demo agent edits code, shows its thinking and tool runs, and asks before it runs anything outside the workspace.</p></div></a>
+        <a class="hl-card" href="https://github.com/horizon-loop/crisp-plugin" data-reveal><div class="hl-shot"><pre class="code" aria-hidden="true"><b>&gt;</b> /crisp 2
+
+<em>1</em> Answer first.
+<em>2</em> Say it once.
+<em>3</em> Keep what changes action.
+   <s>… ten checkable rules</s>
+<em>10</em> Stop.</pre></div>
+          <div class="hl-meta"><span class="hl-tag">Claude plugin · 2026</span><span class="hl-mono">Open source</span>
+            <h2 class="hl-h3">CRISP for Claude</h2><p class="hl-body">A writing protocol as a Claude skill: ten checkable rules that make answers read like an engineer, not a chatbot.</p></div></a>
+        <a class="hl-card" href="https://horizonui.dev/" data-reveal><div class="hl-shot"><img src="/src/assets/img/hzui-home.webp" alt="HorizonUI website home: tactile UI for IDEs"></div>
+          <div class="hl-meta"><span class="hl-tag">Website · Brand · 2026</span><span class="hl-mono">horizonui.dev</span>
+            <h2 class="hl-h3">HorizonUI website</h2><p class="hl-body">A planet-edge hero, a live IDE window and a docs app with a page per component.</p></div></a>
+        <a class="hl-card" href="https://horizonui.dev/docs/" data-reveal><div class="hl-shot"><img src="/src/assets/img/hzui-docs.webp" alt="HorizonUI docs: Getting started" loading="lazy"></div>
+          <div class="hl-meta"><span class="hl-tag">Docs · 2026</span><span class="hl-mono">React</span>
+            <h2 class="hl-h3">Docs, a page per component</h2><p class="hl-body">Live preview, examples, props, keyboard and runtimes for each of 128 components.</p></div></a>
+        <a class="hl-card" href="https://horizonui.dev/kitchensink/" data-reveal><div class="hl-shot"><img src="/src/assets/img/hzui-kitchensink.webp" alt="HorizonUI kitchen sink" loading="lazy"></div>
+          <div class="hl-meta"><span class="hl-tag">Design system · 2026</span><span class="hl-mono">Open source</span>
+            <h2 class="hl-h3">Every component, live</h2><p class="hl-body">The kitchen sink: every variant, size and state, light and dark, side by side.</p></div></a>
+        <a class="hl-card" href="https://github.com/horizon-loop/horizon-native" data-reveal><div class="hl-shot"><div class="phones"><img src="/src/assets/img/ios-session-dark.webp" alt="Horizon Mobile session screen on iOS" loading="lazy"><img src="/src/assets/img/android-agents-dark.webp" alt="Horizon Mobile agents screen on Android" loading="lazy"></div></div>
+          <div class="hl-meta"><span class="hl-tag">Mobile · 2026</span><span class="hl-mono">SwiftUI · Compose</span>
+            <h2 class="hl-h3">Horizon Mobile</h2><p class="hl-body">HorizonUI on the phone: 44pt targets, one raised tray per screen, native behaviour.</p></div></a>
+        <a class="hl-card" href="https://github.com/horizon-loop/horizon-gpui" data-reveal><div class="hl-shot"><pre class="code"><b>use</b> horizon_core::{ActiveTheme, Theme, ThemeName, ThemeOptions};
+
+<em>horizon_core::infra::init</em>(ThemeOptions::new(ThemeName::Dark).glass(<b>true</b>), cx);
+<b>let</b> root = <em>horizon_core::infra::window_root</em>(content, window, cx);
+Button::new("after", "After").on_click(|_, _, _| { <s>/* … */</s> });
+Theme::set(ThemeName::Light, cx);</pre></div>
+          <div class="hl-meta"><span class="hl-tag">Desktop · 2026</span><span class="hl-mono">Rust · GPUI</span>
+            <h2 class="hl-h3">horizon-gpui</h2><p class="hl-body">The design system in plain Rust, with frame-time checks and web-vs-native pixel diffs.</p></div></a>
+        <div class="hl-card big" data-reveal><div class="yours">
+          <span data-mark></span>
+          <h2 class="hl-h2" style="font-size:40px">Your product, next.</h2>
+          <a class="hl-btn primary" href="/contact/">Start a project <span class="arr" aria-hidden="true">→</span></a></div></div>
+      </div>
+    </div>
+  </main>
+  <!-- @footer -->
+</body>
+</html>

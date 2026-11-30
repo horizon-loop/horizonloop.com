@@ -1,0 +1,81 @@
+<style>
+:root { --pad: 22px; }
+.m-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 20; height: 64px; padding: 0 var(--pad); display: flex; align-items: center; justify-content: space-between;
+  background: linear-gradient(var(--space), rgb(5 4 11 / 0)); }
+.m-nav .hl-logo { height: 18px; }
+.burger { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-content: center; gap: 5px; background: rgb(255 255 255 / .03); }
+.burger i { width: 16px; height: 1.5px; background: var(--fg); display: block; }
+.hero { height: 100vh; position: relative; padding: 0 var(--pad); }
+.hero h1 { position: absolute; left: var(--pad); right: var(--pad); font: 500 52px/.96 var(--sans); letter-spacing: -.045em; margin: 0; }
+.hero .t { top: 96px; } .hero .b { bottom: 210px; text-align: right; }
+.hero .side { position: absolute; left: var(--pad); right: var(--pad); bottom: 48px; display: grid; gap: 18px; }
+.hero .side p { margin: 0; color: var(--muted); font-size: 15px; line-height: 24px; }
+.cross { height: 110vh; display: grid; place-items: center; } .cross p { position: sticky; top: 46%; margin: 0; }
+.sec { padding: 96px var(--pad); position: relative; }
+.sec h2 { font: 500 36px/1.05 var(--sans); letter-spacing: -.035em; margin: 0 0 28px; }
+.stack { display: grid; gap: 14px; }
+.hl-card .hl-meta { padding: 16px 18px 20px; } .hl-card .hl-h3 { font-size: 21px; }
+.rows .hl-row { grid-template-columns: 36px 1fr 20px; padding: 18px 0; gap: 12px; } .rows .hl-row .t { font-size: 19px; } .rows .hl-row .d { display: none; }
+.close { height: 100vh; display: grid; align-content: end; padding: 0 var(--pad) 64px; gap: 20px; }
+.close h2 { font: 500 52px/.98 var(--sans); letter-spacing: -.045em; margin: 0; }
+.hl-btn { justify-content: center; }
+</style>
+<canvas class="hl-stage" id="bh" aria-hidden="true"></canvas>
+<canvas class="hl-stage" id="dust" aria-hidden="true" style="opacity:0"></canvas>
+<header class="m-nav" data-bd="nav"><span data-logo></span><button class="burger" data-bd="menu" aria-label="Menu"><i></i><i></i></button></header>
+<div class="hl-scroll" id="sc" data-bd="home-mobile">
+  <section class="hero" data-bd="hero">
+    <h1 class="t" id="h-top" data-bd="headline-top">We build past</h1>
+    <h1 class="b" id="h-bot" data-bd="headline-bottom">the event <span class="hl-glow-text">horizon.</span></h1>
+    <div class="side" id="h-side">
+      <p data-bd="hero-lead">A product studio. We make HorizonUI for React, Rust and native apps, and take on a few client builds a year.</p>
+      <a class="hl-btn primary" data-bd="hero-primary">See what we build <span class="arr">→</span></a>
+    </div>
+  </section>
+  <section class="cross" data-bd="crossing"><p id="cross"><span class="hl-eyebrow" style="margin:0">Crossing the event horizon</span></p></section>
+  <section class="sec" id="products" data-bd="products">
+    <p class="hl-eyebrow">What we build</p><h2>One design system.<br><span style="color:var(--muted)">Every surface.</span></h2>
+    <div class="stack">
+      <article class="hl-card" data-bd="p-horizonui" data-reveal><div class="hl-shot"><img src="img/hzui-kitchensink.webp" alt="HorizonUI kitchen sink"></div><div class="hl-meta"><span class="hl-tag">React · npm</span><h3 class="hl-h3" style="margin-top:6px">HorizonUI</h3></div></article>
+      <article class="hl-card" data-bd="p-native" data-reveal><div class="hl-shot" style="display:flex;gap:10px;justify-content:center;align-items:end;padding-top:18px;background:radial-gradient(70% 90% at 50% 100%,rgb(110 140 255 / .3),transparent 70%),var(--ink)"><img src="img/ios-session-dark.webp" alt="iOS" style="width:36%;height:auto;border-radius:16px 16px 0 0;border:1px solid var(--line-2)"><img src="img/android-agents-dark.webp" alt="Android" style="width:36%;height:auto;border-radius:16px 16px 0 0;border:1px solid var(--line-2)"></div><div class="hl-meta"><span class="hl-tag">SwiftUI · Compose</span><h3 class="hl-h3" style="margin-top:6px">Horizon Native</h3></div></article>
+      <article class="hl-card" data-bd="p-gpui" data-reveal><div class="hl-meta"><span class="hl-tag">Rust · GPUI</span><h3 class="hl-h3" style="margin-top:6px">horizon-gpui</h3><p class="hl-body" style="font-size:15px;margin-top:6px">HorizonUI in plain Rust for native desktop apps.</p></div></article>
+    </div>
+  </section>
+  <section class="sec" data-bd="services">
+    <p class="hl-eyebrow">Client work</p><h2>We also build yours.</h2>
+    <div class="hl-rows rows">
+      <div class="hl-row" data-bd="s-design"><span class="n">01</span><span class="t">Product design</span><span>→</span></div>
+      <div class="hl-row" data-bd="s-web"><span class="n">02</span><span class="t">Web apps</span><span>→</span></div>
+      <div class="hl-row" data-bd="s-desktop"><span class="n">03</span><span class="t">Desktop apps</span><span>→</span></div>
+      <div class="hl-row" data-bd="s-mobile"><span class="n">04</span><span class="t">Mobile apps</span><span>→</span></div>
+      <div class="hl-row" data-bd="s-system"><span class="n">05</span><span class="t">Design systems</span><span>→</span></div>
+      <div class="hl-row" data-bd="s-agents"><span class="n">06</span><span class="t">Agent interfaces</span><span>→</span></div>
+    </div>
+  </section>
+  <section class="close" id="close" data-bd="close">
+    <p class="hl-eyebrow" style="margin:0">Contact</p><h2>Bring us<br>the hard one.</h2>
+    <a class="hl-btn primary" data-bd="close-email">hello@horizonloop.com</a>
+    <a class="hl-btn" data-bd="close-cal">Book a call</a>
+  </section>
+</div>
+<script>
+HL.paint();
+const sc = document.getElementById('sc'), $ = (id) => document.getElementById(id);
+const bh = HLBlackHole($('bh'), { scale: .55 }), dust = HL.dust($('dust'), { count: 1200, radius: .44, cx: .5, cy: .3 });
+const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const mix = (a, b, t) => a + (b - a) * t;
+function frame() {
+  const vh = sc.clientHeight, s = sc.scrollTop / vh, closeS = ($('close').offsetTop - sc.scrollTop) / vh;
+  const e = sm(0, 1.7, s), dive = 1 - sm(1.25, 1.85, s), back = 1 - sm(.15, 1, closeS);
+  const a1 = { dist: mix(30, 5.2, e), incl: mix(.12, .42, e), zoom: mix(1.15, .85, e), yaw: 0, shiftX: 0, shiftY: .02 };
+  const a3 = { dist: 30, incl: -.13, zoom: 1.2, yaw: .55, shiftX: .05, shiftY: .2 };
+  bh.set({ ...(back > dive ? a3 : a1), fade: Math.max(dive, back), glow: 1 });
+  const prod = $('products'), pEnd = (prod.offsetTop + prod.offsetHeight - sc.scrollTop) / vh;
+  $('dust').style.opacity = sm(1.8, 2.4, s) * sm(.2, .9, pEnd); dust.set({ form: sm(1.8, 2.8, s) });
+  const f = 1 - sm(0, .5, s);
+  ['h-top', 'h-bot', 'h-side'].forEach((id) => { $(id).style.opacity = f; });
+  $('cross').style.opacity = sm(1.0, 1.4, s) * (1 - sm(1.75, 2.1, s));
+}
+sc.addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });
+frame(); HL.reveal(sc);
+</script>

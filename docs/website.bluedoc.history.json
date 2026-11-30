@@ -1,0 +1,4299 @@
+{
+ "bluedoc_history": 1,
+ "created": "1.3.3-beta67",
+ "revs": [
+  {
+   "rev": "1",
+   "date": "2026-11-30",
+   "built": "2026-11-30T12:04:51+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "1",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️"
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "f315195a32b55b1e",
+      "6264b0d67f067463"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "15064cb61cf367a5"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "2",
+   "date": "2026-11-30",
+   "built": "2026-11-30T12:35:56+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "2",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Contact rebuilt: the black hole sits on the right, unobstructed; email and call are two clean rows; the 15 and 30 minute buttons open the cal.com booking modal over the page."
+    ],
+    "resolves": [
+     "cmx391j309g25"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "60b730bfbc293dad",
+      "6264b0d67f067463"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d9e0acd429325cb6"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "3",
+   "date": "2026-11-30",
+   "built": "2026-11-30T12:37:33+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "3",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Hero: the logo opens large top left and settles into the nav as you scroll; 'Your dreams, our journey!' replaces 'We build past the event horizon' (from your PNG until the SVG arrives).",
+     "Hero: the logo opens large top left and settles into the nav as you scroll. 'Your dreams, our journey!' replaces the old headline, from your PNG until the SVG arrives."
+    ],
+    "resolves": [
+     "cmx393yg3f4ju",
+     "cmx394chgw1rq",
+     "cmx393ucwltep"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "60b730bfbc293dad",
+      "6264b0d67f067463"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d9e0acd429325cb6"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "4",
+   "date": "2026-11-30",
+   "built": "2026-11-30T12:39:28+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "4",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Black hole tilted 15° counter-clockwise on Home, in the hero and in the closing return."
+    ],
+    "resolves": [
+     "cmx395a4n56md"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "60b730bfbc293dad",
+      "6264b0d67f067463"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d9e0acd429325cb6"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "5",
+   "date": "2026-11-30",
+   "built": "2026-11-30T12:41:53+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "5",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Tablet and phone frames beside every page (not the 404). Set each one's width once with its title bar's Tablet or Mobile key; the board keeps it."
+    ],
+    "resolves": [
+     "cmx399boxiwhj"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "60b730bfbc293dad",
+      "6264b0d67f067463"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "7f1ccb629dbb7fec"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "6",
+   "date": "2026-11-30",
+   "built": "2026-11-30T12:42:55+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "6",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Home scroll now spirals: the camera orbits with the disk's flow, lifts over it, skims it and plunges to the centre before the crossing."
+    ],
+    "resolves": [
+     "cmx39bsgmzbqo"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "60b730bfbc293dad",
+      "6264b0d67f067463"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "7f1ccb629dbb7fec"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "7",
+   "date": "2026-11-30",
+   "built": "2026-11-30T12:52:30+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "7",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Home flight: heads for the disk, skims it, takes a gentle left along it with a short climb, then turns right into the centre. The hole stays in view throughout."
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "60b730bfbc293dad",
+      "6264b0d67f067463"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "7f1ccb629dbb7fec"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "8",
+   "date": "2026-11-30",
+   "built": "2026-11-30T13:05:02+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "8",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Home scroll back to the direct zoom: the camera falls straight toward the tilted hole and crosses the horizon. The flight path is removed."
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "60b730bfbc293dad",
+      "6264b0d67f067463"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "7f1ccb629dbb7fec"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "9",
+   "date": "2026-11-30",
+   "built": "2026-11-30T13:46:10+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "9",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "AI leads Home: a new 'What we build' section (agentic tools, AI integrations, agent interfaces, AI developer tools) comes first. HorizonUI follows as the kit; services start with AI.",
+     "The disk no longer dissolves into moiré lines after a few minutes on the page.",
+     "Work opens with Apollo and CRISP for Claude.",
+     "Contact's hint asks which tools and data the agent needs to reach."
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "6264b0d67f067463"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "7f1ccb629dbb7fec"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "10",
+   "date": "2026-11-30",
+   "built": "2026-11-30T16:05:22+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "10",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Closing line is now 'Let's build past the horizon.' on Home and as Contact's title; Contact's lead asks what the agent should do."
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx3gl3o9m8se"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "eb6d13eb2216f72d"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "fb57d03b61a4b5da"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "11",
+   "date": "2026-11-30",
+   "built": "2026-11-30T16:18:55+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "11",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "On ultrawide screens the nav and the hero's logo, intro, quote and coordinates stay inside the 1440 px content column."
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx3h1luy5eh7"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "eb6d13eb2216f72d"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "fb57d03b61a4b5da"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "12",
+   "date": "2026-11-30",
+   "built": "2026-11-30T16:19:25+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "12",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "The hole rolls from 15° to 45° counter-clockwise as you scroll into it."
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx3h2wd36uzx"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "eb6d13eb2216f72d"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "fb57d03b61a4b5da"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "13",
+   "date": "2026-11-30",
+   "built": "2026-11-30T16:41:23+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "13",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Tagline is now your vector 'Your dreams, our journey!': starlight letters, quote marks in a periwinkle-to-violet gradient."
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "eb6d13eb2216f72d"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "fb57d03b61a4b5da"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "14",
+   "date": "2026-11-30",
+   "built": "2026-11-30T16:41:49+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "14",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Tagline is about 20% smaller on desktop (500 px wide at most)."
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx3hwbl288tf"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "eb6d13eb2216f72d"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "fb57d03b61a4b5da"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "15",
+   "date": "2026-11-30",
+   "built": "2026-11-30T18:38:57+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "15",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Move 1 screen: Contact · phone, 390 px.",
+     "Hero: stars drift slowly in straight lines and bend past the hole; near-camera motes glide across at constant speed. The hero logo is 60 px tall, down from 76. The dotted ring at the shadow's edge is gone: a smooth photon ring replaces it."
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx3lv6o90qp9",
+     "cmx3lxfb6onx2",
+     "cmx3m0aqa4gfd"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "eb6d13eb2216f72d"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "b12356d9bb12aece"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "16",
+   "date": "2026-11-30",
+   "built": "2026-11-30T18:49:30+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "16",
+     "date": "2026-11-30"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "The disk passes in front of the shadow again, with no drawn circle over it. Grazing light near the shadow's edge is integrated more finely and fades where it would scatter into dots.",
+     "The dust ring stays once it forms, behind every section until the hole returns at the close.",
+     "The Home logo renders at its large size and scales down into the nav, so it stays sharp at every step of the scroll."
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "eb6d13eb2216f72d"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "b12356d9bb12aece"
+     ]
+    }
+   ]
+  }
+ ],
+ "blocks": {
+  "f315195a32b55b1e": {
+   "type": "text",
+   "md": "**Who visits:** founders and product teams choosing a studio, and developers arriving from HorizonUI.\n\n**Each page must get them to:**\n- **Home:** grasp in five seconds what we make, then go to Products, Work or Contact.\n- **Work:** see shipped proof; our products only for now, client projects from andreiverdes.com later.\n- **Products:** open a runtime's site, npm package or GitHub repo.\n- **Contact:** email hello@horizonloop.com or book on cal.com without leaving the page.\n\n**Where things live:** plain Vite, one HTML file per page (`index.html`, `work/`, `products/`, `contact/`, `404.html`). The nav and footer are partials in `src/partials/`; styles in `src/styles/site.css`. The WebGL black hole is `src/lib/blackhole.js`; the dust ring and menu are in `src/lib/site.js`.\n\n**Check in Viewport mode:** the Home scroll and the fixed nav. Full page pins the hero to one screen, so the fall, the crossing and the return play only while scrolling.\n\n**Changed from the mockups:** the Contact calendar is cal.com's real embed (15 and 30 minute meetings), not a drawn preview. The Work filters are gone until client projects arrive, since every card would match every filter. Cards are frosted so the dust ring never runs through their text."
+  },
+  "6264b0d67f067463": {
+   "type": "checklist",
+   "id": "brief",
+   "title": "Picks",
+   "numbered": false,
+   "items": [
+    {
+     "id": "close-line",
+     "text": "Which line closes the Home page?",
+     "sub": "Recommend 'Bring us the hard one.': it is the approved line and invites real work.",
+     "recommend": "a",
+     "choices": [
+      {
+       "id": "a",
+       "label": "Bring us the hard one",
+       "md": "The approved line, also on Contact. Confident and specific about the work we want."
+      },
+      {
+       "id": "b",
+       "label": "Past the horizon",
+       "md": "'Let's build past the horizon.' Echoes the hero and closes the loop; repeats the brand line twice on one page."
+      },
+      {
+       "id": "c",
+       "label": "Start with gravity",
+       "md": "'Start something with gravity.' Softer and warmer; says less about the kind of work."
+      }
+     ]
+    },
+    {
+     "id": "hosting",
+     "text": "Where does horizonloop.com live?",
+     "sub": "Recommend GitHub Pages: static, free, no new account, deploys on every push to main.",
+     "recommend": "gh",
+     "choices": [
+      {
+       "id": "gh",
+       "label": "GitHub Pages",
+       "md": "A public horizon-loop/horizonloop.com repo with a Pages workflow. Apex and www records point at GitHub; MX and the SPF/DKIM TXT records stay."
+      },
+      {
+       "id": "cf",
+       "label": "Cloudflare Pages",
+       "md": "A preview URL per pull request and redirect rules. Needs a Cloudflare account and the same apex and www record changes."
+      }
+     ]
+    }
+   ]
+  },
+  "15064cb61cf367a5": {
+   "type": "board",
+   "id": "site",
+   "targets": [
+    "web"
+   ],
+   "breakpoints": [
+    1440,
+    768,
+    390
+   ],
+   "artboards": [
+    {
+     "id": "home",
+     "title": "Home: the black hole, products, work, services",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [],
+        "b": [
+         {
+          "sel": "h2",
+          "html": "Let's build past<br>the horizon."
+         }
+        ],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "work",
+     "title": "Work",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "products",
+     "title": "Products: the HorizonUI family",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "contact",
+     "title": "Contact",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "ways",
+       "title": "Email and call",
+       "sel": ".ways",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "cal",
+       "title": "cal.com booking",
+       "sel": "#cal",
+       "source": "src/pages/contact.js"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "not-found",
+     "title": "404",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/404.html",
+     "source": [
+      "404.html",
+      "src/pages/lost.js"
+     ],
+     "sections": [
+      {
+       "id": "lost",
+       "title": "Lost page",
+       "sel": "main.lost",
+       "source": "404.html"
+      }
+     ]
+    }
+   ],
+   "root": "..",
+   "viewport": {
+    "1440": 900,
+    "768": 1024,
+    "390": 844
+   }
+  },
+  "d9e0acd429325cb6": {
+   "type": "board",
+   "id": "site",
+   "targets": [
+    "web"
+   ],
+   "breakpoints": [
+    1440,
+    768,
+    390
+   ],
+   "artboards": [
+    {
+     "id": "home",
+     "title": "Home: the black hole, products, work, services",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [],
+        "b": [
+         {
+          "sel": "h2",
+          "html": "Let's build past<br>the horizon."
+         }
+        ],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "work",
+     "title": "Work",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "products",
+     "title": "Products: the HorizonUI family",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "contact",
+     "title": "Contact",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "not-found",
+     "title": "404",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/404.html",
+     "source": [
+      "404.html",
+      "src/pages/lost.js"
+     ],
+     "sections": [
+      {
+       "id": "lost",
+       "title": "Lost page",
+       "sel": "main.lost",
+       "source": "404.html"
+      }
+     ]
+    }
+   ],
+   "root": "..",
+   "viewport": {
+    "1440": 900,
+    "768": 1024,
+    "390": 844
+   }
+  },
+  "60b730bfbc293dad": {
+   "type": "text",
+   "md": "**Who visits:** founders and product teams choosing a studio, and developers arriving from HorizonUI.\n\n**Each page must get them to:**\n- **Home:** grasp in five seconds what we make, then go to Products, Work or Contact.\n- **Work:** see shipped proof; our products only for now, client projects from andreiverdes.com later.\n- **Products:** open a runtime's site, npm package or GitHub repo.\n- **Contact:** email hello@horizonloop.com or book on cal.com without leaving the page.\n\n**Where things live:** plain Vite, one HTML file per page (`index.html`, `work/`, `products/`, `contact/`, `404.html`). The nav and footer are partials in `src/partials/`; styles in `src/styles/site.css`. The WebGL black hole is `src/lib/blackhole.js`; the dust ring and menu are in `src/lib/site.js`.\n\n**Check in Viewport mode:** the Home scroll and the fixed nav. Full page pins the hero to one screen, so the fall, the crossing and the return play only while scrolling.\n\n**Changed from the mockups:** Contact has no calendar panel: the 15 and 30 minute buttons open cal.com's booking modal over the page. If cal.com's script is blocked, they are plain links. The Work filters are gone until client projects arrive, since every card would match every filter. Cards are frosted so the dust ring never runs through their text."
+  },
+  "7f1ccb629dbb7fec": {
+   "type": "board",
+   "id": "site",
+   "targets": [
+    "web"
+   ],
+   "breakpoints": [
+    1440,
+    768,
+    390
+   ],
+   "artboards": [
+    {
+     "id": "home",
+     "title": "Home: the black hole, products, work, services",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [],
+        "b": [
+         {
+          "sel": "h2",
+          "html": "Let's build past<br>the horizon."
+         }
+        ],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "home-tablet",
+     "title": "Home · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [],
+        "b": [
+         {
+          "sel": "h2",
+          "html": "Let's build past<br>the horizon."
+         }
+        ],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "home"
+    },
+    {
+     "id": "home-phone",
+     "title": "Home · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [],
+        "b": [
+         {
+          "sel": "h2",
+          "html": "Let's build past<br>the horizon."
+         }
+        ],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "home"
+    },
+    {
+     "id": "work",
+     "title": "Work",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "work-tablet",
+     "title": "Work · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "work"
+    },
+    {
+     "id": "work-phone",
+     "title": "Work · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "work"
+    },
+    {
+     "id": "products",
+     "title": "Products: the HorizonUI family",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "products-tablet",
+     "title": "Products · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "products"
+    },
+    {
+     "id": "products-phone",
+     "title": "Products · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "products"
+    },
+    {
+     "id": "contact",
+     "title": "Contact",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "contact-tablet",
+     "title": "Contact · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "contact"
+    },
+    {
+     "id": "contact-phone",
+     "title": "Contact · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "contact"
+    },
+    {
+     "id": "not-found",
+     "title": "404",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/404.html",
+     "source": [
+      "404.html",
+      "src/pages/lost.js"
+     ],
+     "sections": [
+      {
+       "id": "lost",
+       "title": "Lost page",
+       "sel": "main.lost",
+       "source": "404.html"
+      }
+     ]
+    }
+   ],
+   "root": "..",
+   "viewport": {
+    "1440": 900,
+    "768": 1024,
+    "390": 844
+   }
+  },
+  "5b72603f1a877df7": {
+   "type": "text",
+   "md": "**Who visits:** founders and product teams choosing a studio, and developers arriving from HorizonUI.\n\n**Each page must get them to:**\n- **Home:** see in five seconds that we build agentic tools and AI integrations, then go to Work, Products or Contact.\n- **Work:** see shipped proof: Apollo and CRISP for Claude first, then the HorizonUI kit. Client projects from andreiverdes.com come later.\n- **Products:** open a runtime's site, npm package or GitHub repo.\n- **Contact:** email hello@horizonloop.com or book on cal.com without leaving the page.\n\n**Where things live:** plain Vite, one HTML file per page (`index.html`, `work/`, `products/`, `contact/`, `404.html`). The nav and footer are partials in `src/partials/`; styles in `src/styles/site.css`. The WebGL black hole is `src/lib/blackhole.js`; the dust ring and menu are in `src/lib/site.js`.\n\n**Check in Viewport mode:** the Home scroll and the fixed nav. Full page pins the hero to one screen, so the fall, the crossing and the return play only while scrolling.\n\n**Changed from the mockups:** Contact has no calendar panel: the 15 and 30 minute buttons open cal.com's booking modal over the page. If cal.com's script is blocked, they are plain links. The Work filters are gone until client projects arrive, since every card would match every filter. Cards are frosted so the dust ring never runs through their text."
+  },
+  "fb57d03b61a4b5da": {
+   "type": "board",
+   "id": "site",
+   "targets": [
+    "web"
+   ],
+   "breakpoints": [
+    1440,
+    768,
+    390
+   ],
+   "artboards": [
+    {
+     "id": "home",
+     "title": "Home: the black hole, products, work, services",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [
+         {
+          "sel": "h2",
+          "html": "Bring us<br>the hard one."
+         }
+        ],
+        "b": [],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "home-tablet",
+     "title": "Home · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [
+         {
+          "sel": "h2",
+          "html": "Bring us<br>the hard one."
+         }
+        ],
+        "b": [],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "home"
+    },
+    {
+     "id": "home-phone",
+     "title": "Home · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [
+         {
+          "sel": "h2",
+          "html": "Bring us<br>the hard one."
+         }
+        ],
+        "b": [],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "home"
+    },
+    {
+     "id": "work",
+     "title": "Work",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "work-tablet",
+     "title": "Work · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "work"
+    },
+    {
+     "id": "work-phone",
+     "title": "Work · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "work"
+    },
+    {
+     "id": "products",
+     "title": "Products: the HorizonUI family",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "products-tablet",
+     "title": "Products · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "products"
+    },
+    {
+     "id": "products-phone",
+     "title": "Products · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "products"
+    },
+    {
+     "id": "contact",
+     "title": "Contact",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "contact-tablet",
+     "title": "Contact · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "contact"
+    },
+    {
+     "id": "contact-phone",
+     "title": "Contact · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "contact"
+    },
+    {
+     "id": "not-found",
+     "title": "404",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/404.html",
+     "source": [
+      "404.html",
+      "src/pages/lost.js"
+     ],
+     "sections": [
+      {
+       "id": "lost",
+       "title": "Lost page",
+       "sel": "main.lost",
+       "source": "404.html"
+      }
+     ]
+    }
+   ],
+   "root": "..",
+   "viewport": {
+    "1440": 900,
+    "768": 1024,
+    "390": 844
+   }
+  },
+  "eb6d13eb2216f72d": {
+   "type": "checklist",
+   "id": "brief",
+   "title": "Picks",
+   "numbered": false,
+   "items": [
+    {
+     "id": "close-line",
+     "text": "Which line closes the Home page?",
+     "sub": "Recommend 'Bring us the hard one.': it is the approved line and invites real work.",
+     "recommend": "a",
+     "choices": [
+      {
+       "id": "a",
+       "label": "Bring us the hard one",
+       "md": "The approved line, also on Contact. Confident and specific about the work we want."
+      },
+      {
+       "id": "b",
+       "label": "Past the horizon",
+       "md": "'Let's build past the horizon.' Echoes the hero and closes the loop; repeats the brand line twice on one page."
+      },
+      {
+       "id": "c",
+       "label": "Start with gravity",
+       "md": "'Start something with gravity.' Softer and warmer; says less about the kind of work."
+      }
+     ],
+     "choice": "b"
+    },
+    {
+     "id": "hosting",
+     "text": "Where does horizonloop.com live?",
+     "sub": "Recommend GitHub Pages: static, free, no new account, deploys on every push to main.",
+     "recommend": "gh",
+     "choices": [
+      {
+       "id": "gh",
+       "label": "GitHub Pages",
+       "md": "A public horizon-loop/horizonloop.com repo with a Pages workflow. Apex and www records point at GitHub; MX and the SPF/DKIM TXT records stay."
+      },
+      {
+       "id": "cf",
+       "label": "Cloudflare Pages",
+       "md": "A preview URL per pull request and redirect rules. Needs a Cloudflare account and the same apex and www record changes."
+      }
+     ],
+     "choice": "gh"
+    }
+   ]
+  },
+  "b12356d9bb12aece": {
+   "type": "board",
+   "id": "site",
+   "targets": [
+    "web"
+   ],
+   "breakpoints": [
+    1440,
+    768,
+    390
+   ],
+   "artboards": [
+    {
+     "id": "home",
+     "title": "Home: the black hole, products, work, services",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [
+         {
+          "sel": "h2",
+          "html": "Bring us<br>the hard one."
+         }
+        ],
+        "b": [],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "home-tablet",
+     "title": "Home · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [
+         {
+          "sel": "h2",
+          "html": "Bring us<br>the hard one."
+         }
+        ],
+        "b": [],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "home"
+    },
+    {
+     "id": "home-phone",
+     "title": "Home · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [
+         {
+          "sel": "h2",
+          "html": "Bring us<br>the hard one."
+         }
+        ],
+        "b": [],
+        "c": [
+         {
+          "sel": "h2",
+          "html": "Start something<br>with gravity."
+         }
+        ]
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "home"
+    },
+    {
+     "id": "work",
+     "title": "Work",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "work-tablet",
+     "title": "Work · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "work"
+    },
+    {
+     "id": "work-phone",
+     "title": "Work · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "work"
+    },
+    {
+     "id": "products",
+     "title": "Products: the HorizonUI family",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "products-tablet",
+     "title": "Products · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "products"
+    },
+    {
+     "id": "products-phone",
+     "title": "Products · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "runtimes",
+       "title": "Runtimes",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "gpui",
+       "title": "horizon-gpui",
+       "sel": "#gpui",
+       "source": "products/index.html#gpui"
+      },
+      {
+       "id": "native",
+       "title": "Horizon Native",
+       "sel": "#native",
+       "source": "products/index.html#native"
+      },
+      {
+       "id": "desktop",
+       "title": "Horizon Desktop",
+       "sel": "#desktop",
+       "source": "products/index.html#desktop"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "products"
+    },
+    {
+     "id": "contact",
+     "title": "Contact",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "contact-tablet",
+     "title": "Contact · tablet, 768 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "contact"
+    },
+    {
+     "id": "contact-phone",
+     "title": "Contact · phone, 390 px",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ],
+     "variantOf": "contact",
+     "x": 17544,
+     "y": 0
+    },
+    {
+     "id": "not-found",
+     "title": "404",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/404.html",
+     "source": [
+      "404.html",
+      "src/pages/lost.js"
+     ],
+     "sections": [
+      {
+       "id": "lost",
+       "title": "Lost page",
+       "sel": "main.lost",
+       "source": "404.html"
+      }
+     ]
+    }
+   ],
+   "root": "..",
+   "viewport": {
+    "1440": 900,
+    "768": 1024,
+    "390": 844
+   }
+  }
+ }
+}

@@ -1,0 +1,82 @@
+<style>
+.band { position: relative; height: 720px; overflow: hidden; }
+.band canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.band .hl-wrap { position: absolute; top: 180px; left: 0; right: 0; }
+.tokens { display: grid; grid-template-columns: 1.1fr repeat(4, 1fr); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; margin-top: -80px; position: relative; background: var(--space); }
+.tokens > div { padding: 24px; border-left: 1px solid var(--line); display: grid; gap: 6px; }
+.tokens > div:first-child { border: 0; background: linear-gradient(90deg, rgb(92 33 212 / .22), transparent); }
+.tokens b { font: 500 18px/24px var(--sans); }
+.panel { display: grid; grid-template-columns: 1fr 1.25fr; gap: 64px; align-items: center; padding: 120px 0; border-bottom: 1px solid var(--line); }
+.panel.flip { grid-template-columns: 1.25fr 1fr; } .panel.flip .vis { order: -1; }
+.panel .txt { display: grid; gap: 20px; justify-items: start; }
+.vis { border: 1px solid var(--line); border-radius: 24px; overflow: hidden; background: var(--ink); aspect-ratio: 16 / 11; position: relative; }
+.vis img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.vis::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; box-shadow: inset 0 1px 0 rgb(255 255 255 / .08); }
+.phones { display: flex; gap: 22px; justify-content: center; align-items: end; height: 100%; padding-top: 40px;
+  background: radial-gradient(70% 90% at 50% 100%, rgb(110 140 255 / .3), transparent 70%); }
+.phones img { width: 32%; border-radius: 28px 28px 0 0; border: 1px solid var(--line-2); border-bottom: 0; }
+.facts { display: flex; gap: 32px; } .facts div { display: grid; } .facts b { font: 500 32px/1.1 var(--sans); letter-spacing: -.02em; }
+.facts span { font: 500 11px/16px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--subtle); }
+.soon { display: grid; place-items: center; height: 100%; background: radial-gradient(60% 70% at 50% 105%, var(--c1), transparent 70%), var(--ink); }
+.soon .win { width: 70%; height: 62%; border-radius: 14px; border: 1px solid var(--line-2); background: rgb(11 9 24 / .8); display: grid; grid-template-columns: 26% 1fr; overflow: hidden; }
+.soon .win i { border-right: 1px solid var(--line); background: rgb(255 255 255 / .02); }
+</style>
+<header class="hl-nav" data-bd="nav">
+  <a data-bd="nav-home" data-nav="home" data-nav-label="Home"><span data-logo></span></a>
+  <nav class="hl-links">
+    <a data-bd="nav-work" data-nav="work" data-nav-label="Open Work">Work</a>
+    <a data-bd="nav-products" aria-current="page">Products</a>
+    <a data-bd="nav-contact" data-nav="contact" data-nav-label="Open Contact">Contact</a>
+  </nav>
+  <a class="hl-btn sm" data-bd="nav-cta" data-nav="contact" data-nav-label="Start a project">Start a project <span class="arr">→</span></a>
+</header>
+<main data-bd="products">
+  <section class="band" data-bd="products-hero"><canvas id="dust" aria-hidden="true"></canvas>
+    <div class="hl-wrap"><p class="hl-eyebrow">Products</p><h1 class="hl-h1">The HorizonUI<br>family.</h1>
+      <p class="hl-lead" style="margin-top:20px;max-width:26em">One set of tokens, four runtimes. Built for our own IDE-style and agent apps, published for yours.</p></div>
+  </section>
+  <div class="hl-wrap">
+    <div class="tokens" data-bd="runtimes">
+      <div><span class="hl-mono">One token generator</span><b>HorizonUI 1.1 · soft depth</b></div>
+      <div><span class="hl-mono">Web</span><b>React 19</b></div>
+      <div><span class="hl-mono">Desktop</span><b>Rust · GPUI</b></div>
+      <div><span class="hl-mono">Phone</span><b>SwiftUI · Compose</b></div>
+      <div><span class="hl-mono">Desktop, next</span><b>Compose Desktop</b></div>
+    </div>
+
+    <section class="panel" data-bd="horizonui" data-reveal>
+      <div class="txt"><span class="hl-tag">Web · the source of truth</span><h2 class="hl-h2">HorizonUI</h2>
+        <p class="hl-body">A React 19 design system for desktop tooling and AI-assisted development apps: window chrome, dock panels, a code editor surface, data grids and a full set of agent components.</p>
+        <div class="facts"><div><b>128</b><span>components</span></div><div><b>2</b><span>themes</span></div><div><b>2</b><span>densities</span></div></div>
+        <div style="display:flex;gap:12px"><a class="hl-btn primary" data-bd="hzui-site">horizonui.dev <span class="arr">→</span></a><a class="hl-btn" data-bd="hzui-npm">npm i @horizonloop/ui</a></div></div>
+      <div class="vis"><img src="img/hzui-home.webp" alt="HorizonUI website: tactile UI for IDEs"></div>
+    </section>
+
+    <section class="panel flip" data-bd="gpui" data-reveal>
+      <div class="txt"><span class="hl-tag">Desktop · Rust</span><h2 class="hl-h2">horizon-gpui</h2>
+        <p class="hl-body">HorizonUI in plain Rust on GPUI, one crate per component family, with a glass kitchen-sink app and the tooling that keeps the port honest: frame times, headless shots, pixel diffs against the web.</p>
+        <a class="hl-btn" data-bd="gpui-gh">github.com/horizon-loop/horizon-gpui</a></div>
+      <div class="vis"><img src="img/hzui-kitchensink.webp" alt="HorizonUI kitchen sink, the visual target for the GPUI port"></div>
+    </section>
+
+    <section class="panel" data-bd="native" data-reveal>
+      <div class="txt"><span class="hl-tag">Phone · native</span><h2 class="hl-h2">Horizon Native</h2>
+        <p class="hl-body">SwiftUI for iOS and macOS, Jetpack Compose for Android. 44pt touch targets, one raised tray per screen, Geist, and native behaviour on each platform.</p>
+        <a class="hl-btn" data-bd="native-gh">github.com/horizon-loop/horizon-native</a></div>
+      <div class="vis"><div class="phones"><img src="img/ios-session-dark.webp" alt="iOS session screen"><img src="img/android-agents-dark.webp" alt="Android agents screen"></div></div>
+    </section>
+
+    <section class="panel flip" data-bd="desktop" data-reveal>
+      <div class="txt"><span class="hl-tag">Desktop · in progress</span><h2 class="hl-h2">Horizon Desktop</h2>
+        <p class="hl-body">Compose Desktop for macOS, Windows and Linux, and SwiftUI for macOS, at the web's density. The web screens are the visual target.</p>
+        <span class="hl-chip">In progress</span></div>
+      <div class="vis"><div class="soon"><div class="win"><i></i><span></span></div></div></div>
+    </section>
+  </div>
+  <footer class="hl-foot" data-bd="footer"><div class="hl-wrap hl-between" style="align-items:center">
+    <span data-logo></span><span>Products: horizonui.dev · GitHub: horizon-loop</span><span>© 2026 HorizonLoop</span></div></footer>
+</main>
+<script>
+HL.paint(); HL.reveal();
+HL.dust(document.getElementById('dust'), { count: 2600, radius: .42, cx: .72, cy: .5, tilt: .3 });
+</script>

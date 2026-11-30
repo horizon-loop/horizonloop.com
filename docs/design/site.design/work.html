@@ -1,0 +1,76 @@
+<style>
+.band { position: relative; height: 560px; overflow: hidden; border-bottom: 1px solid var(--line); }
+.band canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.band .hl-wrap { position: absolute; bottom: 64px; left: 0; right: 0; }
+.filters { display: flex; gap: 8px; margin: 48px 0 32px; }
+.filters .hl-chip { height: 34px; padding: 0 14px; font-size: 12px; cursor: pointer; }
+.filters .hl-chip[aria-pressed=true] { background: #fff; color: #07051a; border-color: #fff; }
+.cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; padding-bottom: 120px; }
+.cases .hl-card .hl-shot { aspect-ratio: 16 / 11; }
+.cases .big { grid-column: span 2; } .cases .big .hl-shot { aspect-ratio: 21 / 9; }
+.cases .hl-meta { display: grid; grid-template-columns: 1fr auto; gap: 6px 24px; align-items: start; }
+.cases .hl-meta p { grid-column: 1; }
+.phones { display: flex; gap: 18px; justify-content: center; align-items: end; height: 100%; padding-top: 28px;
+  background: radial-gradient(70% 90% at 50% 100%, rgb(110 140 255 / .28), transparent 70%), var(--ink); }
+.phones img { width: 30%; border-radius: 26px 26px 0 0; border: 1px solid var(--line-2); border-bottom: 0; }
+.code { font: 14px/24px var(--mono); color: var(--muted); padding: 36px; margin: 0; height: 100%;
+  background: radial-gradient(120% 100% at 100% 0, rgb(92 33 212 / .3), transparent 60%), var(--ink); }
+.code b { color: var(--c2); font-weight: 500 } .code em { color: #fff; font-style: normal }
+.yours { display: grid; place-items: center; text-align: center; height: 100%; gap: 18px; padding: 32px;
+  background: radial-gradient(60% 70% at 50% 50%, rgb(92 33 212 / .3), transparent 70%), var(--ink); }
+</style>
+<header class="hl-nav" data-bd="nav">
+  <a data-bd="nav-home" data-nav="home" data-nav-label="Home"><span data-logo></span></a>
+  <nav class="hl-links">
+    <a data-bd="nav-work" aria-current="page">Work</a>
+    <a data-bd="nav-products" data-nav="products" data-nav-label="Open Products">Products</a>
+    <a data-bd="nav-contact" data-nav="contact" data-nav-label="Open Contact">Contact</a>
+  </nav>
+  <a class="hl-btn sm" data-bd="nav-cta" data-nav="contact" data-nav-label="Start a project">Start a project <span class="arr">→</span></a>
+</header>
+<main data-bd="work">
+  <section class="band" data-bd="work-hero"><canvas id="bh" aria-hidden="true"></canvas>
+    <div class="hl-wrap"><p class="hl-eyebrow">Work</p><h1 class="hl-h1">Shipped, and<br>still orbiting.</h1>
+      <p class="hl-lead" style="margin-top:20px">Our own products first: they are the proof. Client builds sit beside them.</p></div>
+  </section>
+  <div class="hl-wrap">
+    <div class="filters" data-bd="filters">
+      <button class="hl-chip" aria-pressed="true" data-bd="f-all">All</button>
+      <button class="hl-chip" data-bd="f-products">Our products</button>
+      <button class="hl-chip" data-bd="f-client">Client work</button>
+      <button class="hl-chip" data-bd="f-oss">Open source</button>
+    </div>
+    <div class="cases">
+      <article class="hl-card big" data-bd="c-site" data-reveal><div class="hl-shot"><img src="img/hzui-home.webp" alt="HorizonUI website home: tactile UI for IDEs"></div>
+        <div class="hl-meta"><span class="hl-tag">Website · Brand · 2026</span><span class="hl-mono">horizonui.dev</span>
+          <h3 class="hl-h3">HorizonUI website</h3><p class="hl-body">A planet-edge hero, a live IDE window and a docs app with a page per component.</p></div></article>
+      <article class="hl-card" data-bd="c-docs" data-reveal><div class="hl-shot"><img src="img/hzui-docs.webp" alt="HorizonUI docs: Getting started"></div>
+        <div class="hl-meta"><span class="hl-tag">Docs · 2026</span><span class="hl-mono">React</span>
+          <h3 class="hl-h3">Docs, a page per component</h3><p class="hl-body">Live preview, examples, props, keyboard and runtimes for each of 128 components.</p></div></article>
+      <article class="hl-card" data-bd="c-kitchen" data-reveal><div class="hl-shot"><img src="img/hzui-kitchensink.webp" alt="HorizonUI kitchen sink"></div>
+        <div class="hl-meta"><span class="hl-tag">Design system · 2026</span><span class="hl-mono">Open source</span>
+          <h3 class="hl-h3">Every component, live</h3><p class="hl-body">The kitchen sink: every variant, size and state, light and dark, side by side.</p></div></article>
+      <article class="hl-card" data-bd="c-mobile" data-reveal><div class="hl-shot"><div class="phones"><img src="img/ios-session-dark.webp" alt="Horizon Mobile session screen on iOS"><img src="img/android-agents-dark.webp" alt="Horizon Mobile agents screen on Android"></div></div>
+        <div class="hl-meta"><span class="hl-tag">Mobile · 2026</span><span class="hl-mono">SwiftUI · Compose</span>
+          <h3 class="hl-h3">Horizon Mobile</h3><p class="hl-body">HorizonUI on the phone: 44pt targets, one raised tray per screen, native behaviour.</p></div></article>
+      <article class="hl-card" data-bd="c-gpui" data-reveal><div class="hl-shot"><pre class="code"><b>use</b> horizon_core::{ActiveTheme, Theme, ThemeName, ThemeOptions};
+
+<em>horizon_core::infra::init</em>(ThemeOptions::new(ThemeName::Dark).glass(<b>true</b>), cx);
+<b>let</b> root = <em>horizon_core::infra::window_root</em>(content, window, cx);
+Button::new(<span style="color:#fff">"after"</span>, <span style="color:#fff">"After"</span>).on_click(|_, _, _| { /* … */ });
+Theme::set(ThemeName::Light, cx);</pre></div>
+        <div class="hl-meta"><span class="hl-tag">Desktop · 2026</span><span class="hl-mono">Rust · GPUI</span>
+          <h3 class="hl-h3">horizon-gpui</h3><p class="hl-body">The design system in plain Rust, with frame-time checks and web-vs-native pixel diffs.</p></div></article>
+      <article class="hl-card big" data-bd="c-yours" data-reveal><div class="hl-shot" style="aspect-ratio:21/6"><div class="yours">
+        <span data-mark style="width:48px;height:48px;color:#fff"></span>
+        <h3 class="hl-h2" style="font-size:40px">Your product, next.</h3>
+        <a class="hl-btn primary" data-bd="yours-cta" data-nav="contact" data-nav-label="Start a project">Start a project <span class="arr">→</span></a></div></div></article>
+    </div>
+  </div>
+  <footer class="hl-foot" data-bd="footer"><div class="hl-wrap hl-between" style="align-items:center">
+    <span data-logo></span><span>Products: horizonui.dev · GitHub: horizon-loop</span><span>© 2026 HorizonLoop</span></div></footer>
+</main>
+<script>
+HL.paint(); HL.reveal();
+HLBlackHole(document.getElementById('bh'), { scale: .6, params: { dist: 34, incl: .06, zoom: 2.1, yaw: .2, shiftX: .55, shiftY: .02 } });
+</script>

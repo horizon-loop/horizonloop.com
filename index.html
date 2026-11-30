@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HorizonLoop: agentic tools and AI integrations</title>
+  <meta name="description" content="HorizonLoop builds agentic tools, AI integrations and the interfaces people use to trust them, on HorizonUI, our design system for React, Rust and native apps.">
+  <meta property="og:title" content="HorizonLoop">
+  <meta property="og:description" content="Agentic tools, AI integrations and the interfaces people trust, built on HorizonUI.">
+  <meta property="og:image" content="https://horizonloop.com/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#05040b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/pages/home.js"></script>
+</head>
+<body class="is-home">
+  <canvas class="hl-stage" id="bh" aria-hidden="true"></canvas>
+  <canvas class="hl-stage" id="motes" aria-hidden="true"></canvas>
+  <canvas class="hl-stage" id="dust" aria-hidden="true" style="opacity:0"></canvas>
+  <!-- @nav -->
+  <main>
+    <section class="hero" id="hero">
+      <h1 class="hero-title">
+        <span class="sr-only">HorizonLoop: your dreams, our journey!</span>
+        <img class="hero-quote" id="h-bot" src="/src/assets/tagline.svg" alt="" width="1488" height="328">
+      </h1>
+      <div class="hero-side" id="h-side">
+        <p class="hl-lead">HorizonLoop builds agentic tools, AI integrations and the interfaces people use to trust them, on HorizonUI, our own design system for React, Rust and native apps.</p>
+        <div class="hl-actions">
+          <a class="hl-btn primary" href="#ai">See what we build <span class="arr" aria-hidden="true">→</span></a>
+          <a class="hl-btn" href="/contact/">Start a project</a>
+        </div>
+      </div>
+      <p class="hero-coords hl-mono" id="h-coords" aria-label="Sagittarius A star: right ascension 17h 45m 40s, declination minus 29° 00′ 28″">Sgr A*<br>RA 17h 45m 40s<br>Dec −29° 00′ 28″</p>
+      <p class="hero-cue hl-mono" id="h-cue" aria-hidden="true"><i></i>Scroll to cross the horizon</p>
+    </section>
+
+    <section class="crossing" aria-hidden="true">
+      <p id="cross"><span class="hl-eyebrow" style="margin:0">Crossing the event horizon</span></p>
+    </section>
+
+    <section class="hl-section" id="ai">
+      <div class="hl-wrap">
+        <div data-reveal>
+          <p class="hl-eyebrow">What we build</p>
+          <h2 class="hl-h2" style="max-width:13em">Agents that do the work.<br><span class="hl-muted">Interfaces people trust.</span></h2>
+        </div>
+        <div class="ai-grid">
+          <a class="hl-card" href="/contact/" data-reveal>
+            <div class="hl-shot"><div class="agent" aria-hidden="true">
+              <div class="msg"><b>You</b> · Reconcile November invoices against Stripe.</div>
+              <div class="run"><i></i>tool · stripe.list_charges · 214 charges</div>
+              <div class="run"><i></i>tool · sheets.read · Invoices!A:F</div>
+              <div class="msg"><b>Agent</b> · 3 invoices don't match. Update them? <b>Approve</b> · Deny</div>
+            </div></div>
+            <div class="hl-meta"><h3 class="hl-h3">Agentic tools</h3><p class="hl-body">Custom agents that use your tools, ask before they act and leave an audit trail.</p></div>
+          </a>
+          <a class="hl-card" href="/contact/" data-reveal>
+            <div class="hl-shot"><pre class="code" aria-hidden="true"><s>// your model, your systems</s>
+
+<em>model</em> ── <b>MCP</b> ──┬── orders API <s>· OpenAPI</s>
+               ├── Postgres <s>· read-only</s>
+               ├── docs <s>· retrieval</s>
+               └── Slack <s>· asks first</s></pre></div>
+            <div class="hl-meta"><h3 class="hl-h3">AI integrations</h3><p class="hl-body">Models connected to your APIs, data and docs: MCP servers, OpenAPI tools, retrieval.</p></div>
+          </a>
+          <a class="hl-card" href="https://horizonui.dev/" data-reveal>
+            <div class="hl-shot"><img src="/src/assets/img/apollo-panel.webp" alt="Apollo, HorizonUI's demo agent, asking permission to run a test command" loading="lazy"></div>
+            <div class="hl-meta"><div class="hl-split"><h3 class="hl-h3">Agent interfaces</h3><span class="hl-chip">HorizonUI</span></div><p class="hl-body">Chat, thinking, tool runs, approvals and diffs, from our own components.</p></div>
+          </a>
+          <a class="hl-card" href="https://github.com/horizon-loop/crisp-plugin" data-reveal>
+            <div class="hl-shot"><pre class="code" aria-hidden="true"><b>&gt;</b> /crisp 2
+
+<em>1</em> Answer first.
+<em>2</em> Say it once.
+<em>3</em> Keep what changes action.
+   <s>… ten checkable rules</s>
+<em>10</em> Stop.</pre></div>
+            <div class="hl-meta"><div class="hl-split"><h3 class="hl-h3">AI developer tools</h3><span class="hl-chip">CRISP for Claude</span></div><p class="hl-body">IDE plugins for IntelliJ, and plugins and skills for Claude.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hl-section" id="products">
+      <div class="hl-wrap">
+        <div data-reveal>
+          <p class="hl-eyebrow">Our kit</p>
+          <h2 class="hl-h2" style="max-width:13em">HorizonUI, the kit we build them with.<br><span class="hl-muted">One design system, every surface.</span></h2>
+        </div>
+        <div class="prod">
+          <a class="hl-card" href="https://horizonui.dev/" data-reveal>
+            <div class="hl-shot"><img src="/src/assets/img/hzui-kitchensink.webp" alt="HorizonUI kitchen sink: every component, live" loading="lazy" width="1200" height="750"></div>
+            <div class="hl-meta"><div class="hl-split"><h3 class="hl-h3">HorizonUI</h3><span class="hl-chip">npm · @horizonloop/ui</span></div>
+              <p class="hl-body">128 React components for IDEs, agent consoles and dense tools. Tailwind v4, Radix, light and dark.</p></div>
+          </a>
+          <a class="hl-card" href="https://github.com/horizon-loop/horizon-gpui" data-reveal>
+            <div class="hl-shot"><pre class="code"><b>use</b> horizon_core::{ActiveTheme, Theme, ThemeName, ThemeOptions};
+
+<em>horizon_core::infra::init</em>(
+    ThemeOptions::new(ThemeName::Dark).glass(<b>true</b>), cx);
+<b>let</b> root = <em>horizon_core::infra::window_root</em>(content, window, cx);
+
+<b>let</b> theme = cx.theme();
+theme.color.fg_muted;      <s>// token `fg-muted`</s>
+theme.depth.elevation[1];  <s>// `shadow-hz-1`</s>
+Theme::set(ThemeName::Light, cx);</pre></div>
+            <div class="hl-meta"><div class="hl-split"><h3 class="hl-h3">horizon-gpui</h3><span class="hl-chip">Rust · GPUI</span></div>
+              <p class="hl-body">HorizonUI in plain Rust for native desktop apps, measured frame by frame against the web.</p></div>
+          </a>
+          <a class="hl-card" href="https://github.com/horizon-loop/horizon-native" data-reveal>
+            <div class="hl-shot"><div class="phones"><img src="/src/assets/img/ios-session-dark.webp" alt="Horizon Mobile on iOS" loading="lazy"><img src="/src/assets/img/android-agents-dark.webp" alt="Horizon Mobile on Android" loading="lazy"></div></div>
+            <div class="hl-meta"><h3 class="hl-h3">Horizon Native</h3><p class="hl-body">SwiftUI and Jetpack Compose, from one token generator.</p></div>
+          </a>
+          <a class="hl-card" href="/products/#desktop" data-reveal>
+            <div class="hl-shot"><div class="glowbox"><span data-mark></span></div></div>
+            <div class="hl-meta"><div class="hl-split"><h3 class="hl-h3">Horizon Desktop</h3><span class="hl-chip">In progress</span></div>
+              <p class="hl-body">Compose Desktop and SwiftUI for macOS, at web density.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hl-section" id="work">
+      <div class="hl-wrap">
+        <div class="hl-between" data-reveal>
+          <div><p class="hl-eyebrow">Selected work</p><h2 class="hl-h2">Shipped, and still orbiting.</h2></div>
+          <a class="hl-btn" href="/work/">All work <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+        <div class="work-grid">
+          <a class="hl-card" href="https://horizonui.dev/" data-reveal><div class="hl-shot"><img src="/src/assets/img/apollo.webp" alt="Apollo working in an IDE: editing InvoiceService.kt and asking before it runs the tests" loading="lazy"></div>
+            <div class="hl-meta"><div class="hl-split"><span class="hl-tag">Agent interface · 2026</span><span class="hl-mono">HorizonUI</span></div><h3 class="hl-h3" style="margin-top:10px">Apollo: an agent that asks first</h3></div></a>
+          <a class="hl-card" href="https://github.com/horizon-loop/crisp-plugin" data-reveal><div class="hl-shot"><pre class="code" aria-hidden="true"><b>&gt;</b> /crisp 3 why did the deploy fail?
+
+<em>The migration timed out on the orders table.</em>
+<s>Rationale, alternatives and risks follow.</s></pre></div>
+            <div class="hl-meta"><div class="hl-split"><span class="hl-tag">Claude plugin · 2026</span><span class="hl-mono">Open source</span></div><h3 class="hl-h3" style="margin-top:10px">CRISP for Claude</h3></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hl-section" id="services">
+      <div class="hl-wrap">
+        <div class="hl-between" data-reveal style="margin-bottom:56px">
+          <div><p class="hl-eyebrow">Client work</p><h2 class="hl-h2">We build yours.</h2></div>
+          <p class="hl-body" style="max-width:28em">The same people and the same system, on your product: agents and integrations first, the apps around them too.</p>
+        </div>
+        <div class="hl-rows">
+          <a class="hl-row" href="/contact/" data-reveal><span class="n">01</span><span class="t">Agentic tools</span><span class="d">Agents that use your tools, ask before they act, and log every step.</span><span aria-hidden="true">→</span></a>
+          <a class="hl-row" href="/contact/" data-reveal><span class="n">02</span><span class="t">AI integrations</span><span class="d">MCP servers, OpenAPI tools and retrieval over your data and docs.</span><span aria-hidden="true">→</span></a>
+          <a class="hl-row" href="/contact/" data-reveal><span class="n">03</span><span class="t">Agent interfaces</span><span class="d">Chat, tool runs, approvals and diffs people trust.</span><span aria-hidden="true">→</span></a>
+          <a class="hl-row" href="/contact/" data-reveal><span class="n">04</span><span class="t">AI developer tools</span><span class="d">IntelliJ plugins, Claude plugins and skills for your team.</span><span aria-hidden="true">→</span></a>
+          <a class="hl-row" href="/contact/" data-reveal><span class="n">05</span><span class="t">Product design</span><span class="d">From the first sketch to screens your team can ship.</span><span aria-hidden="true">→</span></a>
+          <a class="hl-row" href="/contact/" data-reveal><span class="n">06</span><span class="t">Web, desktop and mobile apps</span><span class="d">React, Rust on GPUI, SwiftUI and Jetpack Compose.</span><span aria-hidden="true">→</span></a>
+          <a class="hl-row" href="/contact/" data-reveal><span class="n">07</span><span class="t">Design systems</span><span class="d">Tokens, components and docs for every runtime you ship.</span><span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="close" id="close">
+      <div class="hl-wrap">
+        <p class="hl-eyebrow" style="margin:0">Contact</p>
+        <h2 class="hl-h1">Let's build past<br>the horizon.</h2>
+        <p class="hl-lead">Tell us what you want an agent to do, or book a call.</p>
+        <div class="hl-actions">
+          <a class="hl-btn primary" href="mailto:hello@horizonloop.com">hello@horizonloop.com <span class="arr" aria-hidden="true">→</span></a>
+          <a class="hl-btn" href="https://cal.com/horizonloop">Book a call · cal.com/horizonloop</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- @footer -->
+</body>
+</html>

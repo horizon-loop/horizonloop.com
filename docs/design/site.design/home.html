@@ -1,0 +1,184 @@
+<style>
+.hero { height: 100vh; position: relative; }
+.hero .top { position: absolute; top: 132px; left: var(--pad); }
+.hero .bottom { position: absolute; bottom: 120px; right: var(--pad); text-align: right; }
+.hero .side { position: absolute; left: var(--pad); bottom: 120px; width: 400px; display: grid; gap: 24px; }
+.hero .coords { position: absolute; top: 140px; right: var(--pad); text-align: right; line-height: 22px; }
+.hero .cue { position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; align-items: center; }
+.hero .cue i { width: 1px; height: 28px; background: linear-gradient(var(--fg), transparent); animation: drip 2.2s var(--ease) infinite; }
+@keyframes drip { 0% { transform: scaleY(0); transform-origin: top } 50% { transform: scaleY(1); transform-origin: top } 51% { transform-origin: bottom } 100% { transform: scaleY(0); transform-origin: bottom } }
+.cross { height: 120vh; display: grid; place-items: center; }
+.cross p { position: sticky; top: 46%; margin: 0; text-align: center; }
+.prod { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; margin-top: 72px; }
+.prod .hl-card { grid-column: span 3; }
+.prod .hl-card.third { grid-column: span 2; }
+.prod .hl-card.wide { grid-column: span 6; display: grid; grid-template-columns: 1fr 1.3fr; }
+.code { font: 13px/22px var(--mono); color: var(--muted); padding: 28px; margin: 0; height: 100%; background: radial-gradient(120% 100% at 100% 0, rgb(92 33 212 / .25), transparent 60%), var(--ink); }
+.code b { color: var(--c2); font-weight: 500 } .code em { color: #fff; font-style: normal }
+.phones { display: flex; gap: 14px; justify-content: center; align-items: end; height: 100%; padding: 24px 0 0;
+  background: radial-gradient(80% 90% at 50% 100%, rgb(110 140 255 / .25), transparent 70%), var(--ink); }
+.phones img { width: 34%; border-radius: 22px 22px 0 0; border: 1px solid var(--line-2); border-bottom: 0; display: block; }
+.agent { display: grid; gap: 10px; padding: 28px; align-content: center; background: radial-gradient(90% 120% at 0 50%, rgb(92 33 212 / .2), transparent 60%), var(--ink); }
+.agent .msg { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; font-size: 14px; line-height: 22px; color: var(--muted); background: rgb(255 255 255 / .02); }
+.agent .msg b { color: var(--fg); font-weight: 500 }
+.agent .run { font: 12px/18px var(--mono); color: var(--subtle); display: flex; gap: 10px; align-items: center }
+.agent .run i { width: 8px; height: 8px; border-radius: 50%; background: var(--c2); box-shadow: 0 0 8px var(--c2) }
+.next { display: grid; place-items: center; text-align: center; padding: 40px; min-height: 100%;
+  background: radial-gradient(70% 70% at 50% 50%, rgb(110 140 255 / .18), transparent 70%); }
+.close { height: 100vh; display: grid; align-content: end; padding-bottom: 110px; }
+.close .hl-h1 { font-size: 88px; }
+</style>
+
+<canvas class="hl-stage" id="bh" aria-hidden="true"></canvas>
+<canvas class="hl-stage" id="dust" aria-hidden="true" style="opacity:0"></canvas>
+
+<header class="hl-nav" data-bd="nav">
+  <a data-bd="nav-home" href="#"><span data-logo></span></a>
+  <nav class="hl-links">
+    <a data-bd="nav-work" data-nav="work" data-nav-label="Open Work">Work</a>
+    <a data-bd="nav-products" data-nav="products" data-nav-label="Open Products">Products</a>
+    <a data-bd="nav-contact" data-nav="contact" data-nav-label="Open Contact">Contact</a>
+  </nav>
+  <a class="hl-btn sm" data-bd="nav-cta" data-nav="contact" data-nav-label="Start a project">Start a project <span class="arr">→</span></a>
+</header>
+
+<div class="hl-scroll" id="sc" data-bd="home">
+  <section class="hero" data-bd="hero">
+    <h1 class="hl-display top" id="h-top" data-bd="headline-top">We build past</h1>
+    <h1 class="hl-display bottom" id="h-bot" data-bd="headline-bottom">the event <span class="hl-glow-text">horizon.</span></h1>
+    <div class="side" id="h-side">
+      <p class="hl-lead" data-bd="hero-lead" style="font-size:17px;line-height:28px">HorizonLoop is a product studio. We make HorizonUI, a design system for React, Rust and native apps, and take on a few client builds a year.</p>
+      <div style="display:flex;gap:12px">
+        <a class="hl-btn primary" data-bd="hero-primary" href="#products">See what we build <span class="arr">→</span></a>
+        <a class="hl-btn" data-bd="hero-secondary" data-nav="contact" data-nav-label="Start a project">Start a project</a>
+      </div>
+    </div>
+    <div class="coords hl-mono" id="h-coords" data-bd="coords">Sgr A*<br>RA 17h 45m 40s<br>Dec −29° 00′ 28″</div>
+    <div class="cue hl-mono" id="h-cue" data-bd="scroll-cue"><i></i>Scroll to cross the horizon</div>
+  </section>
+
+  <section class="cross" data-bd="crossing">
+    <p id="cross"><span class="hl-eyebrow" style="margin:0">Crossing the event horizon</span></p>
+  </section>
+
+  <section class="hl-section" id="products" data-bd="products">
+    <div class="hl-wrap">
+      <div data-reveal>
+        <p class="hl-eyebrow">What we build</p>
+        <h2 class="hl-h2" style="max-width:12em">One design system.<br><span style="color:var(--muted)">Every surface you ship on.</span></h2>
+      </div>
+      <div class="prod">
+        <article class="hl-card" data-bd="p-horizonui" data-reveal>
+          <div class="hl-shot"><img src="img/hzui-kitchensink.webp" alt="HorizonUI kitchen sink: every component live"></div>
+          <div class="hl-meta"><div class="hl-between" style="align-items:center"><h3 class="hl-h3">HorizonUI</h3><span class="hl-chip">npm · @horizonloop/ui</span></div>
+            <p class="hl-body" style="margin-top:8px">128 React components for IDEs, agent consoles and dense tools. Tailwind v4, Radix, light and dark.</p></div>
+        </article>
+        <article class="hl-card" data-bd="p-gpui" data-reveal>
+          <div class="hl-shot"><pre class="code"><b>use</b> horizon_core::{ActiveTheme, Theme, ThemeName, ThemeOptions};
+
+<em>horizon_core::infra::init</em>(
+    ThemeOptions::new(ThemeName::Dark).glass(<b>true</b>), cx);
+<b>let</b> root = <em>horizon_core::infra::window_root</em>(content, window, cx);
+
+<b>let</b> theme = cx.theme();
+theme.color.fg_muted;      <span style="color:var(--subtle)">// token `fg-muted`</span>
+theme.depth.elevation[1];  <span style="color:var(--subtle)">// `shadow-hz-1`</span>
+Theme::set(ThemeName::Light, cx);</pre></div>
+          <div class="hl-meta"><div class="hl-between" style="align-items:center"><h3 class="hl-h3">horizon-gpui</h3><span class="hl-chip">Rust · GPUI</span></div>
+            <p class="hl-body" style="margin-top:8px">HorizonUI in plain Rust for native desktop apps, measured frame by frame against the web.</p></div>
+        </article>
+        <article class="hl-card third" data-bd="p-native" data-reveal>
+          <div class="hl-shot"><div class="phones"><img src="img/ios-session-dark.webp" alt="Horizon Mobile on iOS"><img src="img/android-agents-dark.webp" alt="Horizon Mobile on Android"></div></div>
+          <div class="hl-meta"><h3 class="hl-h3">Horizon Native</h3><p class="hl-body" style="margin-top:8px">SwiftUI and Jetpack Compose, from one token generator.</p></div>
+        </article>
+        <article class="hl-card third" data-bd="p-desktop" data-reveal>
+          <div class="hl-shot"><div class="next" style="background:radial-gradient(70% 80% at 50% 110%, rgb(92 33 212 / .45), transparent 70%), var(--ink)"><span data-mark style="width:56px;height:56px;color:#fff;opacity:.9"></span></div></div>
+          <div class="hl-meta"><div class="hl-between" style="align-items:center"><h3 class="hl-h3">Horizon Desktop</h3><span class="hl-chip">In progress</span></div><p class="hl-body" style="margin-top:8px">Compose Desktop and SwiftUI for macOS, at web density.</p></div>
+        </article>
+        <article class="hl-card third" data-bd="p-agents" data-reveal>
+          <div class="hl-shot"><div class="agent">
+            <div class="msg"><b>Apollo</b> · Add rate limiting to the billing API.</div>
+            <div class="run"><i></i>tool run · edit RateLimiter.kt · 3 files</div>
+            <div class="msg">Review changes <b>(2)</b> · Approve</div>
+          </div></div>
+          <div class="hl-meta"><h3 class="hl-h3">Agent interfaces</h3><p class="hl-body" style="margin-top:8px">Chat, thinking, tool runs, approvals and diffs.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hl-section" data-bd="work">
+    <div class="hl-wrap">
+      <div class="hl-between" data-reveal>
+        <div><p class="hl-eyebrow">Selected work</p><h2 class="hl-h2">Shipped, and still orbiting.</h2></div>
+        <a class="hl-btn" data-bd="work-all" data-nav="work" data-nav-label="All work">All work <span class="arr">→</span></a>
+      </div>
+      <div class="hl-grid hl-cols-2" style="margin-top:56px">
+        <article class="hl-card" data-bd="w-site" data-reveal><div class="hl-shot"><img src="img/hzui-home.webp" alt="HorizonUI website home"></div>
+          <div class="hl-meta"><div class="hl-between" style="align-items:center"><span class="hl-tag">Website · Docs</span><span class="hl-mono">2026</span></div><h3 class="hl-h3" style="margin-top:10px">HorizonUI website and docs</h3></div></article>
+        <article class="hl-card" data-bd="w-docs" data-reveal><div class="hl-shot"><img src="img/hzui-docs.webp" alt="HorizonUI docs page"></div>
+          <div class="hl-meta"><div class="hl-between" style="align-items:center"><span class="hl-tag">Design system</span><span class="hl-mono">2026</span></div><h3 class="hl-h3" style="margin-top:10px">A page per component, live</h3></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hl-section" data-bd="services">
+    <div class="hl-wrap">
+      <div class="hl-between" data-reveal style="margin-bottom:56px">
+        <div><p class="hl-eyebrow">Client work</p><h2 class="hl-h2">We also build yours.</h2></div>
+        <p class="hl-body" style="max-width:28em">The same people and the same system, on your product. A few builds a year, end to end.</p>
+      </div>
+      <div class="hl-rows">
+        <div class="hl-row" data-bd="s-design" data-reveal><span class="n">01</span><span class="t">Product design</span><span class="d">From the first sketch to screens your team can ship.</span><span>→</span></div>
+        <div class="hl-row" data-bd="s-web" data-reveal><span class="n">02</span><span class="t">Web apps</span><span class="d">React and TypeScript tools and dashboards that stay fast.</span><span>→</span></div>
+        <div class="hl-row" data-bd="s-desktop" data-reveal><span class="n">03</span><span class="t">Desktop apps</span><span class="d">Native Rust on GPUI, or Compose and SwiftUI.</span><span>→</span></div>
+        <div class="hl-row" data-bd="s-mobile" data-reveal><span class="n">04</span><span class="t">Mobile apps</span><span class="d">SwiftUI and Jetpack Compose, native behaviour per platform.</span><span>→</span></div>
+        <div class="hl-row" data-bd="s-system" data-reveal><span class="n">05</span><span class="t">Design systems</span><span class="d">Tokens, components and docs for every runtime you ship.</span><span>→</span></div>
+        <div class="hl-row" data-bd="s-agents" data-reveal><span class="n">06</span><span class="t">Agent interfaces</span><span class="d">Chat, tool runs, approvals and diffs people trust.</span><span>→</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="close" id="close" data-bd="close">
+    <div class="hl-wrap" style="display:grid;gap:28px;justify-items:start">
+      <p class="hl-eyebrow" style="margin:0">Contact</p>
+      <h2 class="hl-h1">Bring us<br>the hard one.</h2>
+      <p class="hl-lead">Tell us what you're building, or book a call.</p>
+      <div style="display:flex;gap:12px">
+        <a class="hl-btn primary" data-bd="close-email" data-nav="contact" data-nav-label="Email">hello@horizonloop.com <span class="arr">→</span></a>
+        <a class="hl-btn" data-bd="close-cal" data-nav="contact" data-nav-label="Book a call">Book a call · cal.com/horizonloop</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="hl-foot" data-bd="footer"><div class="hl-wrap hl-between" style="align-items:center">
+    <span data-logo></span><span>Products: horizonui.dev · GitHub: horizon-loop</span><span>© 2026 HorizonLoop</span></div></footer>
+</div>
+
+<script>
+HL.paint();
+const sc = document.getElementById('sc'), $ = (id) => document.getElementById(id);
+const bh = HLBlackHole($('bh'), { scale: .6 }), dust = HL.dust($('dust'), { count: 2400, radius: .36, cx: .74, cy: .52 });
+const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const mix = (a, b, t) => a + (b - a) * t;
+function frame() {
+  const vh = sc.clientHeight, s = sc.scrollTop / vh;
+  const closeS = ($('close').offsetTop - sc.scrollTop) / vh;      // 0 when the close section's top meets the viewport top
+  // Act 1: the camera falls toward the hole, tilting over the disk, then crosses the horizon into black.
+  const e = sm(0, 1.7, s), dive = 1 - sm(1.25, 1.85, s);
+  // Act 3: the loop. The hole returns, seen from below the disk, as the page closes.
+  const back = 1 - sm(.15, 1, closeS);
+  const a1 = { dist: mix(28, 5.2, e), incl: mix(.09, .42, e), zoom: mix(1.7, 1.05, e), yaw: 0, shiftX: 0, shiftY: 0 };
+  const a3 = { dist: 30, incl: -.13, zoom: 1.9, yaw: .55, shiftX: .36, shiftY: .06 };
+  bh.set({ ...(back > dive ? a3 : a1), fade: Math.max(dive, back), glow: 1 });
+  const prod = $('products'), pEnd = (prod.offsetTop + prod.offsetHeight - sc.scrollTop) / vh;
+  $('dust').style.opacity = sm(1.8, 2.5, s) * sm(.2, .9, pEnd); dust.set({ form: sm(1.8, 2.9, s) });
+  const fadeHero = 1 - sm(0, .55, s);
+  ['h-top', 'h-side', 'h-coords', 'h-cue'].forEach((id) => { $(id).style.opacity = fadeHero; });
+  $('h-top').style.transform = `translateY(${-s * 120}px)`;
+  $('h-bot').style.opacity = fadeHero; $('h-bot').style.transform = `translateY(${s * 60}px)`;
+  $('cross').style.opacity = sm(1.0, 1.4, s) * (1 - sm(1.75, 2.1, s));
+}
+sc.addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });
+frame(); HL.reveal(sc);
+</script>
