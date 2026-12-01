@@ -1,0 +1,1808 @@
+{
+ "bluedoc_history": 1,
+ "created": "1.3.3-beta69",
+ "revs": [
+  {
+   "rev": "1",
+   "date": "2026-12-01",
+   "built": "2026-12-01T11:20:40+00:00",
+   "head": {
+    "id": "products",
+    "title": "Product family: CRISP, Agent Cache Meter, Agent Collective",
+    "subtitle": "How HorizonLoop's three open-source agent tools look on GitHub, on their own sites and on horizonloop.com/work.",
+    "emoji": "🪐",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Design",
+     "type": "design",
+     "rev": "1",
+     "date": "2026-12-01"
+    },
+    "state": [
+     {
+      "label": "hi-fi draft: picks shape the next rev",
+      "kind": "warn"
+     }
+    ],
+    "tldr": "The three tools arrived in horizon-loop with three unrelated looks: CRISP's navy bubble and handwriting, Collective's lime cube, and nothing at all for Cache Meter. This draft makes them one family: each keeps its name and a mark redrawn on HorizonLoop's grid, uses the site's space black, violet light and Geist, and ends with \"a HorizonLoop project\". Pick the brand model, Collective's mark, how far CRISP's site changes, the names and the extras; the Work page waits for these picks."
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Make the three tools read as HorizonLoop's before they go on the Work page.",
+     "blocks": [
+      "1485e90cd97dbf30",
+      "f24ea15349e0a8ca"
+     ]
+    },
+    {
+     "id": "screens",
+     "title": "Screens",
+     "lead": "The family sheet first, then each tool's card, CRISP's site and the Work section.",
+     "blocks": [
+      "3e0ce7bc32b42d17"
+     ]
+    }
+   ],
+   "screens": {
+    "family": "0cef7b06239d7fe2",
+    "crisp-social": "e0819ab6b3099d1e",
+    "meter-social": "ecce588866be91e2",
+    "collective-social": "32e794caabb96417",
+    "crisp-site": "c1fd8823b2cb57b7",
+    "work": "a1a5f7c19c5dbdae"
+   },
+   "kit": {
+    "family": "a36128f061541399",
+    "crisp-social": "a36128f061541399",
+    "meter-social": "a36128f061541399",
+    "collective-social": "a36128f061541399",
+    "crisp-site": "a36128f061541399",
+    "work": "a36128f061541399"
+   }
+  },
+  {
+   "rev": "2",
+   "date": "2026-12-01",
+   "built": "2026-12-01T11:38:05+00:00",
+   "head": {
+    "id": "products",
+    "title": "Product family: CRISP, Agent Cache Meter, Agent Collective",
+    "subtitle": "How HorizonLoop's three open-source agent tools look on GitHub, on their own sites and on horizonloop.com/work.",
+    "emoji": "🪐",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Design",
+     "type": "design",
+     "rev": "2",
+     "date": "2026-12-01"
+    },
+    "state": [
+     {
+      "label": "hi-fi draft: picks shape the next rev",
+      "kind": "warn"
+     }
+    ],
+    "tldr": "The three tools arrived in horizon-loop with three unrelated looks: CRISP's navy bubble and handwriting, Collective's lime cube, and nothing at all for Cache Meter. This draft makes them one family: each keeps its name and a mark redrawn on HorizonLoop's grid, uses the site's space black, violet light and Geist, and ends with \"a HorizonLoop project\". Pick the brand model, Collective's mark, how far CRISP's site changes, the names and the extras; the Work page waits for these picks.",
+    "changes": [
+     "CRISP now uses its own bubble mark: white on space black (ink on light), its blue lines turned into the violet-to-white light. Agent Collective uses its circuit cube with every panel kept: lime became violet, periwinkle and white-hot, charcoal became deep indigo. The colour rules and the replaced-looks notes follow.",
+     "The mark is the recoloured cube.",
+     "The mark is CRISP's own bubble in HorizonLoop light."
+    ],
+    "resolves": [
+     "cmx4me1gypggq",
+     "cmx4mecwd53o0",
+     "cmx4me9jk6yar"
+    ],
+    "threads": {
+     "cmx4me9jk6yar": [
+      {
+       "rev": "2",
+       "md": "Kept as is. It is the one mark drawn new, so it sets the stroke and glow rules the others' colours follow."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Make the three tools read as HorizonLoop's before they go on the Work page.",
+     "blocks": [
+      "1485e90cd97dbf30",
+      "3bd08954b2f9ca6d"
+     ]
+    },
+    {
+     "id": "screens",
+     "title": "Screens",
+     "lead": "The family sheet first, then each tool's card, CRISP's site and the Work section.",
+     "blocks": [
+      "3e0ce7bc32b42d17"
+     ]
+    }
+   ],
+   "screens": {
+    "family": "bea15afd81f7ad20",
+    "crisp-social": "e0819ab6b3099d1e",
+    "meter-social": "ecce588866be91e2",
+    "collective-social": "32e794caabb96417",
+    "crisp-site": "c1fd8823b2cb57b7",
+    "work": "a1a5f7c19c5dbdae"
+   },
+   "kit": {
+    "family": "4ef316ecc499509d",
+    "crisp-social": "4ef316ecc499509d",
+    "meter-social": "4ef316ecc499509d",
+    "collective-social": "4ef316ecc499509d",
+    "crisp-site": "4ef316ecc499509d",
+    "work": "4ef316ecc499509d"
+   }
+  },
+  {
+   "rev": "3",
+   "date": "2026-12-01",
+   "built": "2026-12-01T13:55:10+00:00",
+   "head": {
+    "id": "products",
+    "title": "Product family: CRISP, Agent Cache Meter, Agent Collective",
+    "subtitle": "How HorizonLoop's three open-source agent tools look on GitHub, on their own sites and on horizonloop.com/work.",
+    "emoji": "🪐",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Design",
+     "type": "design",
+     "rev": "3",
+     "date": "2026-12-01"
+    },
+    "state": [
+     {
+      "label": "hi-fi draft: picks shape the next rev",
+      "kind": "warn"
+     }
+    ],
+    "tldr": "HorizonUI and the three tools now sit in one family in the Heritage colours you picked: HorizonUI's sunrise, CRISP's blue, amber for the meter and Collective's lime, all on space black in Geist and signed \"a HorizonLoop project\". The new Brand model screen shows the three models side by side; the theme pills now change only the studio's own light. Two picks remain: the brand model and the studio theme.",
+    "changes": [
+     "HorizonUI joins the family: its keycap-and-sunrise mark on the family sheet, a HorizonUI card, and first place on the Work section (now four products).",
+     "New accent-schemes screen: One light (today), Star classes, Space green, Heritage and Spectrum, across all four products. Marks, horizons, numbers and glow text now take each product's accent; the other screens show Star classes."
+    ],
+    "resolves": [
+     "cmx4mndwsr6h5"
+    ],
+    "threads": {
+     "cmx4me9jk6yar": [
+      {
+       "rev": "2",
+       "md": "Kept as is. It is the one mark drawn new, so it sets the stroke and glow rules the others' colours follow."
+      }
+     ],
+     "cmx4mndwsr6h5": [
+      {
+       "rev": "3",
+       "md": "HorizonUI is in: its keycap mark on the family sheet, its own card, and first on the Work section as the kit the tools are built with."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Make the three tools read as HorizonLoop's before they go on the Work page.",
+     "blocks": [
+      "1485e90cd97dbf30",
+      "ca6e1d6ae867b09b"
+     ]
+    },
+    {
+     "id": "screens",
+     "title": "Screens",
+     "lead": "The family sheet first, then each tool's card, CRISP's site and the Work section.",
+     "blocks": [
+      "28ed30f6962d4f27"
+     ]
+    }
+   ],
+   "screens": {
+    "family": "10db82ea96673b45",
+    "accents": "083377775cfe4130",
+    "hui-social": "13be35cb24cc7e3e",
+    "crisp-social": "4491bdfa725292e0",
+    "meter-social": "5a15861f0d6f5fb5",
+    "collective-social": "feb40c5dea65187c",
+    "work": "d1b4a95ee7bcc267",
+    "crisp-site": "9cafd1848c8493b3"
+   },
+   "kit": {
+    "family": "6369749e32154779",
+    "accents": "6369749e32154779",
+    "hui-social": "6369749e32154779",
+    "crisp-social": "6369749e32154779",
+    "meter-social": "6369749e32154779",
+    "collective-social": "6369749e32154779",
+    "work": "6369749e32154779",
+    "crisp-site": "6369749e32154779"
+   }
+  },
+  {
+   "rev": "4",
+   "date": "2026-12-01",
+   "built": "2026-12-01T13:55:22+00:00",
+   "head": {
+    "id": "products",
+    "title": "Product family: CRISP, Agent Cache Meter, Agent Collective",
+    "subtitle": "How HorizonLoop's three open-source agent tools look on GitHub, on their own sites and on horizonloop.com/work.",
+    "emoji": "🪐",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Design",
+     "type": "design",
+     "rev": "4",
+     "date": "2026-12-01"
+    },
+    "state": [
+     {
+      "label": "hi-fi draft: picks shape the next rev",
+      "kind": "warn"
+     }
+    ],
+    "tldr": "HorizonUI and the three tools now sit in one family in the Heritage colours you picked: HorizonUI's sunrise, CRISP's blue, amber for the meter and Collective's lime. All share space black, Geist and the \"a HorizonLoop project\" signature. The new Brand model screen shows the three models side by side; the theme pills now change only the studio's own light. Two picks remain: the brand model and the studio theme.",
+    "changes": [
+     "New Brand model screen: all four products as an endorsed family, a branded house and independent, side by side.",
+     "Heritage is applied everywhere: HorizonUI's sunrise, CRISP's blue, amber for the meter, Collective's lime. The studio's own light now follows the theme pills."
+    ],
+    "threads": {
+     "cmx4me9jk6yar": [
+      {
+       "rev": "2",
+       "md": "Kept as is. It is the one mark drawn new, so it sets the stroke and glow rules the others' colours follow."
+      }
+     ],
+     "cmx4mndwsr6h5": [
+      {
+       "rev": "3",
+       "md": "HorizonUI is in: its keycap mark on the family sheet, its own card, and first on the Work section as the kit the tools are built with."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Make the three tools read as HorizonLoop's before they go on the Work page.",
+     "blocks": [
+      "1485e90cd97dbf30",
+      "19e2d3da7b5c6191"
+     ]
+    },
+    {
+     "id": "screens",
+     "title": "Screens",
+     "lead": "The family sheet first, then each tool's card, CRISP's site and the Work section.",
+     "blocks": [
+      "98a2664421c3b7c7"
+     ]
+    }
+   ],
+   "screens": {
+    "family": "10db82ea96673b45",
+    "accents": "083377775cfe4130",
+    "hui-social": "13be35cb24cc7e3e",
+    "crisp-social": "4491bdfa725292e0",
+    "meter-social": "5a15861f0d6f5fb5",
+    "collective-social": "feb40c5dea65187c",
+    "work": "d1b4a95ee7bcc267",
+    "crisp-site": "9cafd1848c8493b3",
+    "models": "ea71b6902e64fd9f"
+   },
+   "kit": {
+    "family": "6369749e32154779",
+    "accents": "6369749e32154779",
+    "hui-social": "6369749e32154779",
+    "crisp-social": "6369749e32154779",
+    "meter-social": "6369749e32154779",
+    "collective-social": "6369749e32154779",
+    "work": "6369749e32154779",
+    "crisp-site": "6369749e32154779",
+    "models": "0a44a20f20c8fbf8"
+   }
+  },
+  {
+   "rev": "5",
+   "date": "2026-12-01",
+   "built": "2026-12-01T16:10:56+00:00",
+   "head": {
+    "id": "products",
+    "title": "Product family: CRISP, Agent Cache Meter, Agent Collective",
+    "subtitle": "How HorizonLoop's three open-source agent tools look on GitHub, on their own sites and on horizonloop.com/work.",
+    "emoji": "🪐",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Design",
+     "type": "design",
+     "rev": "5",
+     "date": "2026-12-01"
+    },
+    "state": [
+     {
+      "label": "hi-fi draft: picks shape the next rev",
+      "kind": "warn"
+     }
+    ],
+    "tldr": "HorizonUI and the three tools sit in one endorsed family in the Heritage colours: HorizonUI's sunrise, CRISP's blue, amber for the meter and Collective's lime. All share space black, Geist and the \"a HorizonLoop project\" signature. One pick remains: the studio's own light, outlined as Studio theme on the board. Approve and I build the cards, READMEs, CRISP's site and the Work page.",
+    "changes": [
+     "Everything the theme pills change now has a dashed outline labelled \"Studio theme\": HorizonLoop's tile here, the One-light row on Accent schemes, and the Branded-house column on Brand model.",
+     "The One-light row is outlined as Studio theme.",
+     "The Branded-house column is outlined as Studio theme; Endorsed is marked as your pick."
+    ],
+    "threads": {
+     "cmx4me9jk6yar": [
+      {
+       "rev": "2",
+       "md": "Kept as is. It is the one mark drawn new, so it sets the stroke and glow rules the others' colours follow."
+      }
+     ],
+     "cmx4mndwsr6h5": [
+      {
+       "rev": "3",
+       "md": "HorizonUI is in: its keycap mark on the family sheet, its own card, and first on the Work section as the kit the tools are built with."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Make the three tools read as HorizonLoop's before they go on the Work page.",
+     "blocks": [
+      "1485e90cd97dbf30",
+      "3b14c65541c000ec"
+     ]
+    },
+    {
+     "id": "screens",
+     "title": "Screens",
+     "lead": "The family sheet first, then each tool's card, CRISP's site and the Work section.",
+     "blocks": [
+      "98a2664421c3b7c7"
+     ]
+    }
+   ],
+   "screens": {
+    "family": "c90919c135087a05",
+    "accents": "d1e0c5745e1374e0",
+    "hui-social": "13be35cb24cc7e3e",
+    "crisp-social": "4491bdfa725292e0",
+    "meter-social": "5a15861f0d6f5fb5",
+    "collective-social": "feb40c5dea65187c",
+    "work": "d1b4a95ee7bcc267",
+    "crisp-site": "9cafd1848c8493b3",
+    "models": "ed2f2955ab4f8629"
+   },
+   "kit": {
+    "family": "6569efb0024ceda5",
+    "accents": "6569efb0024ceda5",
+    "hui-social": "6569efb0024ceda5",
+    "crisp-social": "6569efb0024ceda5",
+    "meter-social": "6569efb0024ceda5",
+    "collective-social": "6569efb0024ceda5",
+    "work": "6569efb0024ceda5",
+    "crisp-site": "6569efb0024ceda5",
+    "models": "9c05160d7a9471ae"
+   }
+  }
+ ],
+ "blocks": {
+  "1485e90cd97dbf30": {
+   "type": "text",
+   "md": "**Who sees these:** developers landing on a repo from search or a link, people browsing the Claude plugin directory, and visitors to horizonloop.com/work. Mostly desktop; the GitHub social preview also shows wherever a repo link is shared.\n\n**What each has today**\n\n| | CRISP | Agent Cache Meter | Agent Collective |\n|---|---|---|---|\n| Mark | Navy speech bubble with blue lines | None | Lime and charcoal circuit cube, chrome wordmark |\n| Type and colour | Outfit, Caveat handwriting, JetBrains Mono; navy, blue, green, purple | None | Lime, charcoal, chrome |\n| Social preview | Custom, still printing andreiverdes.github.io/crisp | GitHub's generated card | GitHub's generated card |\n| Site | horizon-loop.github.io/crisp; crisp.horizonloop.com waits for a DNS record | None | None |\n| Topics, homepage | 6 topics; homepage set | None | None |\n| Says HorizonLoop | Plugin manifest author only | Marketplace owner only | Nowhere |\n\nThe org itself has no description, no website link and no profile README; its avatar is the 2024 colour mark.\n\n**The screens:** the family sheet (marks and rules), each tool's 1280 × 640 card (GitHub social preview, also the README banner), CRISP's site first screen, and the three tools on horizonloop.com/work. Marks are drawn live from one script, so a pick that changes one redraws it everywhere."
+  },
+  "3e0ce7bc32b42d17": {
+   "type": "board",
+   "id": "main",
+   "targets": [
+    "web"
+   ],
+   "framework": "hl",
+   "frameworks": [
+    {
+     "id": "hl",
+     "label": "HorizonLoop site kit + product marks",
+     "files": [
+      "site.design/hl.css",
+      "site.design/hl-site.js",
+      "products.design/pb.css",
+      "products.design/pb.js"
+     ]
+    }
+   ],
+   "themes": [
+    {
+     "id": "violet",
+     "label": "Violet, white-hot",
+     "tokens": {
+      "scheme": "dark",
+      "c0": "#2A0B6E",
+      "c1": "#5C21D4",
+      "c2": "#6E8CFF",
+      "c3": "#FFFFFF"
+     }
+    },
+    {
+     "id": "aurora",
+     "label": "HorizonUI aurora",
+     "tokens": {
+      "scheme": "dark",
+      "c0": "#292A86",
+      "c1": "#6672FF",
+      "c2": "#B55DFF",
+      "c3": "#EAD1FF"
+     }
+    }
+   ],
+   "artboards": [
+    {
+     "id": "family",
+     "title": "Family sheet: marks, rules, endorsement",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 1360,
+     "x": 0,
+     "y": 0,
+     "notes": "The four marks share one grid and one white-hot element each. The small row shows the CRISP mark at 64, 32, 20 and 16 px, then all three on a light background."
+    },
+    {
+     "id": "crisp-social",
+     "title": "CRISP card: social preview and README banner",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 1560,
+     "y": 0
+    },
+    {
+     "id": "meter-social",
+     "title": "Agent Cache Meter card",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 1560,
+     "y": 720
+    },
+    {
+     "id": "collective-social",
+     "title": "Agent Collective card",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 2960,
+     "y": 0
+    },
+    {
+     "id": "crisp-site",
+     "title": "CRISP site, first screen",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 900,
+     "x": 0,
+     "y": 1480,
+     "notes": "Content and numbers come from today's site; only the look changes."
+    },
+    {
+     "id": "work",
+     "title": "horizonloop.com/work: the three tools",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 820,
+     "x": 1560,
+     "y": 1480,
+     "notes": "Replaces the code-snippet cards I drafted earlier for these tools."
+    }
+   ]
+  },
+  "f24ea15349e0a8ca": {
+   "type": "checklist",
+   "id": "brief",
+   "title": "Picks",
+   "numbered": false,
+   "items": [
+    {
+     "id": "framework",
+     "text": "Which framework do the screens use?",
+     "sub": "Recommend the site kit: the cards and the Work section reuse horizonloop.com's own CSS.",
+     "recommend": "hl",
+     "choices": [
+      {
+       "id": "hl",
+       "label": "HorizonLoop site kit",
+       "md": "horizonloop.com's tokens, type and cards plus a small product-marks file. What you see is what ships on the cards and the site."
+      },
+      {
+       "id": "horizon",
+       "label": "HorizonUI kit",
+       "md": "The component kit the products are built with. Renders, but the cards would not match the site they sit on."
+      }
+     ]
+    },
+    {
+     "id": "theme",
+     "text": "Which theme?",
+     "sub": "Recommend violet, white-hot: it is the approved site palette.",
+     "recommend": "violet",
+     "choices": [
+      {
+       "id": "violet",
+       "label": "Violet, white-hot",
+       "md": "The site's palette: #2A0B6E, #5C21D4, #6E8CFF and white on space black. The tools look like the studio's."
+      },
+      {
+       "id": "aurora",
+       "label": "HorizonUI aurora",
+       "md": "HorizonUI's indigo-to-lilac light. Ties the tools to the kit rather than the studio."
+      }
+     ]
+    },
+    {
+     "id": "model",
+     "text": "How do the tools relate to HorizonLoop?",
+     "sub": "Recommend endorsed: each tool stays recognisable on its own and still reads as ours.",
+     "recommend": "endorsed",
+     "choices": [
+      {
+       "id": "endorsed",
+       "label": "Endorsed family",
+       "md": "Each tool keeps its name and its own mark, drawn on HorizonLoop's grid in its light, and every card and footer says \"a HorizonLoop project\". This is the draft. Costs three marks to maintain."
+      },
+      {
+       "id": "house",
+       "label": "Branded house",
+       "md": "No product marks: every tool uses the HorizonLoop mark with its name beside it. Simplest to keep consistent; the three cards then differ only by text, and CRISP loses its bubble."
+      },
+      {
+       "id": "independent",
+       "label": "Independent",
+       "md": "Each keeps today's look, lime cube included, and only gains the \"a HorizonLoop project\" line. Least work; the Work page then shows three brands that are not ours."
+      }
+     ]
+    },
+    {
+     "id": "collective-mark",
+     "text": "What replaces Agent Collective's cube?",
+     "sub": "Recommend the orbit: sessions on one ring around a shared core, in our light.",
+     "recommend": "orbit",
+     "choices": [
+      {
+       "id": "orbit",
+       "label": "Sessions on an orbit",
+       "md": "Three nodes on one tilted ring, lines of sight between them, one node white-hot. It is the draft; it echoes the black hole without copying the studio mark."
+      },
+      {
+       "id": "cube-recolour",
+       "label": "Cube, recoloured",
+       "md": "Keep the circuit cube, redrawn in violet and white. Keeps continuity with the current README; the cube still reads as Star Trek's Borg."
+      },
+      {
+       "id": "wordmark",
+       "label": "Wordmark only",
+       "md": "No mark: the name in Geist, endorsed. Cheapest; the card and Work tile lose their picture."
+      }
+     ]
+    },
+    {
+     "id": "crisp-site",
+     "text": "How far does CRISP's site change?",
+     "sub": "Recommend the full restyle: the site becomes a HorizonLoop page with CRISP's content and numbers unchanged.",
+     "recommend": "restyle",
+     "choices": [
+      {
+       "id": "restyle",
+       "label": "Full restyle",
+       "md": "Geist, space black, violet light, the redrawn bubble; content, benchmark and install steps unchanged. About a day, the benchmark page included. The draft shows its first screen."
+      },
+      {
+       "id": "hybrid",
+       "label": "Keep the handwriting",
+       "md": "Move to our palette and Geist but keep the Caveat notes, highlighter strokes and sticky note. Keeps CRISP's playful voice; it then looks unlike every other HorizonLoop page."
+      },
+      {
+       "id": "bar",
+       "label": "Add a header bar only",
+       "md": "Leave the site as it is and add a thin \"a HorizonLoop project\" bar on top. An hour of work; the navy look stays."
+      }
+     ],
+     "detail": "The Claude plugin directory read CRISP's icon when the plugin was submitted, and the review is still open. A new icon may need the listing updated; how the directory handles that is unverified."
+    },
+    {
+     "id": "names",
+     "text": "Which names do the cards and the site use?",
+     "sub": "Recommend the full names: they match the repos and say what each tool is for.",
+     "recommend": "full",
+     "choices": [
+      {
+       "id": "full",
+       "label": "Full: Agent Cache Meter",
+       "md": "Same words as the repo names, so search and links agree. Longer on cards; the draft fits them on one line."
+      },
+      {
+       "id": "short",
+       "label": "Short: Cache Meter",
+       "md": "Shorter and easier on a card. \"Collective\" alone no longer says it is for agents; repos keep their agent- names either way."
+      }
+     ]
+    },
+    {
+     "id": "extras",
+     "text": "What else ships with the new look?",
+     "sub": "Recommend the first three: each fixes something visitors see today.",
+     "multi": true,
+     "recommend": [
+      "social",
+      "org",
+      "crisp-domain"
+     ],
+     "choices": [
+      {
+       "id": "social",
+       "label": "Cards, banners, topics",
+       "md": "Upload each card as the repo's social preview, put it at the top of each README, and add topics and a homepage to the two repos that have none."
+      },
+      {
+       "id": "org",
+       "label": "Org profile",
+       "md": "Give the horizon-loop org a description, horizonloop.com as its website and a profile README listing the tools. Today the org page is blank."
+      },
+      {
+       "id": "crisp-domain",
+       "label": "crisp.horizonloop.com",
+       "md": "Needs one DNS record from you: CNAME crisp → horizon-loop.github.io. Until then CRISP's links point at a name that does not resolve yet; the site itself works at horizon-loop.github.io/crisp."
+      },
+      {
+       "id": "npm",
+       "label": "npm releases",
+       "md": "Publish a patch release of omp-cache-meter, claude-cache-meter and agent-collective so npm shows the horizon-loop repository. Their npm pages link the old repo address until then, which redirects."
+      }
+     ]
+    }
+   ]
+  },
+  "3bd08954b2f9ca6d": {
+   "type": "checklist",
+   "id": "brief",
+   "title": "Picks",
+   "numbered": false,
+   "items": [
+    {
+     "id": "framework",
+     "text": "Which framework do the screens use?",
+     "sub": "Recommend the site kit: the cards and the Work section reuse horizonloop.com's own CSS.",
+     "recommend": "hl",
+     "choices": [
+      {
+       "id": "hl",
+       "label": "HorizonLoop site kit",
+       "md": "horizonloop.com's tokens, type and cards plus a small product-marks file. What you see is what ships on the cards and the site."
+      },
+      {
+       "id": "horizon",
+       "label": "HorizonUI kit",
+       "md": "The component kit the products are built with. Renders, but the cards would not match the site they sit on."
+      }
+     ]
+    },
+    {
+     "id": "theme",
+     "text": "Which theme?",
+     "sub": "Recommend violet, white-hot: it is the approved site palette.",
+     "recommend": "violet",
+     "choices": [
+      {
+       "id": "violet",
+       "label": "Violet, white-hot",
+       "md": "The site's palette: #2A0B6E, #5C21D4, #6E8CFF and white on space black. The tools look like the studio's."
+      },
+      {
+       "id": "aurora",
+       "label": "HorizonUI aurora",
+       "md": "HorizonUI's indigo-to-lilac light. Ties the tools to the kit rather than the studio."
+      }
+     ]
+    },
+    {
+     "id": "model",
+     "text": "How do the tools relate to HorizonLoop?",
+     "sub": "Recommend endorsed: each tool stays recognisable on its own and still reads as ours.",
+     "recommend": "endorsed",
+     "choices": [
+      {
+       "id": "endorsed",
+       "label": "Endorsed family",
+       "md": "Each tool keeps its name and its own mark, drawn on HorizonLoop's grid in its light, and every card and footer says \"a HorizonLoop project\". This is the draft. Costs three marks to maintain."
+      },
+      {
+       "id": "house",
+       "label": "Branded house",
+       "md": "No product marks: every tool uses the HorizonLoop mark with its name beside it. Simplest to keep consistent; the three cards then differ only by text, and CRISP loses its bubble."
+      },
+      {
+       "id": "independent",
+       "label": "Independent",
+       "md": "Each keeps today's look, lime cube included, and only gains the \"a HorizonLoop project\" line. Least work; the Work page then shows three brands that are not ours."
+      }
+     ]
+    },
+    {
+     "id": "collective-mark",
+     "text": "What does Agent Collective use as its mark?",
+     "sub": "Your pick: the cube, recoloured into HorizonLoop light.",
+     "recommend": "cube-recolour",
+     "choices": [
+      {
+       "id": "cube-recolour",
+       "label": "Cube, recoloured",
+       "md": "The circuit cube with every panel and trace kept; lime becomes violet, periwinkle and white-hot, charcoal becomes deep indigo. Keeps continuity with the current README. The screens show it."
+      },
+      {
+       "id": "orbit",
+       "label": "Sessions on an orbit",
+       "md": "The rev 1 drawing: three nodes on one tilted ring around a core. Simpler at small sizes; loses the cube people may already know."
+      },
+      {
+       "id": "wordmark",
+       "label": "Wordmark only",
+       "md": "No mark: the name in Geist, endorsed. Cheapest; the card and Work tile lose their picture."
+      }
+     ],
+     "choice": "cube-recolour"
+    },
+    {
+     "id": "crisp-site",
+     "text": "How far does CRISP's site change?",
+     "sub": "Recommend the full restyle: the site becomes a HorizonLoop page with CRISP's content and numbers unchanged.",
+     "recommend": "restyle",
+     "choices": [
+      {
+       "id": "restyle",
+       "label": "Full restyle",
+       "md": "Geist, space black, violet light, the redrawn bubble; content, benchmark and install steps unchanged. About a day, the benchmark page included. The draft shows its first screen."
+      },
+      {
+       "id": "hybrid",
+       "label": "Keep the handwriting",
+       "md": "Move to our palette and Geist but keep the Caveat notes, highlighter strokes and sticky note. Keeps CRISP's playful voice; it then looks unlike every other HorizonLoop page."
+      },
+      {
+       "id": "bar",
+       "label": "Add a header bar only",
+       "md": "Leave the site as it is and add a thin \"a HorizonLoop project\" bar on top. An hour of work; the navy look stays."
+      }
+     ],
+     "detail": "The Claude plugin directory read CRISP's icon when the plugin was submitted, and the review is still open. A new icon may need the listing updated; how the directory handles that is unverified."
+    },
+    {
+     "id": "names",
+     "text": "Which names do the cards and the site use?",
+     "sub": "Recommend the full names: they match the repos and say what each tool is for.",
+     "recommend": "full",
+     "choices": [
+      {
+       "id": "full",
+       "label": "Full: Agent Cache Meter",
+       "md": "Same words as the repo names, so search and links agree. Longer on cards; the draft fits them on one line."
+      },
+      {
+       "id": "short",
+       "label": "Short: Cache Meter",
+       "md": "Shorter and easier on a card. \"Collective\" alone no longer says it is for agents; repos keep their agent- names either way."
+      }
+     ]
+    },
+    {
+     "id": "extras",
+     "text": "What else ships with the new look?",
+     "sub": "Recommend the first three: each fixes something visitors see today.",
+     "multi": true,
+     "recommend": [
+      "social",
+      "org",
+      "crisp-domain"
+     ],
+     "choices": [
+      {
+       "id": "social",
+       "label": "Cards, banners, topics",
+       "md": "Upload each card as the repo's social preview, put it at the top of each README, and add topics and a homepage to the two repos that have none."
+      },
+      {
+       "id": "org",
+       "label": "Org profile",
+       "md": "Give the horizon-loop org a description, horizonloop.com as its website and a profile README listing the tools. Today the org page is blank."
+      },
+      {
+       "id": "crisp-domain",
+       "label": "crisp.horizonloop.com",
+       "md": "Needs one DNS record from you: CNAME crisp → horizon-loop.github.io. Until then CRISP's links point at a name that does not resolve yet; the site itself works at horizon-loop.github.io/crisp."
+      },
+      {
+       "id": "npm",
+       "label": "npm releases",
+       "md": "Publish a patch release of omp-cache-meter, claude-cache-meter and agent-collective so npm shows the horizon-loop repository. Their npm pages link the old repo address until then, which redirects."
+      }
+     ]
+    }
+   ]
+  },
+  "28ed30f6962d4f27": {
+   "type": "board",
+   "id": "main",
+   "targets": [
+    "web"
+   ],
+   "framework": "hl",
+   "frameworks": [
+    {
+     "id": "hl",
+     "label": "HorizonLoop site kit + product marks",
+     "files": [
+      "site.design/hl.css",
+      "site.design/hl-site.js",
+      "products.design/pb.css",
+      "products.design/pb-marks.js",
+      "products.design/pb.js"
+     ]
+    }
+   ],
+   "themes": [
+    {
+     "id": "violet",
+     "label": "Violet, white-hot",
+     "tokens": {
+      "scheme": "dark",
+      "c0": "#2A0B6E",
+      "c1": "#5C21D4",
+      "c2": "#6E8CFF",
+      "c3": "#FFFFFF"
+     }
+    },
+    {
+     "id": "aurora",
+     "label": "HorizonUI aurora",
+     "tokens": {
+      "scheme": "dark",
+      "c0": "#292A86",
+      "c1": "#6672FF",
+      "c2": "#B55DFF",
+      "c3": "#EAD1FF"
+     }
+    }
+   ],
+   "artboards": [
+    {
+     "id": "family",
+     "title": "Family sheet: marks, rules, endorsement",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 1470,
+     "x": 0,
+     "y": 0,
+     "notes": "HorizonLoop, then HorizonUI and the three tools, each in its own light (shown: Star classes)."
+    },
+    {
+     "id": "accents",
+     "title": "Accent schemes: one light per tool",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 1530,
+     "x": 0,
+     "y": 1590,
+     "notes": "Five ways to light the four products. The other screens use Star classes; a pick re-lights them all."
+    },
+    {
+     "id": "hui-social",
+     "title": "HorizonUI card",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 1560,
+     "y": 0
+    },
+    {
+     "id": "crisp-social",
+     "title": "CRISP card: social preview and README banner",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 2960,
+     "y": 0
+    },
+    {
+     "id": "meter-social",
+     "title": "Agent Cache Meter card",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 1560,
+     "y": 720
+    },
+    {
+     "id": "collective-social",
+     "title": "Agent Collective card",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 2960,
+     "y": 720
+    },
+    {
+     "id": "work",
+     "title": "horizonloop.com/work: the kit and the tools",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 820,
+     "x": 1560,
+     "y": 1590,
+     "notes": "HorizonUI first as the kit, then the three tools built with it."
+    },
+    {
+     "id": "crisp-site",
+     "title": "CRISP site, first screen",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 900,
+     "x": 1560,
+     "y": 2530,
+     "notes": "Content and numbers come from today's site; only the look changes."
+    }
+   ]
+  },
+  "ca6e1d6ae867b09b": {
+   "type": "checklist",
+   "id": "brief",
+   "title": "Picks",
+   "numbered": false,
+   "items": [
+    {
+     "id": "framework",
+     "text": "Which framework do the screens use?",
+     "sub": "Recommend the site kit: the cards and the Work section reuse horizonloop.com's own CSS.",
+     "recommend": "hl",
+     "choices": [
+      {
+       "id": "hl",
+       "label": "HorizonLoop site kit",
+       "md": "horizonloop.com's tokens, type and cards plus a small product-marks file. What you see is what ships on the cards and the site."
+      },
+      {
+       "id": "horizon",
+       "label": "HorizonUI kit",
+       "md": "The component kit the products are built with. Renders, but the cards would not match the site they sit on."
+      }
+     ],
+     "choice": "hl"
+    },
+    {
+     "id": "theme",
+     "text": "Which light does the studio itself use?",
+     "sub": "Recommend violet, white-hot: it is the approved horizonloop.com palette.",
+     "recommend": "violet",
+     "choices": [
+      {
+       "id": "violet",
+       "label": "Violet, white-hot",
+       "md": "The site's palette. It lights HorizonLoop's own tile on the family sheet, the One-light row and the branded-house column; the products keep their Heritage colours either way."
+      },
+      {
+       "id": "aurora",
+       "label": "HorizonUI aurora",
+       "md": "HorizonUI's indigo-to-lilac. Ties the studio to its kit; it then sits close to HorizonUI's own sunrise."
+      }
+     ],
+     "detail": "Switch with the theme pills in the board's toolbar, top of the page. Since the products took their own colours, the theme only changes the studio's light: HorizonLoop's tile on the family sheet, the One-light row on Accent schemes and the Branded-house column on Brand model.",
+     "replies": [
+      {
+       "rev": "3",
+       "md": "In the board's toolbar at the top: the theme pills. Since the products now carry their own colours, a pill changes only the studio's light; look at HorizonLoop's tile on the family sheet, the One-light row on Accent schemes, and the Branded-house column on Brand model."
+      }
+     ]
+    },
+    {
+     "id": "accent",
+     "text": "Which light does each product get?",
+     "sub": "Your pick: Heritage. Every screen now uses it.",
+     "recommend": "heritage",
+     "choices": [
+      {
+       "id": "stars",
+       "label": "Star classes",
+       "md": "Blue-white CRISP, orange Cache Meter, red Collective, HorizonUI in its own sunrise. Each tool is easy to tell apart and the story is one sky. The screens show this."
+      },
+      {
+       "id": "green",
+       "label": "Space green",
+       "md": "All four in one aurora green. One colour to manage and a clear split from the violet studio; the tools are told apart by mark and name only."
+      },
+      {
+       "id": "violet",
+       "label": "One light",
+       "md": "Every product in the studio violet, as rev 2. Most unified; the cards and Work tiles look alike."
+      },
+      {
+       "id": "heritage",
+       "label": "Heritage",
+       "md": "CRISP keeps its blue, Collective its lime, HorizonUI its sunrise, the meter gets amber. Most continuity for people who know them; lime is the furthest from our palette."
+      },
+      {
+       "id": "spectrum",
+       "label": "Spectrum",
+       "md": "Mint, amber and cyan, HorizonUI in sunrise. The most contrast with violet; reads more like a tech brand than space."
+      }
+     ],
+     "choice": "heritage"
+    },
+    {
+     "id": "model",
+     "text": "How do the tools relate to HorizonLoop?",
+     "sub": "Recommend endorsed: each tool stays recognisable on its own and still reads as ours.",
+     "recommend": "endorsed",
+     "choices": [
+      {
+       "id": "endorsed",
+       "label": "Endorsed family",
+       "md": "First column on Brand model. Each product keeps its mark and Heritage colour on space black, signed \"a HorizonLoop project\". Costs four marks to maintain."
+      },
+      {
+       "id": "house",
+       "label": "Branded house",
+       "md": "Middle column. HorizonLoop's mark and violet on every product; the product is a name after a slash. Simplest to keep consistent; CRISP's bubble and the cube disappear."
+      },
+      {
+       "id": "independent",
+       "label": "Independent",
+       "md": "Right column. Today's looks unchanged (white CRISP card, lime cube, GitHub's plain card for the meter) with a thin signature bar. Least work; the Work page shows four unrelated brands."
+      }
+     ],
+     "replies": [
+      {
+       "rev": "3",
+       "md": "Added a Brand model screen (bottom left of the board): all four products in each model, side by side. Independent uses today's real logos."
+      }
+     ]
+    },
+    {
+     "id": "collective-mark",
+     "text": "What does Agent Collective use as its mark?",
+     "sub": "Your pick: the cube, recoloured into HorizonLoop light.",
+     "recommend": "cube-recolour",
+     "choices": [
+      {
+       "id": "cube-recolour",
+       "label": "Cube, recoloured",
+       "md": "The circuit cube with every panel and trace kept; lime becomes violet, periwinkle and white-hot, charcoal becomes deep indigo. Keeps continuity with the current README. The screens show it."
+      },
+      {
+       "id": "orbit",
+       "label": "Sessions on an orbit",
+       "md": "The rev 1 drawing: three nodes on one tilted ring around a core. Simpler at small sizes; loses the cube people may already know."
+      },
+      {
+       "id": "wordmark",
+       "label": "Wordmark only",
+       "md": "No mark: the name in Geist, endorsed. Cheapest; the card and Work tile lose their picture."
+      }
+     ],
+     "choice": "cube-recolour"
+    },
+    {
+     "id": "crisp-site",
+     "text": "How far does CRISP's site change?",
+     "sub": "Recommend the full restyle: the site becomes a HorizonLoop page with CRISP's content and numbers unchanged.",
+     "recommend": "restyle",
+     "choices": [
+      {
+       "id": "restyle",
+       "label": "Full restyle",
+       "md": "Geist, space black, violet light, the redrawn bubble; content, benchmark and install steps unchanged. About a day, the benchmark page included. The draft shows its first screen."
+      },
+      {
+       "id": "hybrid",
+       "label": "Keep the handwriting",
+       "md": "Move to our palette and Geist but keep the Caveat notes, highlighter strokes and sticky note. Keeps CRISP's playful voice; it then looks unlike every other HorizonLoop page."
+      },
+      {
+       "id": "bar",
+       "label": "Add a header bar only",
+       "md": "Leave the site as it is and add a thin \"a HorizonLoop project\" bar on top. An hour of work; the navy look stays."
+      }
+     ],
+     "detail": "The Claude plugin directory read CRISP's icon when the plugin was submitted, and the review is still open. A new icon may need the listing updated; how the directory handles that is unverified.",
+     "choice": "restyle"
+    },
+    {
+     "id": "names",
+     "text": "Which names do the cards and the site use?",
+     "sub": "Recommend the full names: they match the repos and say what each tool is for.",
+     "recommend": "full",
+     "choices": [
+      {
+       "id": "full",
+       "label": "Full: Agent Cache Meter",
+       "md": "Same words as the repo names, so search and links agree. Longer on cards; the draft fits them on one line."
+      },
+      {
+       "id": "short",
+       "label": "Short: Cache Meter",
+       "md": "Shorter and easier on a card. \"Collective\" alone no longer says it is for agents; repos keep their agent- names either way."
+      }
+     ],
+     "choice": "full"
+    },
+    {
+     "id": "extras",
+     "text": "What else ships with the new look?",
+     "sub": "Recommend the first three: each fixes something visitors see today.",
+     "multi": true,
+     "recommend": [
+      "social",
+      "org",
+      "crisp-domain"
+     ],
+     "choices": [
+      {
+       "id": "social",
+       "label": "Cards, banners, topics",
+       "md": "Upload each card as the repo's social preview, put it at the top of each README, and add topics and a homepage to the two repos that have none."
+      },
+      {
+       "id": "org",
+       "label": "Org profile",
+       "md": "Give the horizon-loop org a description, horizonloop.com as its website and a profile README listing the products. Today the org page is blank."
+      },
+      {
+       "id": "crisp-domain",
+       "label": "crisp.horizonloop.com",
+       "md": "Needs one DNS record from you: CNAME crisp → horizon-loop.github.io. Until then CRISP's links point at a name that does not resolve yet; the site works at horizon-loop.github.io/crisp."
+      },
+      {
+       "id": "npm",
+       "label": "npm: @horizonloop scope",
+       "md": "Publish the three packages as @horizonloop/agent-collective, @horizonloop/omp-cache-meter and @horizonloop/claude-cache-meter, and deprecate the unscoped names with a pointer. The scope already exists: @horizonloop/ui is published from your npm account."
+      }
+     ],
+     "choice": [
+      "social",
+      "org",
+      "crisp-domain",
+      "npm"
+     ],
+     "replies": [
+      {
+       "rev": "3",
+       "md": "No new account needed: the @horizonloop scope is already yours (@horizonloop/ui 0.2.0 is published from andreiverdes). Plan: publish @horizonloop/agent-collective, @horizonloop/omp-cache-meter and @horizonloop/claude-cache-meter, then npm deprecate the unscoped three with \"Moved to @horizonloop/…\". The omp and Tern install commands change with it. Your npm login here has expired, so you'll need to run npm login once.",
+       "about": "npm"
+      }
+     ]
+    }
+   ]
+  },
+  "98a2664421c3b7c7": {
+   "type": "board",
+   "id": "main",
+   "targets": [
+    "web"
+   ],
+   "framework": "hl",
+   "frameworks": [
+    {
+     "id": "hl",
+     "label": "HorizonLoop site kit + product marks",
+     "files": [
+      "site.design/hl.css",
+      "site.design/hl-site.js",
+      "products.design/pb.css",
+      "products.design/pb-marks.js",
+      "products.design/pb.js"
+     ]
+    }
+   ],
+   "themes": [
+    {
+     "id": "violet",
+     "label": "Violet, white-hot",
+     "tokens": {
+      "scheme": "dark",
+      "c0": "#2A0B6E",
+      "c1": "#5C21D4",
+      "c2": "#6E8CFF",
+      "c3": "#FFFFFF"
+     }
+    },
+    {
+     "id": "aurora",
+     "label": "HorizonUI aurora",
+     "tokens": {
+      "scheme": "dark",
+      "c0": "#292A86",
+      "c1": "#6672FF",
+      "c2": "#B55DFF",
+      "c3": "#EAD1FF"
+     }
+    }
+   ],
+   "artboards": [
+    {
+     "id": "family",
+     "title": "Family sheet: marks, rules, endorsement",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 1470,
+     "x": 0,
+     "y": 0,
+     "notes": "HorizonLoop, then HorizonUI and the three tools, each in its own light (shown: Star classes)."
+    },
+    {
+     "id": "accents",
+     "title": "Accent schemes: one light per tool",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 1530,
+     "x": 0,
+     "y": 1590,
+     "notes": "Five ways to light the four products. The other screens use Star classes; a pick re-lights them all."
+    },
+    {
+     "id": "hui-social",
+     "title": "HorizonUI card",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 1560,
+     "y": 0
+    },
+    {
+     "id": "crisp-social",
+     "title": "CRISP card: social preview and README banner",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 2960,
+     "y": 0
+    },
+    {
+     "id": "meter-social",
+     "title": "Agent Cache Meter card",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 1560,
+     "y": 720
+    },
+    {
+     "id": "collective-social",
+     "title": "Agent Collective card",
+     "fidelity": "hifi",
+     "w": 1280,
+     "h": 640,
+     "x": 2960,
+     "y": 720
+    },
+    {
+     "id": "work",
+     "title": "horizonloop.com/work: the kit and the tools",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 820,
+     "x": 1560,
+     "y": 1590,
+     "notes": "HorizonUI first as the kit, then the three tools built with it."
+    },
+    {
+     "id": "crisp-site",
+     "title": "CRISP site, first screen",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 900,
+     "x": 1560,
+     "y": 2530,
+     "notes": "Content and numbers come from today's site; only the look changes."
+    },
+    {
+     "id": "models",
+     "title": "Brand model: endorsed, branded house, independent",
+     "fidelity": "hifi",
+     "w": 1440,
+     "h": 1300,
+     "x": 0,
+     "y": 3240,
+     "notes": "Each product under the three models, side by side. Independent shows today's real logos and GitHub's generated card for the meter."
+    }
+   ]
+  },
+  "19e2d3da7b5c6191": {
+   "type": "checklist",
+   "id": "brief",
+   "title": "Picks",
+   "numbered": false,
+   "items": [
+    {
+     "id": "framework",
+     "text": "Which framework do the screens use?",
+     "sub": "Recommend the site kit: the cards and the Work section reuse horizonloop.com's own CSS.",
+     "recommend": "hl",
+     "choices": [
+      {
+       "id": "hl",
+       "label": "HorizonLoop site kit",
+       "md": "horizonloop.com's tokens, type and cards plus a small product-marks file. What you see is what ships on the cards and the site."
+      },
+      {
+       "id": "horizon",
+       "label": "HorizonUI kit",
+       "md": "The component kit the products are built with. Renders, but the cards would not match the site they sit on."
+      }
+     ],
+     "choice": "hl"
+    },
+    {
+     "id": "theme",
+     "text": "Which light does the studio itself use?",
+     "sub": "Recommend violet, white-hot: it is the approved horizonloop.com palette.",
+     "recommend": "violet",
+     "choices": [
+      {
+       "id": "violet",
+       "label": "Violet, white-hot",
+       "md": "The site's palette. It lights HorizonLoop's own tile on the family sheet, the One-light row and the branded-house column; the products keep their Heritage colours either way."
+      },
+      {
+       "id": "aurora",
+       "label": "HorizonUI aurora",
+       "md": "HorizonUI's indigo-to-lilac. Ties the studio to its kit; it then sits close to HorizonUI's own sunrise."
+      }
+     ],
+     "detail": "Switch with the theme pills in the board's toolbar, top of the page. Since the products took their own colours, the theme only changes the studio's light. Look at HorizonLoop's tile on the family sheet, the One-light row on Accent schemes and the Branded-house column on Brand model.",
+     "replies": [
+      {
+       "rev": "3",
+       "md": "In the board's toolbar at the top: the theme pills. The products now carry their own colours, so a pill changes only the studio's light. See HorizonLoop's tile on the family sheet, the One-light row on Accent schemes, and the Branded-house column on Brand model."
+      }
+     ]
+    },
+    {
+     "id": "accent",
+     "text": "Which light does each product get?",
+     "sub": "Your pick: Heritage. Every screen now uses it.",
+     "recommend": "heritage",
+     "choices": [
+      {
+       "id": "stars",
+       "label": "Star classes",
+       "md": "Blue-white CRISP, orange Cache Meter, red Collective, HorizonUI in its own sunrise. Each tool is easy to tell apart and the story is one sky. The screens show this."
+      },
+      {
+       "id": "green",
+       "label": "Space green",
+       "md": "All four in one aurora green. One colour to manage and a clear split from the violet studio; the tools are told apart by mark and name only."
+      },
+      {
+       "id": "violet",
+       "label": "One light",
+       "md": "Every product in the studio violet, as rev 2. Most unified; the cards and Work tiles look alike."
+      },
+      {
+       "id": "heritage",
+       "label": "Heritage",
+       "md": "CRISP keeps its blue, Collective its lime, HorizonUI its sunrise, the meter gets amber. Most continuity for people who know them; lime is the furthest from our palette."
+      },
+      {
+       "id": "spectrum",
+       "label": "Spectrum",
+       "md": "Mint, amber and cyan, HorizonUI in sunrise. The most contrast with violet; reads more like a tech brand than space."
+      }
+     ],
+     "choice": "heritage"
+    },
+    {
+     "id": "model",
+     "text": "How do the tools relate to HorizonLoop?",
+     "sub": "Recommend endorsed: each tool stays recognisable on its own and still reads as ours.",
+     "recommend": "endorsed",
+     "choices": [
+      {
+       "id": "endorsed",
+       "label": "Endorsed family",
+       "md": "First column on Brand model. Each product keeps its mark and Heritage colour on space black, signed \"a HorizonLoop project\". Costs four marks to maintain."
+      },
+      {
+       "id": "house",
+       "label": "Branded house",
+       "md": "Middle column. HorizonLoop's mark and violet on every product; the product is a name after a slash. Simplest to keep consistent; CRISP's bubble and the cube disappear."
+      },
+      {
+       "id": "independent",
+       "label": "Independent",
+       "md": "Right column. Today's looks unchanged (white CRISP card, lime cube, GitHub's plain card for the meter) with a thin signature bar. Least work; the Work page shows four unrelated brands."
+      }
+     ],
+     "replies": [
+      {
+       "rev": "3",
+       "md": "Added a Brand model screen (bottom left of the board): all four products in each model, side by side. Independent uses today's real logos."
+      }
+     ]
+    },
+    {
+     "id": "collective-mark",
+     "text": "What does Agent Collective use as its mark?",
+     "sub": "Your pick: the cube, recoloured into HorizonLoop light.",
+     "recommend": "cube-recolour",
+     "choices": [
+      {
+       "id": "cube-recolour",
+       "label": "Cube, recoloured",
+       "md": "The circuit cube with every panel and trace kept; lime becomes violet, periwinkle and white-hot, charcoal becomes deep indigo. Keeps continuity with the current README. The screens show it."
+      },
+      {
+       "id": "orbit",
+       "label": "Sessions on an orbit",
+       "md": "The rev 1 drawing: three nodes on one tilted ring around a core. Simpler at small sizes; loses the cube people may already know."
+      },
+      {
+       "id": "wordmark",
+       "label": "Wordmark only",
+       "md": "No mark: the name in Geist, endorsed. Cheapest; the card and Work tile lose their picture."
+      }
+     ],
+     "choice": "cube-recolour"
+    },
+    {
+     "id": "crisp-site",
+     "text": "How far does CRISP's site change?",
+     "sub": "Recommend the full restyle: the site becomes a HorizonLoop page with CRISP's content and numbers unchanged.",
+     "recommend": "restyle",
+     "choices": [
+      {
+       "id": "restyle",
+       "label": "Full restyle",
+       "md": "Geist, space black, violet light, the redrawn bubble; content, benchmark and install steps unchanged. About a day, the benchmark page included. The draft shows its first screen."
+      },
+      {
+       "id": "hybrid",
+       "label": "Keep the handwriting",
+       "md": "Move to our palette and Geist but keep the Caveat notes, highlighter strokes and sticky note. Keeps CRISP's playful voice; it then looks unlike every other HorizonLoop page."
+      },
+      {
+       "id": "bar",
+       "label": "Add a header bar only",
+       "md": "Leave the site as it is and add a thin \"a HorizonLoop project\" bar on top. An hour of work; the navy look stays."
+      }
+     ],
+     "detail": "The Claude plugin directory read CRISP's icon when the plugin was submitted, and the review is still open. A new icon may need the listing updated; how the directory handles that is unverified.",
+     "choice": "restyle"
+    },
+    {
+     "id": "names",
+     "text": "Which names do the cards and the site use?",
+     "sub": "Recommend the full names: they match the repos and say what each tool is for.",
+     "recommend": "full",
+     "choices": [
+      {
+       "id": "full",
+       "label": "Full: Agent Cache Meter",
+       "md": "Same words as the repo names, so search and links agree. Longer on cards; the draft fits them on one line."
+      },
+      {
+       "id": "short",
+       "label": "Short: Cache Meter",
+       "md": "Shorter and easier on a card. \"Collective\" alone no longer says it is for agents; repos keep their agent- names either way."
+      }
+     ],
+     "choice": "full"
+    },
+    {
+     "id": "extras",
+     "text": "What else ships with the new look?",
+     "sub": "Recommend the first three: each fixes something visitors see today.",
+     "multi": true,
+     "recommend": [
+      "social",
+      "org",
+      "crisp-domain"
+     ],
+     "choices": [
+      {
+       "id": "social",
+       "label": "Cards, banners, topics",
+       "md": "Upload each card as the repo's social preview, put it at the top of each README, and add topics and a homepage to the two repos that have none."
+      },
+      {
+       "id": "org",
+       "label": "Org profile",
+       "md": "Give the horizon-loop org a description, horizonloop.com as its website and a profile README listing the products. Today the org page is blank."
+      },
+      {
+       "id": "crisp-domain",
+       "label": "crisp.horizonloop.com",
+       "md": "Needs one DNS record from you: CNAME crisp → horizon-loop.github.io. Until then CRISP's links point at a name that does not resolve yet; the site works at horizon-loop.github.io/crisp."
+      },
+      {
+       "id": "npm",
+       "label": "npm: @horizonloop scope",
+       "md": "Publish the three packages as @horizonloop/agent-collective, @horizonloop/omp-cache-meter and @horizonloop/claude-cache-meter, and deprecate the unscoped names with a pointer. The scope already exists: @horizonloop/ui is published from your npm account."
+      }
+     ],
+     "choice": [
+      "social",
+      "org",
+      "crisp-domain",
+      "npm"
+     ],
+     "replies": [
+      {
+       "rev": "3",
+       "md": "No new account needed: the @horizonloop scope is already yours (@horizonloop/ui 0.2.0 is published from andreiverdes). Plan: publish @horizonloop/agent-collective, @horizonloop/omp-cache-meter and @horizonloop/claude-cache-meter, then npm deprecate the unscoped three with \"Moved to @horizonloop/…\". The omp and Tern install commands change with it. Your npm login here has expired, so you'll need to run npm login once.",
+       "about": "npm"
+      }
+     ]
+    }
+   ]
+  },
+  "3b14c65541c000ec": {
+   "type": "checklist",
+   "id": "brief",
+   "title": "Picks",
+   "numbered": false,
+   "items": [
+    {
+     "id": "framework",
+     "text": "Which framework do the screens use?",
+     "sub": "Recommend the site kit: the cards and the Work section reuse horizonloop.com's own CSS.",
+     "recommend": "hl",
+     "choices": [
+      {
+       "id": "hl",
+       "label": "HorizonLoop site kit",
+       "md": "horizonloop.com's tokens, type and cards plus a small product-marks file. What you see is what ships on the cards and the site."
+      },
+      {
+       "id": "horizon",
+       "label": "HorizonUI kit",
+       "md": "The component kit the products are built with. Renders, but the cards would not match the site they sit on."
+      }
+     ],
+     "choice": "hl"
+    },
+    {
+     "id": "theme",
+     "text": "Which light does the studio itself use?",
+     "sub": "Recommend violet, white-hot: it is the approved horizonloop.com palette.",
+     "recommend": "violet",
+     "choices": [
+      {
+       "id": "violet",
+       "label": "Violet, white-hot",
+       "md": "The site's palette. It lights HorizonLoop's own tile on the family sheet, the One-light row and the branded-house column; the products keep their Heritage colours either way."
+      },
+      {
+       "id": "aurora",
+       "label": "HorizonUI aurora",
+       "md": "HorizonUI's indigo-to-lilac. Ties the studio to its kit; it then sits close to HorizonUI's own sunrise."
+      }
+     ],
+     "detail": "Switch with the theme pills in the board's toolbar, top of the page. Since the products took their own colours, the theme only changes the studio's light. Look at HorizonLoop's tile on the family sheet, the One-light row on Accent schemes and the Branded-house column on Brand model.",
+     "replies": [
+      {
+       "rev": "3",
+       "md": "In the board's toolbar at the top: the theme pills. The products now carry their own colours, so a pill changes only the studio's light. See HorizonLoop's tile on the family sheet, the One-light row on Accent schemes, and the Branded-house column on Brand model."
+      },
+      {
+       "rev": "5",
+       "md": "Done: every part the pills change now has a dashed outline labelled Studio theme. That's HorizonLoop's tile on the family sheet, the One-light row on Accent schemes and the Branded-house column on Brand model. Flip the pills and only those change."
+      }
+     ],
+     "choice": "violet"
+    },
+    {
+     "id": "accent",
+     "text": "Which light does each product get?",
+     "sub": "Your pick: Heritage. Every screen now uses it.",
+     "recommend": "heritage",
+     "choices": [
+      {
+       "id": "stars",
+       "label": "Star classes",
+       "md": "Blue-white CRISP, orange Cache Meter, red Collective, HorizonUI in its own sunrise. Each tool is easy to tell apart and the story is one sky. The screens show this."
+      },
+      {
+       "id": "green",
+       "label": "Space green",
+       "md": "All four in one aurora green. One colour to manage and a clear split from the violet studio; the tools are told apart by mark and name only."
+      },
+      {
+       "id": "violet",
+       "label": "One light",
+       "md": "Every product in the studio violet, as rev 2. Most unified; the cards and Work tiles look alike."
+      },
+      {
+       "id": "heritage",
+       "label": "Heritage",
+       "md": "CRISP keeps its blue, Collective its lime, HorizonUI its sunrise, the meter gets amber. Most continuity for people who know them; lime is the furthest from our palette."
+      },
+      {
+       "id": "spectrum",
+       "label": "Spectrum",
+       "md": "Mint, amber and cyan, HorizonUI in sunrise. The most contrast with violet; reads more like a tech brand than space."
+      }
+     ],
+     "choice": "heritage"
+    },
+    {
+     "id": "model",
+     "text": "How do the tools relate to HorizonLoop?",
+     "sub": "Recommend endorsed: each tool stays recognisable on its own and still reads as ours.",
+     "recommend": "endorsed",
+     "choices": [
+      {
+       "id": "endorsed",
+       "label": "Endorsed family",
+       "md": "First column on Brand model. Each product keeps its mark and Heritage colour on space black, signed \"a HorizonLoop project\". Costs four marks to maintain."
+      },
+      {
+       "id": "house",
+       "label": "Branded house",
+       "md": "Middle column. HorizonLoop's mark and violet on every product; the product is a name after a slash. Simplest to keep consistent; CRISP's bubble and the cube disappear."
+      },
+      {
+       "id": "independent",
+       "label": "Independent",
+       "md": "Right column. Today's looks unchanged (white CRISP card, lime cube, GitHub's plain card for the meter) with a thin signature bar. Least work; the Work page shows four unrelated brands."
+      }
+     ],
+     "replies": [
+      {
+       "rev": "3",
+       "md": "Added a Brand model screen (bottom left of the board): all four products in each model, side by side. Independent uses today's real logos."
+      }
+     ],
+     "choice": "endorsed"
+    },
+    {
+     "id": "collective-mark",
+     "text": "What does Agent Collective use as its mark?",
+     "sub": "Your pick: the cube, recoloured into HorizonLoop light.",
+     "recommend": "cube-recolour",
+     "choices": [
+      {
+       "id": "cube-recolour",
+       "label": "Cube, recoloured",
+       "md": "The circuit cube with every panel and trace kept; lime becomes violet, periwinkle and white-hot, charcoal becomes deep indigo. Keeps continuity with the current README. The screens show it."
+      },
+      {
+       "id": "orbit",
+       "label": "Sessions on an orbit",
+       "md": "The rev 1 drawing: three nodes on one tilted ring around a core. Simpler at small sizes; loses the cube people may already know."
+      },
+      {
+       "id": "wordmark",
+       "label": "Wordmark only",
+       "md": "No mark: the name in Geist, endorsed. Cheapest; the card and Work tile lose their picture."
+      }
+     ],
+     "choice": "cube-recolour"
+    },
+    {
+     "id": "crisp-site",
+     "text": "How far does CRISP's site change?",
+     "sub": "Recommend the full restyle: the site becomes a HorizonLoop page with CRISP's content and numbers unchanged.",
+     "recommend": "restyle",
+     "choices": [
+      {
+       "id": "restyle",
+       "label": "Full restyle",
+       "md": "Geist, space black, violet light, the redrawn bubble; content, benchmark and install steps unchanged. About a day, the benchmark page included. The draft shows its first screen."
+      },
+      {
+       "id": "hybrid",
+       "label": "Keep the handwriting",
+       "md": "Move to our palette and Geist but keep the Caveat notes, highlighter strokes and sticky note. Keeps CRISP's playful voice; it then looks unlike every other HorizonLoop page."
+      },
+      {
+       "id": "bar",
+       "label": "Add a header bar only",
+       "md": "Leave the site as it is and add a thin \"a HorizonLoop project\" bar on top. An hour of work; the navy look stays."
+      }
+     ],
+     "detail": "The Claude plugin directory read CRISP's icon when the plugin was submitted, and the review is still open. A new icon may need the listing updated; how the directory handles that is unverified.",
+     "choice": "restyle"
+    },
+    {
+     "id": "names",
+     "text": "Which names do the cards and the site use?",
+     "sub": "Recommend the full names: they match the repos and say what each tool is for.",
+     "recommend": "full",
+     "choices": [
+      {
+       "id": "full",
+       "label": "Full: Agent Cache Meter",
+       "md": "Same words as the repo names, so search and links agree. Longer on cards; the draft fits them on one line."
+      },
+      {
+       "id": "short",
+       "label": "Short: Cache Meter",
+       "md": "Shorter and easier on a card. \"Collective\" alone no longer says it is for agents; repos keep their agent- names either way."
+      }
+     ],
+     "choice": "full"
+    },
+    {
+     "id": "extras",
+     "text": "What else ships with the new look?",
+     "sub": "Recommend the first three: each fixes something visitors see today.",
+     "multi": true,
+     "recommend": [
+      "social",
+      "org",
+      "crisp-domain"
+     ],
+     "choices": [
+      {
+       "id": "social",
+       "label": "Cards, banners, topics",
+       "md": "Upload each card as the repo's social preview, put it at the top of each README, and add topics and a homepage to the two repos that have none."
+      },
+      {
+       "id": "org",
+       "label": "Org profile",
+       "md": "Give the horizon-loop org a description, horizonloop.com as its website and a profile README listing the products. Today the org page is blank."
+      },
+      {
+       "id": "crisp-domain",
+       "label": "crisp.horizonloop.com",
+       "md": "Needs one DNS record from you: CNAME crisp → horizon-loop.github.io. Until then CRISP's links point at a name that does not resolve yet; the site works at horizon-loop.github.io/crisp."
+      },
+      {
+       "id": "npm",
+       "label": "npm: @horizonloop scope",
+       "md": "Publish the three packages as @horizonloop/agent-collective, @horizonloop/omp-cache-meter and @horizonloop/claude-cache-meter, and deprecate the unscoped names with a pointer. The scope already exists: @horizonloop/ui is published from your npm account."
+      }
+     ],
+     "choice": [
+      "social",
+      "org",
+      "crisp-domain",
+      "npm"
+     ],
+     "replies": [
+      {
+       "rev": "3",
+       "md": "No new account needed: the @horizonloop scope is already yours (@horizonloop/ui 0.2.0 is published from andreiverdes). Plan: publish @horizonloop/agent-collective, @horizonloop/omp-cache-meter and @horizonloop/claude-cache-meter, then npm deprecate the unscoped three with \"Moved to @horizonloop/…\". The omp and Tern install commands change with it. Your npm login here has expired, so you'll need to run npm login once.",
+       "about": "npm"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "html": {
+  "0cef7b06239d7fe2": "<style>\n.fam { padding: 72px var(--pad) 88px; display: grid; gap: 28px; }\n.panel { border: 1px solid var(--line); border-radius: 24px; background: rgb(255 255 255 / .02); padding: 36px; position: relative; overflow: hidden; }\n.marks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }\n.mk { border: 1px solid var(--line); border-radius: 18px; height: 260px; display: grid; place-items: center; align-content: center; gap: 22px; text-align: center; }\n.mk .pmark, .mk [data-mark] { font-size: 96px; width: 96px; height: 96px; }\n.mk [data-mark] svg { width: 100%; height: 100%; }\n.mk.hl { background: radial-gradient(circle at 50% 42%, rgb(92 33 212 / .35), transparent 60%); }\n.mk b { font: 500 20px/1 var(--sans); letter-spacing: -.02em; display: block; } .mk small { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); }\n.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }\n.rule { font: 400 15px/24px var(--sans); color: var(--muted); margin: 0; } .rule b { color: var(--fg); font-weight: 500; }\n.sizes { display: flex; align-items: end; gap: 26px; margin-top: 18px; } .sizes .pmark:nth-child(1) { font-size: 64px } .sizes .pmark:nth-child(2) { font-size: 32px } .sizes .pmark:nth-child(3) { font-size: 20px } .sizes .pmark:nth-child(4) { font-size: 16px }\n.light { background: #f4f2fb; color: #07051a; border-radius: 14px; padding: 18px; display: flex; gap: 22px; margin-top: 18px; } .light .pmark { font-size: 40px; color: #07051a; }\n.retire { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }\n.retire div { border: 1px dashed var(--line-2); border-radius: 16px; padding: 22px; }\n.retire h4 { margin: 0 0 8px; font: 500 17px/1.3 var(--sans); } .retire p { margin: 0; color: var(--muted); font-size: 15px; line-height: 24px; }\n.sw { display: flex; gap: 10px; margin-top: 16px; } .sw i { width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line-2); }\n</style>\n<div class=\"fam\" data-bd=\"family\">\n  <header><p class=\"hl-eyebrow\">Product family</p><h1 class=\"hl-h1\">One light, three tools.</h1>\n    <p class=\"hl-lead\" style=\"margin-top:18px\">Each project keeps its own name and mark, drawn on HorizonLoop's grid and lit by the same white-hot core. HorizonLoop signs every one.</p></header>\n\n  <div class=\"marks\" data-bd=\"marks\">\n    <div class=\"mk hl\"><span data-mark></span><div><b>HorizonLoop</b><small>the studio</small></div></div>\n    <div class=\"mk\"><span class=\"pmark\" data-pmark=\"crisp\"></span><div><b>CRISP</b><small>say it once</small></div></div>\n    <div class=\"mk\"><span class=\"pmark\" data-pmark=\"meter\"></span><div><b>Agent Cache Meter</b><small>a gauge, still warm</small></div></div>\n    <div class=\"mk\"><span class=\"pmark\" data-pmark=\"collective\"></span><div><b>Agent Collective</b><small>sessions on one orbit</small></div></div>\n  </div>\n\n  <div class=\"grid3\">\n    <div class=\"panel\" data-bd=\"grid-rules\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Drawing rules</p>\n      <p class=\"rule\"><b>120-unit grid, 7-unit strokes,</b> round ends and joins. <b>One white-hot element</b> per mark (violet → periwinkle → white), never two. Everything else is one flat colour.</p>\n      <div class=\"sizes\"><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span></div>\n      <div class=\"light\"><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"meter\"></span><span class=\"pmark\" data-pmark=\"collective\"></span></div></div>\n    <div class=\"panel\" data-bd=\"endorsement\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Endorsement</p>\n      <p class=\"rule\">Every card, README footer and site footer ends with <b>a HorizonLoop project</b>: the studio's mark and its 2024 wordmark, unchanged, small. Product names are set in <b>Geist 500</b>; HorizonLoop's stencil wordmark is never used for a product.</p>\n      <p style=\"margin:26px 0 0\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></p></div>\n    <div class=\"panel\" data-bd=\"palette\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Colour and type</p>\n      <p class=\"rule\">Space black, the violet-to-white light, Geist and Geist Mono: the site's tokens, no per-product colours. Status colours (warm, cold) appear only inside product UI.</p>\n      <div class=\"sw\"><i style=\"background:#05040B\"></i><i style=\"background:#2A0B6E\"></i><i style=\"background:#5C21D4\"></i><i style=\"background:#6E8CFF\"></i><i style=\"background:#fff\"></i></div></div>\n  </div>\n\n  <div class=\"panel\" data-bd=\"retire\"><p class=\"hl-mono\" style=\"margin:0 0 18px\">What it replaces</p>\n    <div class=\"retire\">\n      <div><h4>CRISP: navy bubble, Outfit, Caveat, marker strokes</h4><p>The bubble-and-lines idea stays; it is redrawn on the grid. The handwriting, highlighter and sticky-note look goes.</p></div>\n      <div><h4>Agent Cache Meter: nothing yet</h4><p>No mark, no social preview, no topics. GitHub shows its auto-generated card today.</p></div>\n      <div><h4>Agent Collective: the lime circuit cube</h4><p>Lime and chrome belong to no part of the brand, and the cube reads as Star Trek's Borg. The orbit says the same thing in our light.</p></div>\n    </div></div>\n</div>\n",
+  "e0819ab6b3099d1e": "<div class=\"card space\" data-bd=\"card\" style=\"--rise:130px\">\n  <i class=\"horizon\"></i>\n  <div>\n    <div class=\"id\" data-bd=\"identity\"><span class=\"pmark\" data-pmark=\"crisp\"></span><h1 class=\"name\">CRISP</h1></div>\n    <p class=\"tag\" data-bd=\"tagline\">Say the useful thing once, then stop.</p>\n    <p class=\"sub\" data-bd=\"sub\">A writing protocol for LLMs: ten checkable rules, as a Claude skill, a slash command or a system prompt.</p>\n    <div class=\"chips\" data-bd=\"stats\"><span class=\"chip\"><b>−47%</b> tokens</span><span class=\"chip\"><b>21/30</b> blind pairings won</span><span class=\"chip\"><b>97%</b> facts kept</span></div>\n  </div>\n  <div class=\"term\" data-bd=\"before-after\">\n    <div class=\"bar\"><i></i><i></i><i></i>&nbsp;Before · 43 words</div>\n    <pre><s>Great question! There are a few different ways you could approach this, but generally speaking, the best option in most cases would probably be to look into using a connection pool. I hope this helps!</s></pre>\n    <div class=\"bar\" style=\"border-top:1px solid var(--line)\"><i style=\"background:var(--c2)\"></i>&nbsp;CRISP · 16 words</div>\n    <pre><em>Use a connection pool. Opening a connection per request exhausts the database's connection limit under load.</em></pre>\n  </div>\n  <div class=\"foot\"><span class=\"url\" data-bd=\"url\">crisp.horizonloop.com</span><span class=\"endorse\" data-bd=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></div>\n</div>\n",
+  "ecce588866be91e2": "<div class=\"card space\" data-bd=\"card\" style=\"--rise:130px\">\n  <i class=\"horizon\"></i>\n  <div>\n    <div class=\"id\" data-bd=\"identity\"><span class=\"pmark\" data-pmark=\"meter\"></span><h1 class=\"name\">Agent Cache Meter</h1></div>\n    <p class=\"tag\" data-bd=\"tagline\">Know before your prompt cache goes cold.</p>\n    <p class=\"sub\" data-bd=\"sub\">Hit rate, the countdown to expiry, and what /compact saves once it expires. For omp and Claude Code.</p>\n    <div class=\"chips\" data-bd=\"stats\"><span class=\"chip\"><b>99.6%</b> hit rate</span><span class=\"chip\"><b>4:33</b> left</span><span class=\"chip\">omp · Claude Code · Tern</span></div>\n  </div>\n  <div class=\"term\" data-bd=\"meter\">\n    <div class=\"bar\"><i></i><i></i><i></i>&nbsp;omp · cache</div>\n    <pre><em>cache</em> <span class=\"ok\">warm</span>  read <em>96.2k</em> · write 380\nhit rate <b>━━━━━━━━━━━━━━</b> <em>99.6%</em> | <em>4:33</em>\n\n<s>an hour later</s>\n<em>cache</em> <span class=\"warn\">cold</span>  rebuild 96.6k ≈ <em>$0.61</em>\n<b>&gt;</b> /cache\n<em>continue</em>   ≈ $0.61  rebuilds 96.6k\n<em>/compact</em>   ≈ $0.74  pays back in ~7 turns</pre>\n  </div>\n  <div class=\"foot\"><span class=\"url\" data-bd=\"url\">github.com/horizon-loop/agent-cache-meter</span><span class=\"endorse\" data-bd=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></div>\n</div>\n",
+  "32e794caabb96417": "<div class=\"card space\" data-bd=\"card\" style=\"--rise:130px\">\n  <i class=\"horizon\"></i>\n  <div>\n    <div class=\"id\" data-bd=\"identity\"><span class=\"pmark\" data-pmark=\"collective\"></span><h1 class=\"name\">Agent Collective</h1></div>\n    <p class=\"tag\" data-bd=\"tagline\">Your agent sessions, talking to each other.</p>\n    <p class=\"sub\" data-bd=\"sub\">Every running omp and pi session sees the others by callsign, and can ask one what it knows.</p>\n    <div class=\"chips\" data-bd=\"stats\"><span class=\"chip\"><b>@callsign</b> messages</span><span class=\"chip\">omp · pi · Tern</span></div>\n  </div>\n  <div class=\"term\" data-bd=\"peers\">\n    <div class=\"bar\"><i></i><i></i><i></i>&nbsp;collective · you are api-001</div>\n    <pre><b>&gt;</b> <em>ask @be-audio whether the migration landed</em>\n\n<b>★</b> be-audio-001     <b>● working</b>   omp · Tern\n  int-backend-001  <s>○ idle</s>      omp · Tern\n  docs-site-001    <s>○ idle</s>      pi\n<s>  reviewer         – offline</s>\n\n<em>be-audio-001 → you</em>\nYes: migration 0042 landed on staging at 14:10.\nProd runs tonight, after the backup.</pre>\n  </div>\n  <div class=\"foot\"><span class=\"url\" data-bd=\"url\">github.com/horizon-loop/agent-collective</span><span class=\"endorse\" data-bd=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></div>\n</div>\n",
+  "c1fd8823b2cb57b7": "<style>\n.cs { min-height: 900px; }\n.cs nav { display: flex; align-items: center; gap: 28px; padding: 26px var(--pad); }\n.cs nav .brand { display: flex; align-items: center; gap: 12px; font: 600 20px/1 var(--sans); letter-spacing: -.02em; }\n.cs nav .brand .pmark { font-size: 30px; }\n.cs nav a { color: var(--muted); font-size: 15px; } .cs nav .sp { flex: 1; }\n.cs .hero { display: grid; grid-template-columns: 1fr 520px; gap: 64px; padding: 70px var(--pad) 0; align-items: start; }\n.cs h1 { font: 500 80px/.98 var(--sans); letter-spacing: -.045em; margin: 0; }\n.cs .lead { font: 400 21px/33px var(--sans); color: var(--muted); margin: 26px 0 0; max-width: 31em; }\n.cs .cmd { margin-top: 34px; display: flex; gap: 12px; align-items: center; }\n.cs .cmd code { font: 500 16px/1 var(--mono); color: var(--fg); border: 1px solid var(--line-2); background: rgb(11 9 24 / .8); border-radius: 14px; padding: 18px 20px; }\n.cs .cmd code b { color: var(--c2); font-weight: 500; }\n.cs .stats { display: grid; grid-template-columns: repeat(4, auto); gap: 40px; margin-top: 54px; justify-content: start; }\n.cs .stats b { display: block; font: 500 46px/1 var(--sans); letter-spacing: -.04em; } .cs .stats span { font: 500 12px/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--subtle); }\n.cs .stats .glow { background: var(--light); -webkit-background-clip: text; background-clip: text; color: transparent; }\n.cs .rules { margin-top: 18px; }\n</style>\n<div class=\"cs space\" data-bd=\"crisp-site\" style=\"--rise:130px\">\n  <i class=\"horizon\"></i>\n  <nav data-bd=\"nav\"><span class=\"brand\"><span class=\"pmark\" data-pmark=\"crisp\"></span>CRISP</span><span class=\"sp\"></span>\n    <a data-bd=\"nav-protocol\">Protocol</a><a data-bd=\"nav-benchmark\">Benchmark</a><a data-bd=\"nav-install\">Install</a><a data-bd=\"nav-github\">GitHub</a>\n    <a class=\"hl-btn primary\" data-bd=\"nav-add\">Add to Claude <span aria-hidden=\"true\">→</span></a></nav>\n  <section class=\"hero\">\n    <div>\n      <p class=\"hl-eyebrow\">A writing protocol for LLMs</p>\n      <h1 data-bd=\"headline\">Say the useful thing once, <span class=\"hl-glow-text\">then stop.</span></h1>\n      <p class=\"lead\" data-bd=\"lead\">Ten checkable rules that make answers read like an engineer wrote them. Use it as a Claude skill, a slash command, or a system prompt for any model.</p>\n      <div class=\"cmd\" data-bd=\"install\"><code><b>$</b> claude plugins marketplace add horizon-loop/crisp</code><a class=\"hl-btn\" data-bd=\"copy\">Copy</a></div>\n      <div class=\"stats\" data-bd=\"stats\">\n        <div><b class=\"glow\">−47%</b><span>tokens vs baseline</span></div><div><b>21/30</b><span>blind pairings won</span></div>\n        <div><b>97%</b><span>facts kept</span></div><div><b>−30%</b><span>tokens vs ASD-STE100</span></div></div>\n    </div>\n    <div class=\"term\" data-bd=\"before-after\">\n      <div class=\"bar\"><i></i><i></i><i></i>&nbsp;Before · 43 words</div>\n      <pre><s>Great question! There are a few different ways you could approach this, but generally speaking, the best option in most cases would probably be to look into using a connection pool. I hope this helps, let me know if you have any questions!</s></pre>\n      <div class=\"bar\" style=\"border-top:1px solid var(--line)\"><i style=\"background:var(--c2)\"></i>&nbsp;CRISP · 16 words · −63%</div>\n      <pre><em>Use a connection pool. Opening a connection per request exhausts the database's connection limit under load.</em></pre>\n      <div class=\"bar rules\" style=\"border-top:1px solid var(--line)\">1 Answer first · 2 Say it once · … · 10 Stop</div>\n    </div>\n  </section>\n  <div style=\"position:absolute;left:var(--pad);right:var(--pad);bottom:34px;display:flex;justify-content:space-between\" data-bd=\"footer\">\n    <span class=\"hl-mono\">crisp.horizonloop.com · MIT</span><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></div>\n</div>\n",
+  "a1a5f7c19c5dbdae": "<style>\n.wk { padding: 80px var(--pad) 96px; }\n.wk .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; }\n.poster { height: 100%; display: grid; place-items: center; align-content: center; gap: 18px; }\n.poster .pmark { font-size: 92px; }\n.poster .pn { font: 500 26px/1 var(--sans); letter-spacing: -.03em; }\n.wk .hl-shot { aspect-ratio: 16 / 11; }\n.wk .hl-meta .endorse { margin-top: 18px; font-size: 11px; } .wk .hl-meta .endorse .hl-logo { height: 12px; } .wk .hl-meta .endorse [data-mark] { width: 14px; height: 14px; }\n</style>\n<div class=\"wk\" data-bd=\"work\">\n  <p class=\"hl-eyebrow\">Work · our own tools</p><h2 class=\"hl-h2\">Built for agents. Open source.</h2>\n  <div class=\"grid\">\n    <a class=\"hl-card\" data-bd=\"card-crisp\"><div class=\"hl-shot space\" style=\"--rise:46px\"><i class=\"horizon\"></i><div class=\"poster\"><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pn\">CRISP</span></div></div>\n      <div class=\"hl-meta\"><div class=\"hl-split\"><span class=\"hl-tag\">Claude plugin · 2026</span><span class=\"hl-mono\">crisp.horizonloop.com</span></div>\n        <h3 class=\"hl-h3\" style=\"margin-top:10px\">Say it once, then stop</h3><p class=\"hl-body\">A writing protocol as a Claude skill: 47% fewer tokens, 21 of 30 blind pairings won.</p></div></a>\n    <a class=\"hl-card\" data-bd=\"card-meter\"><div class=\"hl-shot space\" style=\"--rise:46px\"><i class=\"horizon\"></i><div class=\"poster\"><span class=\"pmark\" data-pmark=\"meter\"></span><span class=\"pn\">Agent Cache Meter</span></div></div>\n      <div class=\"hl-meta\"><div class=\"hl-split\"><span class=\"hl-tag\">Agent tooling · 2026</span><span class=\"hl-mono\">omp · Claude Code</span></div>\n        <h3 class=\"hl-h3\" style=\"margin-top:10px\">Know before the cache goes cold</h3><p class=\"hl-body\">Hit rate, the countdown to expiry, and what /compact saves once it expires.</p></div></a>\n    <a class=\"hl-card\" data-bd=\"card-collective\"><div class=\"hl-shot space\" style=\"--rise:46px\"><i class=\"horizon\"></i><div class=\"poster\"><span class=\"pmark\" data-pmark=\"collective\"></span><span class=\"pn\">Agent Collective</span></div></div>\n      <div class=\"hl-meta\"><div class=\"hl-split\"><span class=\"hl-tag\">Agent interface · 2026</span><span class=\"hl-mono\">omp · pi</span></div>\n        <h3 class=\"hl-h3\" style=\"margin-top:10px\">Sessions that talk to each other</h3><p class=\"hl-body\">Every running agent sees the others by callsign and can ask one what it knows.</p></div></a>\n  </div>\n</div>\n",
+  "bea15afd81f7ad20": "<style>\n.fam { padding: 72px var(--pad) 88px; display: grid; gap: 28px; }\n.panel { border: 1px solid var(--line); border-radius: 24px; background: rgb(255 255 255 / .02); padding: 36px; position: relative; overflow: hidden; }\n.marks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }\n.mk { border: 1px solid var(--line); border-radius: 18px; height: 260px; display: grid; place-items: center; align-content: center; gap: 22px; text-align: center; }\n.mk .pmark, .mk [data-mark] { font-size: 96px; width: 96px; height: 96px; }\n.mk [data-mark] svg { width: 100%; height: 100%; }\n.mk.hl { background: radial-gradient(circle at 50% 42%, rgb(92 33 212 / .35), transparent 60%); }\n.mk b { font: 500 20px/1 var(--sans); letter-spacing: -.02em; display: block; } .mk small { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); }\n.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }\n.rule { font: 400 15px/24px var(--sans); color: var(--muted); margin: 0; } .rule b { color: var(--fg); font-weight: 500; }\n.sizes { display: flex; align-items: end; gap: 26px; margin-top: 18px; } .sizes .pmark:nth-child(1) { font-size: 64px } .sizes .pmark:nth-child(2) { font-size: 32px } .sizes .pmark:nth-child(3) { font-size: 20px } .sizes .pmark:nth-child(4) { font-size: 16px }\n.light { background: #f4f2fb; color: #07051a; border-radius: 14px; padding: 18px; display: flex; gap: 22px; margin-top: 18px; } .light .pmark { font-size: 40px; color: #07051a; }\n.retire { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }\n.retire div { border: 1px dashed var(--line-2); border-radius: 16px; padding: 22px; }\n.retire h4 { margin: 0 0 8px; font: 500 17px/1.3 var(--sans); } .retire p { margin: 0; color: var(--muted); font-size: 15px; line-height: 24px; }\n.sw { display: flex; gap: 10px; margin-top: 16px; } .sw i { width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line-2); }\n</style>\n<div class=\"fam\" data-bd=\"family\">\n  <header><p class=\"hl-eyebrow\">Product family</p><h1 class=\"hl-h1\">One light, three tools.</h1>\n    <p class=\"hl-lead\" style=\"margin-top:18px\">Each project keeps its own name and its own mark, recoloured into HorizonLoop's light: space black, violet, and a white-hot core. HorizonLoop signs every one.</p></header>\n\n  <div class=\"marks\" data-bd=\"marks\">\n    <div class=\"mk hl\"><span data-mark></span><div><b>HorizonLoop</b><small>the studio</small></div></div>\n    <div class=\"mk\"><span class=\"pmark\" data-pmark=\"crisp\"></span><div><b>CRISP</b><small>say it once</small></div></div>\n    <div class=\"mk\"><span class=\"pmark\" data-pmark=\"meter\"></span><div><b>Agent Cache Meter</b><small>a gauge, still warm</small></div></div>\n    <div class=\"mk\"><span class=\"pmark\" data-pmark=\"collective\"></span><div><b>Agent Collective</b><small>the cube, in our light</small></div></div>\n  </div>\n\n  <div class=\"grid3\">\n    <div class=\"panel\" data-bd=\"grid-rules\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Colour rules</p>\n      <p class=\"rule\"><b>Existing marks keep their shapes;</b> only their colours change. Their accent (CRISP's blue lines, the cube's lime panels) becomes <b>the violet → periwinkle → white light</b>; dark parts become space black or ink. New marks, like the gauge, use 7-unit round strokes and one white-hot element.</p>\n      <div class=\"sizes\"><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span></div>\n      <div class=\"light\"><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"meter\"></span><span class=\"pmark\" data-pmark=\"collective\"></span></div></div>\n    <div class=\"panel\" data-bd=\"endorsement\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Endorsement</p>\n      <p class=\"rule\">Every card, README footer and site footer ends with <b>a HorizonLoop project</b>: the studio's mark and its 2024 wordmark, unchanged, small. Product names are set in <b>Geist 500</b>; HorizonLoop's stencil wordmark is never used for a product.</p>\n      <p style=\"margin:26px 0 0\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></p></div>\n    <div class=\"panel\" data-bd=\"palette\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Colour and type</p>\n      <p class=\"rule\">Space black, the violet-to-white light, Geist and Geist Mono: the site's tokens, no per-product colours. Status colours (warm, cold) appear only inside product UI.</p>\n      <div class=\"sw\"><i style=\"background:#05040B\"></i><i style=\"background:#2A0B6E\"></i><i style=\"background:#5C21D4\"></i><i style=\"background:#6E8CFF\"></i><i style=\"background:#fff\"></i></div></div>\n  </div>\n\n  <div class=\"panel\" data-bd=\"retire\"><p class=\"hl-mono\" style=\"margin:0 0 18px\">What it replaces</p>\n    <div class=\"retire\">\n      <div><h4>CRISP: navy and blue, Outfit, Caveat, marker strokes</h4><p>The bubble keeps its shape; the navy becomes white on space black (ink on light), the blue lines become the light. The handwriting, highlighter and sticky-note look goes.</p></div>\n      <div><h4>Agent Cache Meter: nothing yet</h4><p>No mark, no social preview, no topics. GitHub shows its auto-generated card today.</p></div>\n      <div><h4>Agent Collective: lime and chrome</h4><p>The circuit cube keeps every panel and trace. Lime becomes violet, periwinkle and white-hot; charcoal becomes deep indigo; the chrome wordmark gives way to Geist.</p></div>\n    </div></div>\n</div>\n",
+  "13be35cb24cc7e3e": "<div class=\"card space p-hui\" data-bd=\"card\" style=\"--rise:130px\">\n  <i class=\"horizon\"></i>\n  <div>\n    <div class=\"id\" data-bd=\"identity\"><span class=\"pmark\" data-pmark=\"hui\"></span><h1 class=\"name\">HorizonUI</h1></div>\n    <p class=\"tag\" data-bd=\"tagline\">One design system for IDEs, agents and devtools.</p>\n    <p class=\"sub\" data-bd=\"sub\">React components, the same system in Rust GPUI, and Horizon Mobile in Compose and SwiftUI, from one token source.</p>\n    <div class=\"chips\" data-bd=\"stats\"><span class=\"chip\"><b>128</b> components</span><span class=\"chip\">React · Rust · Compose · SwiftUI</span><span class=\"chip\">light &amp; dark</span></div>\n  </div>\n  <div class=\"term\" data-bd=\"code\">\n    <div class=\"bar\"><i></i><i></i><i></i>&nbsp;agent-console.tsx</div>\n    <pre><b>import</b> { <em>ChatThread</em>, <em>ThoughtTrace</em>, <em>ToolRun</em>, <em>PermissionPrompt</em> } <b>from</b> \"@horizonloop/ui\"\n\n&lt;<em>ChatThread</em>&gt;\n  &lt;<em>ThoughtTrace</em> /&gt;\n  &lt;<em>ToolRun</em> command=\"./gradlew test\" /&gt;\n  &lt;<em>PermissionPrompt</em> scope=\"outside workspace\" /&gt;\n&lt;/<em>ChatThread</em>&gt;\n\n<s>// the same tokens drive horizon-gpui and Horizon Mobile</s></pre>\n  </div>\n  <div class=\"foot\"><span class=\"url\" data-bd=\"url\">horizonui.dev</span><span class=\"endorse\" data-bd=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></div>\n</div>\n",
+  "4491bdfa725292e0": "<div class=\"card space p-crisp\" data-bd=\"card\" style=\"--rise:130px\">\n  <i class=\"horizon\"></i>\n  <div>\n    <div class=\"id\" data-bd=\"identity\"><span class=\"pmark\" data-pmark=\"crisp\"></span><h1 class=\"name\">CRISP</h1></div>\n    <p class=\"tag\" data-bd=\"tagline\">Say the useful thing once, then stop.</p>\n    <p class=\"sub\" data-bd=\"sub\">A writing protocol for LLMs: ten checkable rules, as a Claude skill, a slash command or a system prompt.</p>\n    <div class=\"chips\" data-bd=\"stats\"><span class=\"chip\"><b>−47%</b> tokens</span><span class=\"chip\"><b>21/30</b> blind pairings won</span><span class=\"chip\"><b>97%</b> facts kept</span></div>\n  </div>\n  <div class=\"term\" data-bd=\"before-after\">\n    <div class=\"bar\"><i></i><i></i><i></i>&nbsp;Before · 43 words</div>\n    <pre><s>Great question! There are a few different ways you could approach this, but generally speaking, the best option in most cases would probably be to look into using a connection pool. I hope this helps!</s></pre>\n    <div class=\"bar\" style=\"border-top:1px solid var(--line)\"><i style=\"background:var(--c2)\"></i>&nbsp;CRISP · 16 words</div>\n    <pre><em>Use a connection pool. Opening a connection per request exhausts the database's connection limit under load.</em></pre>\n  </div>\n  <div class=\"foot\"><span class=\"url\" data-bd=\"url\">crisp.horizonloop.com</span><span class=\"endorse\" data-bd=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></div>\n</div>\n",
+  "5a15861f0d6f5fb5": "<div class=\"card space p-meter\" data-bd=\"card\" style=\"--rise:130px\">\n  <i class=\"horizon\"></i>\n  <div>\n    <div class=\"id\" data-bd=\"identity\"><span class=\"pmark\" data-pmark=\"meter\"></span><h1 class=\"name\">Agent Cache Meter</h1></div>\n    <p class=\"tag\" data-bd=\"tagline\">Know before your prompt cache goes cold.</p>\n    <p class=\"sub\" data-bd=\"sub\">Hit rate, the countdown to expiry, and what /compact saves once it expires. For omp and Claude Code.</p>\n    <div class=\"chips\" data-bd=\"stats\"><span class=\"chip\"><b>99.6%</b> hit rate</span><span class=\"chip\"><b>4:33</b> left</span><span class=\"chip\">omp · Claude Code · Tern</span></div>\n  </div>\n  <div class=\"term\" data-bd=\"meter\">\n    <div class=\"bar\"><i></i><i></i><i></i>&nbsp;omp · cache</div>\n    <pre><em>cache</em> <span class=\"ok\">warm</span>  read <em>96.2k</em> · write 380\nhit rate <b>━━━━━━━━━━━━━━</b> <em>99.6%</em> | <em>4:33</em>\n\n<s>an hour later</s>\n<em>cache</em> <span class=\"warn\">cold</span>  rebuild 96.6k ≈ <em>$0.61</em>\n<b>&gt;</b> /cache\n<em>continue</em>   ≈ $0.61  rebuilds 96.6k\n<em>/compact</em>   ≈ $0.74  pays back in ~7 turns</pre>\n  </div>\n  <div class=\"foot\"><span class=\"url\" data-bd=\"url\">github.com/horizon-loop/agent-cache-meter</span><span class=\"endorse\" data-bd=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></div>\n</div>\n",
+  "feb40c5dea65187c": "<div class=\"card space p-collective\" data-bd=\"card\" style=\"--rise:130px\">\n  <i class=\"horizon\"></i>\n  <div>\n    <div class=\"id\" data-bd=\"identity\"><span class=\"pmark\" data-pmark=\"collective\"></span><h1 class=\"name\">Agent Collective</h1></div>\n    <p class=\"tag\" data-bd=\"tagline\">Your agent sessions, talking to each other.</p>\n    <p class=\"sub\" data-bd=\"sub\">Every running omp and pi session sees the others by callsign, and can ask one what it knows.</p>\n    <div class=\"chips\" data-bd=\"stats\"><span class=\"chip\"><b>@callsign</b> messages</span><span class=\"chip\">omp · pi · Tern</span></div>\n  </div>\n  <div class=\"term\" data-bd=\"peers\">\n    <div class=\"bar\"><i></i><i></i><i></i>&nbsp;collective · you are api-001</div>\n    <pre><b>&gt;</b> <em>ask @be-audio whether the migration landed</em>\n\n<b>★</b> be-audio-001     <b>● working</b>   omp · Tern\n  int-backend-001  <s>○ idle</s>      omp · Tern\n  docs-site-001    <s>○ idle</s>      pi\n<s>  reviewer         – offline</s>\n\n<em>be-audio-001 → you</em>\nYes: migration 0042 landed on staging at 14:10.\nProd runs tonight, after the backup.</pre>\n  </div>\n  <div class=\"foot\"><span class=\"url\" data-bd=\"url\">github.com/horizon-loop/agent-collective</span><span class=\"endorse\" data-bd=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></div>\n</div>\n",
+  "d1b4a95ee7bcc267": "<style>\n.wk { padding: 80px var(--pad) 96px; }\n.wk .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 48px; }\n.poster { height: 100%; display: grid; place-items: center; align-content: center; gap: 16px; padding-bottom: 34px; }\n.poster .pmark { font-size: 84px; }\n.poster .pn { font: 500 24px/1 var(--sans); letter-spacing: -.03em; }\n.wk .hl-shot { aspect-ratio: 4 / 3; } .wk .hl-shot.space { --rise: 30px !important; }\n.wk .hl-split { flex-direction: column; align-items: flex-start; gap: 8px; }\n.wk .hl-meta .endorse { margin-top: 18px; font-size: 11px; } .wk .hl-meta .endorse .hl-logo { height: 12px; } .wk .hl-meta .endorse [data-mark] { width: 14px; height: 14px; }\n</style>\n<div class=\"wk\" data-bd=\"work\">\n  <p class=\"hl-eyebrow\">Work · our own products</p><h2 class=\"hl-h2\">The kit, and the tools we built with it.</h2>\n  <div class=\"grid\">\n    <a class=\"hl-card\" data-bd=\"card-hui\"><div class=\"hl-shot space p-hui\" style=\"--rise:46px\"><i class=\"horizon\"></i><div class=\"poster\"><span class=\"pmark\" data-pmark=\"hui\"></span><span class=\"pn\">HorizonUI</span></div></div>\n      <div class=\"hl-meta\"><div class=\"hl-split\"><span class=\"hl-tag\">Design system · 2026</span><span class=\"hl-mono\">horizonui.dev</span></div>\n        <h3 class=\"hl-h3\" style=\"margin-top:10px\">One kit, every surface</h3><p class=\"hl-body\">128 React components for IDEs and agent consoles, plus Rust GPUI, Compose and SwiftUI.</p></div></a>\n    <a class=\"hl-card\" data-bd=\"card-crisp\"><div class=\"hl-shot space p-crisp\" style=\"--rise:46px\"><i class=\"horizon\"></i><div class=\"poster\"><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pn\">CRISP</span></div></div>\n      <div class=\"hl-meta\"><div class=\"hl-split\"><span class=\"hl-tag\">Claude plugin · 2026</span><span class=\"hl-mono\">crisp.horizonloop.com</span></div>\n        <h3 class=\"hl-h3\" style=\"margin-top:10px\">Say it once, then stop</h3><p class=\"hl-body\">A writing protocol as a Claude skill: 47% fewer tokens, 21 of 30 blind pairings won.</p></div></a>\n    <a class=\"hl-card\" data-bd=\"card-meter\"><div class=\"hl-shot space p-meter\" style=\"--rise:46px\"><i class=\"horizon\"></i><div class=\"poster\"><span class=\"pmark\" data-pmark=\"meter\"></span><span class=\"pn\">Agent Cache Meter</span></div></div>\n      <div class=\"hl-meta\"><div class=\"hl-split\"><span class=\"hl-tag\">Agent tooling · 2026</span><span class=\"hl-mono\">omp · Claude Code</span></div>\n        <h3 class=\"hl-h3\" style=\"margin-top:10px\">Know before the cache goes cold</h3><p class=\"hl-body\">Hit rate, the countdown to expiry, and what /compact saves once it expires.</p></div></a>\n    <a class=\"hl-card\" data-bd=\"card-collective\"><div class=\"hl-shot space p-collective\" style=\"--rise:46px\"><i class=\"horizon\"></i><div class=\"poster\"><span class=\"pmark\" data-pmark=\"collective\"></span><span class=\"pn\">Agent Collective</span></div></div>\n      <div class=\"hl-meta\"><div class=\"hl-split\"><span class=\"hl-tag\">Agent interface · 2026</span><span class=\"hl-mono\">omp · pi</span></div>\n        <h3 class=\"hl-h3\" style=\"margin-top:10px\">Sessions that talk to each other</h3><p class=\"hl-body\">Every running agent sees the others by callsign and can ask one what it knows.</p></div></a>\n  </div>\n</div>\n",
+  "9cafd1848c8493b3": "<style>\n.cs { min-height: 900px; }\n.cs nav { display: flex; align-items: center; gap: 28px; padding: 26px var(--pad); }\n.cs nav .brand { display: flex; align-items: center; gap: 12px; font: 600 20px/1 var(--sans); letter-spacing: -.02em; }\n.cs nav .brand .pmark { font-size: 30px; }\n.cs nav a { color: var(--muted); font-size: 15px; } .cs nav .sp { flex: 1; }\n.cs .hero { display: grid; grid-template-columns: 1fr 520px; gap: 64px; padding: 70px var(--pad) 0; align-items: start; }\n.cs h1 { font: 500 80px/.98 var(--sans); letter-spacing: -.045em; margin: 0; }\n.cs .lead { font: 400 21px/33px var(--sans); color: var(--muted); margin: 26px 0 0; max-width: 31em; }\n.cs .cmd { margin-top: 34px; display: flex; gap: 12px; align-items: center; }\n.cs .cmd code { font: 500 16px/1 var(--mono); color: var(--fg); border: 1px solid var(--line-2); background: rgb(11 9 24 / .8); border-radius: 14px; padding: 18px 20px; }\n.cs .cmd code b { color: var(--c2); font-weight: 500; }\n.cs .stats { display: grid; grid-template-columns: repeat(4, auto); gap: 40px; margin-top: 54px; justify-content: start; }\n.cs .stats b { display: block; font: 500 46px/1 var(--sans); letter-spacing: -.04em; } .cs .stats span { font: 500 12px/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--subtle); }\n.cs .rules { margin-top: 18px; }\n</style>\n<div class=\"cs space p-crisp\" data-bd=\"crisp-site\" style=\"--rise:130px\">\n  <i class=\"horizon\"></i>\n  <nav data-bd=\"nav\"><span class=\"brand\"><span class=\"pmark\" data-pmark=\"crisp\"></span>CRISP</span><span class=\"sp\"></span>\n    <a data-bd=\"nav-protocol\">Protocol</a><a data-bd=\"nav-benchmark\">Benchmark</a><a data-bd=\"nav-install\">Install</a><a data-bd=\"nav-github\">GitHub</a>\n    <a class=\"hl-btn primary\" data-bd=\"nav-add\">Add to Claude <span aria-hidden=\"true\">→</span></a></nav>\n  <section class=\"hero\">\n    <div>\n      <p class=\"hl-eyebrow\">A writing protocol for LLMs</p>\n      <h1 data-bd=\"headline\">Say the useful thing once, <span class=\"hl-glow-text\">then stop.</span></h1>\n      <p class=\"lead\" data-bd=\"lead\">Ten checkable rules that make answers read like an engineer wrote them. Use it as a Claude skill, a slash command, or a system prompt for any model.</p>\n      <div class=\"cmd\" data-bd=\"install\"><code><b>$</b> claude plugins marketplace add horizon-loop/crisp</code><a class=\"hl-btn\" data-bd=\"copy\">Copy</a></div>\n      <div class=\"stats\" data-bd=\"stats\">\n        <div><b class=\"glow\">−47%</b><span>tokens vs baseline</span></div><div><b>21/30</b><span>blind pairings won</span></div>\n        <div><b>97%</b><span>facts kept</span></div><div><b>−30%</b><span>tokens vs ASD-STE100</span></div></div>\n    </div>\n    <div class=\"term\" data-bd=\"before-after\">\n      <div class=\"bar\"><i></i><i></i><i></i>&nbsp;Before · 43 words</div>\n      <pre><s>Great question! There are a few different ways you could approach this, but generally speaking, the best option in most cases would probably be to look into using a connection pool. I hope this helps, let me know if you have any questions!</s></pre>\n      <div class=\"bar\" style=\"border-top:1px solid var(--line)\"><i style=\"background:var(--c2)\"></i>&nbsp;CRISP · 16 words · −63%</div>\n      <pre><em>Use a connection pool. Opening a connection per request exhausts the database's connection limit under load.</em></pre>\n      <div class=\"bar rules\" style=\"border-top:1px solid var(--line)\">1 Answer first · 2 Say it once · … · 10 Stop</div>\n    </div>\n  </section>\n  <div style=\"position:absolute;left:var(--pad);right:var(--pad);bottom:34px;display:flex;justify-content:space-between\" data-bd=\"footer\">\n    <span class=\"hl-mono\">crisp.horizonloop.com · MIT</span><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></div>\n</div>\n",
+  "10db82ea96673b45": "<style>\n.fam { padding: 72px var(--pad) 88px; display: grid; gap: 28px; }\n.panel { border: 1px solid var(--line); border-radius: 24px; background: rgb(255 255 255 / .02); padding: 36px; position: relative; overflow: hidden; }\n.marks { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }\n.mk { border: 1px solid var(--line); border-radius: 18px; height: 260px; display: grid; place-items: center; align-content: center; gap: 22px; text-align: center; }\n.mk .pmark, .mk [data-mark] { font-size: 96px; width: 96px; height: 96px; }\n.mk [data-mark] svg { width: 100%; height: 100%; }\n.mk.hl { background: radial-gradient(circle at 50% 42%, rgb(92 33 212 / .35), transparent 60%); }\n.mk b { font: 500 20px/1 var(--sans); letter-spacing: -.02em; display: block; } .mk small { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); }\n.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }\n.rule { font: 400 15px/24px var(--sans); color: var(--muted); margin: 0; } .rule b { color: var(--fg); font-weight: 500; }\n.sizes { display: flex; align-items: end; gap: 26px; margin-top: 18px; } .sizes .pmark:nth-child(1) { font-size: 64px } .sizes .pmark:nth-child(2) { font-size: 32px } .sizes .pmark:nth-child(3) { font-size: 20px } .sizes .pmark:nth-child(4) { font-size: 16px }\n.light { background: #f4f2fb; color: #07051a; border-radius: 14px; padding: 18px; display: flex; gap: 22px; margin-top: 18px; } .light .pmark { font-size: 40px; color: #07051a; }\n.retire { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }\n.retire div { border: 1px dashed var(--line-2); border-radius: 16px; padding: 22px; }\n.retire h4 { margin: 0 0 8px; font: 500 17px/1.3 var(--sans); } .retire p { margin: 0; color: var(--muted); font-size: 15px; line-height: 24px; }\n.sw { display: flex; gap: 10px; margin-top: 16px; } .sw i { width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line-2); }\n</style>\n<div class=\"fam\" data-bd=\"family\">\n  <header><p class=\"hl-eyebrow\">Product family</p><h1 class=\"hl-h1\">One space, four lights.</h1>\n    <p class=\"hl-lead\" style=\"margin-top:18px\">The kit and three tools. Each keeps its own name and mark and gets its own light; space black, Geist and HorizonLoop's signature stay the same on every one.</p></header>\n\n  <div class=\"marks\" data-bd=\"marks\">\n    <div class=\"mk hl\"><span data-mark></span><div><b>HorizonLoop</b><small>the studio</small></div></div>\n    <div class=\"mk p-hui\"><span class=\"pmark\" data-pmark=\"hui\"></span><div><b>HorizonUI</b><small>the kit, at sunrise</small></div></div>\n    <div class=\"mk p-crisp\"><span class=\"pmark\" data-pmark=\"crisp\"></span><div><b>CRISP</b><small>say it once</small></div></div>\n    <div class=\"mk p-meter\"><span class=\"pmark\" data-pmark=\"meter\"></span><div><b>Agent Cache Meter</b><small>a gauge, still warm</small></div></div>\n    <div class=\"mk p-collective\"><span class=\"pmark\" data-pmark=\"collective\"></span><div><b>Agent Collective</b><small>the cube, still lime</small></div></div>\n  </div>\n\n  <div class=\"grid3\">\n    <div class=\"panel\" data-bd=\"grid-rules\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Colour rules</p>\n      <p class=\"rule\"><b>Existing marks keep their shapes;</b> only their colours change. Each product owns <b>one accent light</b> (deep → main → light → white-hot) for its mark, horizon and numbers; dark parts become space black or ink. New marks, like the gauge, use 7-unit round strokes and one white-hot element.</p>\n      <div class=\"sizes p-crisp\"><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span></div>\n      <div class=\"light\"><span class=\"pmark p-hui\" data-pmark=\"hui\"></span><span class=\"pmark p-crisp\" data-pmark=\"crisp\"></span><span class=\"pmark p-meter\" data-pmark=\"meter\"></span><span class=\"pmark p-collective\" data-pmark=\"collective\"></span></div></div>\n    <div class=\"panel\" data-bd=\"endorsement\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Endorsement</p>\n      <p class=\"rule\">Every card, README footer and site footer ends with <b>a HorizonLoop project</b>: the studio's mark and its 2024 wordmark, unchanged, small. Product names are set in <b>Geist 500</b>; HorizonLoop's stencil wordmark is never used for a product.</p>\n      <p style=\"margin:26px 0 0\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></p></div>\n    <div class=\"panel\" data-bd=\"palette\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Colour and type</p>\n      <p class=\"rule\">Space black, Geist and Geist Mono everywhere. The studio keeps violet; each product keeps the colour it had (Heritage). Status colours (warm, cold) appear only inside product UI.</p>\n      <div class=\"sw\"><i style=\"background:#05040B\"></i><i style=\"background:#5C21D4\" title=\"HorizonLoop\"></i><i style=\"background:linear-gradient(135deg,#6F6CF6,#B45CF0,#F4A94A)\" title=\"HorizonUI\"></i><i style=\"background:#0A7CF6\" title=\"CRISP\"></i><i style=\"background:#F08A00\" title=\"Agent Cache Meter\"></i><i style=\"background:#6CC51E\" title=\"Agent Collective\"></i></div></div>\n  </div>\n\n  <div class=\"panel\" data-bd=\"retire\"><p class=\"hl-mono\" style=\"margin:0 0 18px\">What it replaces</p>\n    <div class=\"retire\">\n      <div><h4>CRISP: navy, Outfit, Caveat, marker strokes</h4><p>The bubble keeps its shape and its blue lines; the navy becomes white on space black (ink on light). The handwriting, highlighter and sticky-note look goes.</p></div>\n      <div><h4>Agent Cache Meter: nothing yet</h4><p>No mark, no social preview, no topics. GitHub shows its auto-generated card today.</p></div>\n      <div><h4>Agent Collective: charcoal and chrome</h4><p>The circuit cube keeps every panel, trace and its lime; the charcoal becomes deep green-black on space black, and the chrome wordmark gives way to Geist.</p></div>\n    </div></div>\n</div>\n",
+  "083377775cfe4130": "<style>\n.ac { padding: 64px var(--pad) 72px; }\n.ac .rows { display: grid; gap: 26px; margin-top: 40px; }\n.ac .row { display: grid; grid-template-columns: 220px repeat(4, 1fr); gap: 16px; align-items: stretch; }\n.ac .lbl h3 { margin: 6px 0 8px; font: 500 22px/1.15 var(--sans); letter-spacing: -.02em; }\n.ac .lbl p { margin: 0; color: var(--muted); font-size: 14px; line-height: 22px; }\n.ac .rec { font: 500 10px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #0b0918; background: #fff; border-radius: 999px; padding: 5px 8px; }\n.mini { height: 200px; border-radius: 18px; border: 1px solid var(--line); padding: 22px; display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; }\n.mini .pmark { font-size: 56px; }\n.mini > b { font: 500 20px/1 var(--sans); letter-spacing: -.02em; }\n.mini .chip { align-self: flex-start; font-size: 12px; padding: 7px 11px; }\n.ac .heads { display: grid; grid-template-columns: 220px repeat(4, 1fr); gap: 16px; }\n.ac .heads span { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); }\n</style>\n<div class=\"ac\" data-bd=\"accents\">\n  <p class=\"hl-eyebrow\">Accent schemes</p><h1 class=\"hl-h2\">One space, a different light for each tool.</h1>\n  <p class=\"hl-lead\" style=\"margin-top:16px\">Space black, Geist and the HorizonLoop endorsement stay the same everywhere. Only each tool's accent changes: the light in its mark, its horizon and its numbers.</p>\n  <div class=\"rows\">\n    <div class=\"heads\"><span></span><span>HorizonUI</span><span>CRISP</span><span>Agent Cache Meter</span><span>Agent Collective</span></div>\n\n    <div class=\"row\" data-bd=\"scheme-violet\">\n      <div class=\"lbl\"><span class=\"hl-mono\">Today</span><h3>One light</h3><p>Every tool in the studio's violet. Calm and unmistakably ours; the tools blur together.</p></div>\n      <div class=\"mini space p-hl\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"chip\"><b>128</b> components</span></div>\n      <div class=\"mini space p-hl\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"chip\"><b>−47%</b> tokens</span></div>\n      <div class=\"mini space p-hl\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"chip\"><b>99.6%</b> hit rate</span></div>\n      <div class=\"mini space p-hl\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"chip\"><b>@callsign</b></span></div>\n    </div>\n\n    <div class=\"row\" data-bd=\"scheme-stars\">\n      <div class=\"lbl\"><span class=\"hl-mono\">Option</span><h3>Star classes</h3><p>Each tool lit like a star of a different temperature: blue-white, orange, red. HorizonUI keeps its sunrise.</p></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#2A1F6E;--a1:#6F6CF6;--a2:#B45CF0;--a3:#F4A94A\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"chip\"><b>128</b> components</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#0B2A5C;--a1:#3B82F6;--a2:#9CC9FF;--a3:#FFFFFF\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"chip\"><b>−47%</b> tokens</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#4A1A00;--a1:#F97316;--a2:#FFB27A;--a3:#FFF4E8\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"chip\"><b>99.6%</b> hit rate</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#4A0616;--a1:#F43F5E;--a2:#FF9AAE;--a3:#FFF0F3\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"chip\"><b>@callsign</b></span></div>\n    </div>\n\n    <div class=\"row\" data-bd=\"scheme-green\" style=\"--a0:#04291F;--a1:#10C98F;--a2:#5CFFC8;--a3:#F0FFF9\">\n      <div class=\"lbl\"><span class=\"hl-mono\">Option</span><h3>Space green</h3><p>Every tool in one aurora green, the oxygen glow of a nebula. One family colour that still sets the tools apart from the violet studio.</p></div>\n      <div class=\"mini space\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"chip\"><b>128</b> components</span></div>\n      <div class=\"mini space\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"chip\"><b>−47%</b> tokens</span></div>\n      <div class=\"mini space\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"chip\"><b>99.6%</b> hit rate</span></div>\n      <div class=\"mini space\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"chip\"><b>@callsign</b></span></div>\n    </div>\n\n    <div class=\"row\" data-bd=\"scheme-heritage\">\n      <div class=\"lbl\"><span class=\"rec\">Your pick</span><h3>Heritage</h3><p>Each tool keeps the colour it had: CRISP's blue, Collective's lime, HorizonUI's sunrise; the meter gets amber. The other screens use it.</p></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#2A1F6E;--a1:#6F6CF6;--a2:#B45CF0;--a3:#F4A94A\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"chip\"><b>128</b> components</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#062A5E;--a1:#0A7CF6;--a2:#7CC0FF;--a3:#FFFFFF\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"chip\"><b>−47%</b> tokens</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#4A2600;--a1:#F08A00;--a2:#FFC857;--a3:#FFF8E6\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"chip\"><b>99.6%</b> hit rate</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#1F3D06;--a1:#6CC51E;--a2:#B2FF57;--a3:#F4FFE4\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"chip\"><b>@callsign</b></span></div>\n    </div>\n\n    <div class=\"row\" data-bd=\"scheme-spectrum\">\n      <div class=\"lbl\"><span class=\"hl-mono\">Option</span><h3>Spectrum</h3><p>Cool and bright: mint, amber and cyan, all far from the violet. Most contrast; the least \"space\".</p></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#2A1F6E;--a1:#6F6CF6;--a2:#B45CF0;--a3:#F4A94A\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"chip\"><b>128</b> components</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#053B2C;--a1:#10B981;--a2:#5EF2B8;--a3:#F0FFF8\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"chip\"><b>−47%</b> tokens</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#4A2600;--a1:#F08A00;--a2:#FFC857;--a3:#FFF8E6\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"chip\"><b>99.6%</b> hit rate</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#032F45;--a1:#0EA5E9;--a2:#67E8F9;--a3:#F0FDFF\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"chip\"><b>@callsign</b></span></div>\n    </div>\n  </div>\n</div>\n",
+  "ea71b6902e64fd9f": "<style>\n.md { padding: 64px var(--pad) 72px; }\n.md .heads, .md .row { display: grid; grid-template-columns: 170px repeat(3, 1fr); gap: 18px; }\n.md .heads { margin-top: 40px; align-items: end; }\n.md .heads div h3 { margin: 6px 0 6px; font: 500 22px/1.15 var(--sans); letter-spacing: -.02em; }\n.md .heads div p { margin: 0; color: var(--muted); font-size: 14px; line-height: 22px; }\n.md .rows { display: grid; gap: 18px; margin-top: 22px; }\n.md .row > span { align-self: center; font: 500 11px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); }\n.md .rec { font: 500 10px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #0b0918; background: #fff; border-radius: 999px; padding: 5px 8px; }\n.cell { position: relative; height: 210px; border-radius: 18px; border: 1px solid var(--line); overflow: hidden; }\n/* Endorsed: own mark, own light, signed small. */\n.en { padding: 22px; display: flex; flex-direction: column; gap: 12px; }\n.en .pmark { font-size: 54px; } .en > b { font: 500 22px/1 var(--sans); letter-spacing: -.02em; }\n.cell .sig { position: absolute; right: 18px; top: 20px; } .cell .sig .endorse { font-size: 11px; } .cell .sig .endorse .hl-logo { height: 11px; }\n/* Branded house: the studio mark and violet for every product; the product is a name after a slash. */\n.bh { padding: 22px; display: flex; flex-direction: column; gap: 14px; }\n.bh .lock { display: flex; align-items: center; gap: 10px; font: 500 22px/1 var(--sans); letter-spacing: -.02em; }\n.bh .lock [data-mark] { width: 46px; height: 46px; display: inline-grid; } .bh .lock [data-mark] svg { width: 100%; height: 100%; }\n.bh .lock i { font-style: normal; color: var(--subtle); font-weight: 400; }\n.bh small { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }\n/* Independent: each keeps today's look; only a thin bar says whose it is. */\n.ind .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 30px; display: flex; align-items: center; padding: 0 14px; background: rgb(5 4 11 / .92); border-top: 1px solid var(--line); }\n.ind .bar .endorse { font-size: 10px; } .ind .bar .endorse .hl-logo { height: 10px; }\n.ind.crisp { background: #fff; display: grid; place-items: center; } .ind.crisp img { height: 170px; margin-top: -26px; }\n.ind.coll { background: #0b0d0e; display: grid; place-items: center; } .ind.coll img { height: 188px; margin-top: -24px; }\n.ind.gh { background: #fff; color: #1f2328; padding: 26px; font-family: -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif; }\n.ind.gh .o { font-size: 15px; color: #59636e; } .ind.gh .n { font-size: 27px; font-weight: 600; margin-top: 4px; } .ind.gh p { font-size: 13px; color: #59636e; margin: 12px 0 0; line-height: 19px; }\n.ind.hui { background: #0e0f12; padding: 22px; display: flex; flex-direction: column; gap: 12px; } .ind.hui .pmark { font-size: 54px; }\n.ind.hui b { font: 600 22px/1 var(--sans); }\n</style>\n<div class=\"md\" data-bd=\"models\">\n  <p class=\"hl-eyebrow\">Brand model</p><h1 class=\"hl-h2\">Three ways the products can wear the name.</h1>\n  <div class=\"heads\">\n    <span></span>\n    <div data-bd=\"head-endorsed\"><span class=\"rec\">Recommended</span><h3>Endorsed family</h3><p>Own mark, own light; HorizonLoop signs it.</p></div>\n    <div data-bd=\"head-house\"><span class=\"hl-mono\">Option</span><h3>Branded house</h3><p>HorizonLoop's mark and violet; the product is a name.</p></div>\n    <div data-bd=\"head-independent\"><span class=\"hl-mono\">Option</span><h3>Independent</h3><p>Today's looks, plus a thin signature bar.</p></div>\n  </div>\n  <div class=\"rows\">\n    <div class=\"row\" data-bd=\"row-hui\"><span>HorizonUI</span>\n      <div class=\"cell space en p-hui\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"sig\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n      <div class=\"cell space bh p-hl\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"lock\"><span data-mark></span>HorizonLoop <i>/</i> UI</span><small>design system</small></div>\n      <div class=\"cell ind hui p-hui\"><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"hl-mono\">horizonui.dev today</span><span class=\"bar\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n    </div>\n    <div class=\"row\" data-bd=\"row-crisp\"><span>CRISP</span>\n      <div class=\"cell space en p-crisp\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"sig\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n      <div class=\"cell space bh p-hl\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"lock\"><span data-mark></span>HorizonLoop <i>/</i> CRISP</span><small>writing protocol</small></div>\n      <div class=\"cell ind crisp\"><img src=\"crisp-logo-original.png\" alt=\"CRISP's current logo: navy bubble, blue lines, navy wordmark\"><span class=\"bar\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n    </div>\n    <div class=\"row\" data-bd=\"row-meter\"><span>Agent Cache Meter</span>\n      <div class=\"cell space en p-meter\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"sig\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n      <div class=\"cell space bh p-hl\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"lock\"><span data-mark></span>HorizonLoop <i>/</i> Cache Meter</span><small>agent tooling</small></div>\n      <div class=\"cell ind gh\"><div class=\"o\">horizon-loop/</div><div class=\"n\">agent-cache-meter</div><p>Prompt-cache meter for omp: hits, writes, expiry countdown and what to do when it goes cold.</p><span class=\"bar\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n    </div>\n    <div class=\"row\" data-bd=\"row-collective\"><span>Agent Collective</span>\n      <div class=\"cell space en p-collective\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"sig\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n      <div class=\"cell space bh p-hl\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"lock\"><span data-mark></span>HorizonLoop <i>/</i> Collective</span><small>agent interface</small></div>\n      <div class=\"cell ind coll\"><img src=\"collective-original.svg\" alt=\"Agent Collective's current logo: lime and charcoal cube, chrome wordmark\"><span class=\"bar\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n    </div>\n  </div>\n</div>\n",
+  "c90919c135087a05": "<style>\n.fam { padding: 72px var(--pad) 88px; display: grid; gap: 28px; }\n.panel { border: 1px solid var(--line); border-radius: 24px; background: rgb(255 255 255 / .02); padding: 36px; position: relative; overflow: hidden; }\n.marks { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }\n.mk { border: 1px solid var(--line); border-radius: 18px; height: 260px; display: grid; place-items: center; align-content: center; gap: 22px; text-align: center; }\n.mk .pmark, .mk [data-mark] { font-size: 96px; width: 96px; height: 96px; }\n.mk [data-mark] svg { width: 100%; height: 100%; }\n.mk.hl { background: radial-gradient(circle at 50% 42%, rgb(92 33 212 / .35), transparent 60%); }\n.mk b { font: 500 20px/1 var(--sans); letter-spacing: -.02em; display: block; } .mk small { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); }\n.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }\n.rule { font: 400 15px/24px var(--sans); color: var(--muted); margin: 0; } .rule b { color: var(--fg); font-weight: 500; }\n.sizes { display: flex; align-items: end; gap: 26px; margin-top: 18px; } .sizes .pmark:nth-child(1) { font-size: 64px } .sizes .pmark:nth-child(2) { font-size: 32px } .sizes .pmark:nth-child(3) { font-size: 20px } .sizes .pmark:nth-child(4) { font-size: 16px }\n.light { background: #f4f2fb; color: #07051a; border-radius: 14px; padding: 18px; display: flex; gap: 22px; margin-top: 18px; } .light .pmark { font-size: 40px; color: #07051a; }\n.retire { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }\n.retire div { border: 1px dashed var(--line-2); border-radius: 16px; padding: 22px; }\n.retire h4 { margin: 0 0 8px; font: 500 17px/1.3 var(--sans); } .retire p { margin: 0; color: var(--muted); font-size: 15px; line-height: 24px; }\n.sw { display: flex; gap: 10px; margin-top: 16px; } .sw i { width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line-2); }\n</style>\n<div class=\"fam\" data-bd=\"family\">\n  <header><p class=\"hl-eyebrow\">Product family</p><h1 class=\"hl-h1\">One space, four lights.</h1>\n    <p class=\"hl-lead\" style=\"margin-top:18px\">The kit and three tools. Each keeps its own name and mark and gets its own light; space black, Geist and HorizonLoop's signature stay the same on every one.</p></header>\n\n  <div class=\"marks\" data-bd=\"marks\">\n    <div class=\"mk hl studio\"><span data-mark></span><div><b>HorizonLoop</b><small>the studio</small></div></div>\n    <div class=\"mk p-hui\"><span class=\"pmark\" data-pmark=\"hui\"></span><div><b>HorizonUI</b><small>the kit, at sunrise</small></div></div>\n    <div class=\"mk p-crisp\"><span class=\"pmark\" data-pmark=\"crisp\"></span><div><b>CRISP</b><small>say it once</small></div></div>\n    <div class=\"mk p-meter\"><span class=\"pmark\" data-pmark=\"meter\"></span><div><b>Agent Cache Meter</b><small>a gauge, still warm</small></div></div>\n    <div class=\"mk p-collective\"><span class=\"pmark\" data-pmark=\"collective\"></span><div><b>Agent Collective</b><small>the cube, still lime</small></div></div>\n  </div>\n\n  <div class=\"grid3\">\n    <div class=\"panel\" data-bd=\"grid-rules\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Colour rules</p>\n      <p class=\"rule\"><b>Existing marks keep their shapes;</b> only their colours change. Each product owns <b>one accent light</b> (deep → main → light → white-hot) for its mark, horizon and numbers; dark parts become space black or ink. New marks, like the gauge, use 7-unit round strokes and one white-hot element.</p>\n      <div class=\"sizes p-crisp\"><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span><span class=\"pmark\" data-pmark=\"crisp\"></span></div>\n      <div class=\"light\"><span class=\"pmark p-hui\" data-pmark=\"hui\"></span><span class=\"pmark p-crisp\" data-pmark=\"crisp\"></span><span class=\"pmark p-meter\" data-pmark=\"meter\"></span><span class=\"pmark p-collective\" data-pmark=\"collective\"></span></div></div>\n    <div class=\"panel\" data-bd=\"endorsement\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Endorsement</p>\n      <p class=\"rule\">Every card, README footer and site footer ends with <b>a HorizonLoop project</b>: the studio's mark and its 2024 wordmark, unchanged, small. Product names are set in <b>Geist 500</b>; HorizonLoop's stencil wordmark is never used for a product.</p>\n      <p style=\"margin:26px 0 0\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></p></div>\n    <div class=\"panel\" data-bd=\"palette\"><p class=\"hl-mono\" style=\"margin:0 0 14px\">Colour and type</p>\n      <p class=\"rule\">Space black, Geist and Geist Mono everywhere. The studio keeps violet; each product keeps the colour it had (Heritage). Status colours (warm, cold) appear only inside product UI.</p>\n      <div class=\"sw\"><i style=\"background:#05040B\"></i><i style=\"background:#5C21D4\" title=\"HorizonLoop\"></i><i style=\"background:linear-gradient(135deg,#6F6CF6,#B45CF0,#F4A94A)\" title=\"HorizonUI\"></i><i style=\"background:#0A7CF6\" title=\"CRISP\"></i><i style=\"background:#F08A00\" title=\"Agent Cache Meter\"></i><i style=\"background:#6CC51E\" title=\"Agent Collective\"></i></div></div>\n  </div>\n\n  <div class=\"panel\" data-bd=\"retire\"><p class=\"hl-mono\" style=\"margin:0 0 18px\">What it replaces</p>\n    <div class=\"retire\">\n      <div><h4>CRISP: navy, Outfit, Caveat, marker strokes</h4><p>The bubble keeps its shape and its blue lines; the navy becomes white on space black (ink on light). The handwriting, highlighter and sticky-note look goes.</p></div>\n      <div><h4>Agent Cache Meter: nothing yet</h4><p>No mark, no social preview, no topics. GitHub shows its auto-generated card today.</p></div>\n      <div><h4>Agent Collective: charcoal and chrome</h4><p>The circuit cube keeps every panel, trace and its lime; the charcoal becomes deep green-black on space black, and the chrome wordmark gives way to Geist.</p></div>\n    </div></div>\n</div>\n",
+  "d1e0c5745e1374e0": "<style>\n.ac { padding: 64px var(--pad) 72px; }\n.ac .rows { display: grid; gap: 26px; margin-top: 40px; }\n.ac .row { display: grid; grid-template-columns: 220px repeat(4, 1fr); gap: 16px; align-items: stretch; }\n.ac .lbl h3 { margin: 6px 0 8px; font: 500 22px/1.15 var(--sans); letter-spacing: -.02em; }\n.ac .lbl p { margin: 0; color: var(--muted); font-size: 14px; line-height: 22px; }\n.ac .rec { font: 500 10px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #0b0918; background: #fff; border-radius: 999px; padding: 5px 8px; }\n.mini { height: 200px; border-radius: 18px; border: 1px solid var(--line); padding: 22px; display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; }\n.mini .pmark { font-size: 56px; }\n.mini > b { font: 500 20px/1 var(--sans); letter-spacing: -.02em; }\n.mini .chip { align-self: flex-start; font-size: 12px; padding: 7px 11px; }\n.ac .heads { display: grid; grid-template-columns: 220px repeat(4, 1fr); gap: 16px; }\n.ac .heads span { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); }\n</style>\n<div class=\"ac\" data-bd=\"accents\">\n  <p class=\"hl-eyebrow\">Accent schemes</p><h1 class=\"hl-h2\">One space, a different light for each tool.</h1>\n  <p class=\"hl-lead\" style=\"margin-top:16px\">Space black, Geist and the HorizonLoop endorsement stay the same everywhere. Only each tool's accent changes: the light in its mark, its horizon and its numbers.</p>\n  <div class=\"rows\">\n    <div class=\"heads\"><span></span><span>HorizonUI</span><span>CRISP</span><span>Agent Cache Meter</span><span>Agent Collective</span></div>\n\n    <div class=\"row studio\" data-bd=\"scheme-violet\">\n      <div class=\"lbl\"><span class=\"hl-mono\">Today</span><h3>One light</h3><p>Every tool in the studio's violet. Calm and unmistakably ours; the tools blur together.</p></div>\n      <div class=\"mini space p-hl\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"chip\"><b>128</b> components</span></div>\n      <div class=\"mini space p-hl\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"chip\"><b>−47%</b> tokens</span></div>\n      <div class=\"mini space p-hl\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"chip\"><b>99.6%</b> hit rate</span></div>\n      <div class=\"mini space p-hl\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"chip\"><b>@callsign</b></span></div>\n    </div>\n\n    <div class=\"row\" data-bd=\"scheme-stars\">\n      <div class=\"lbl\"><span class=\"hl-mono\">Option</span><h3>Star classes</h3><p>Each tool lit like a star of a different temperature: blue-white, orange, red. HorizonUI keeps its sunrise.</p></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#2A1F6E;--a1:#6F6CF6;--a2:#B45CF0;--a3:#F4A94A\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"chip\"><b>128</b> components</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#0B2A5C;--a1:#3B82F6;--a2:#9CC9FF;--a3:#FFFFFF\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"chip\"><b>−47%</b> tokens</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#4A1A00;--a1:#F97316;--a2:#FFB27A;--a3:#FFF4E8\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"chip\"><b>99.6%</b> hit rate</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#4A0616;--a1:#F43F5E;--a2:#FF9AAE;--a3:#FFF0F3\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"chip\"><b>@callsign</b></span></div>\n    </div>\n\n    <div class=\"row\" data-bd=\"scheme-green\" style=\"--a0:#04291F;--a1:#10C98F;--a2:#5CFFC8;--a3:#F0FFF9\">\n      <div class=\"lbl\"><span class=\"hl-mono\">Option</span><h3>Space green</h3><p>Every tool in one aurora green, the oxygen glow of a nebula. One family colour that still sets the tools apart from the violet studio.</p></div>\n      <div class=\"mini space\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"chip\"><b>128</b> components</span></div>\n      <div class=\"mini space\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"chip\"><b>−47%</b> tokens</span></div>\n      <div class=\"mini space\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"chip\"><b>99.6%</b> hit rate</span></div>\n      <div class=\"mini space\" style=\"--rise:30px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"chip\"><b>@callsign</b></span></div>\n    </div>\n\n    <div class=\"row\" data-bd=\"scheme-heritage\">\n      <div class=\"lbl\"><span class=\"rec\">Your pick</span><h3>Heritage</h3><p>Each tool keeps the colour it had: CRISP's blue, Collective's lime, HorizonUI's sunrise; the meter gets amber. The other screens use it.</p></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#2A1F6E;--a1:#6F6CF6;--a2:#B45CF0;--a3:#F4A94A\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"chip\"><b>128</b> components</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#062A5E;--a1:#0A7CF6;--a2:#7CC0FF;--a3:#FFFFFF\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"chip\"><b>−47%</b> tokens</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#4A2600;--a1:#F08A00;--a2:#FFC857;--a3:#FFF8E6\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"chip\"><b>99.6%</b> hit rate</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#1F3D06;--a1:#6CC51E;--a2:#B2FF57;--a3:#F4FFE4\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"chip\"><b>@callsign</b></span></div>\n    </div>\n\n    <div class=\"row\" data-bd=\"scheme-spectrum\">\n      <div class=\"lbl\"><span class=\"hl-mono\">Option</span><h3>Spectrum</h3><p>Cool and bright: mint, amber and cyan, all far from the violet. Most contrast; the least \"space\".</p></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#2A1F6E;--a1:#6F6CF6;--a2:#B45CF0;--a3:#F4A94A\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"chip\"><b>128</b> components</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#053B2C;--a1:#10B981;--a2:#5EF2B8;--a3:#F0FFF8\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"chip\"><b>−47%</b> tokens</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#4A2600;--a1:#F08A00;--a2:#FFC857;--a3:#FFF8E6\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"chip\"><b>99.6%</b> hit rate</span></div>\n      <div class=\"mini space\" style=\"--rise:30px;--a0:#032F45;--a1:#0EA5E9;--a2:#67E8F9;--a3:#F0FDFF\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"chip\"><b>@callsign</b></span></div>\n    </div>\n  </div>\n</div>\n",
+  "ed2f2955ab4f8629": "<style>\n.md { padding: 64px var(--pad) 72px; }\n.md .heads, .md .row { display: grid; grid-template-columns: 170px repeat(3, 1fr); gap: 18px; }\n.md .heads { margin-top: 40px; align-items: end; }\n.md .heads div h3 { margin: 6px 0 6px; font: 500 22px/1.15 var(--sans); letter-spacing: -.02em; }\n.md .heads div p { margin: 0; color: var(--muted); font-size: 14px; line-height: 22px; }\n.md .rows { display: grid; gap: 18px; margin-top: 22px; }\n.md .row > span { align-self: center; font: 500 11px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); }\n.md .rec { font: 500 10px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #0b0918; background: #fff; border-radius: 999px; padding: 5px 8px; }\n.cell { position: relative; height: 210px; border-radius: 18px; border: 1px solid var(--line); overflow: hidden; }\n/* Endorsed: own mark, own light, signed small. */\n.en { padding: 22px; display: flex; flex-direction: column; gap: 12px; }\n.en .pmark { font-size: 54px; } .en > b { font: 500 22px/1 var(--sans); letter-spacing: -.02em; }\n.cell .sig { position: absolute; right: 18px; top: 20px; } .cell .sig .endorse { font-size: 11px; } .cell .sig .endorse .hl-logo { height: 11px; }\n/* Branded house: the studio mark and violet for every product; the product is a name after a slash. */\n.bh { padding: 22px; display: flex; flex-direction: column; gap: 14px; }\n.bh .lock { display: flex; align-items: center; gap: 10px; font: 500 22px/1 var(--sans); letter-spacing: -.02em; }\n.bh .lock [data-mark] { width: 46px; height: 46px; display: inline-grid; } .bh .lock [data-mark] svg { width: 100%; height: 100%; }\n.bh .lock i { font-style: normal; color: var(--subtle); font-weight: 400; }\n.bh small { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }\n/* Independent: each keeps today's look; only a thin bar says whose it is. */\n.ind .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 30px; display: flex; align-items: center; padding: 0 14px; background: rgb(5 4 11 / .92); border-top: 1px solid var(--line); }\n.ind .bar .endorse { font-size: 10px; } .ind .bar .endorse .hl-logo { height: 10px; }\n.ind.crisp { background: #fff; display: grid; place-items: center; } .ind.crisp img { height: 170px; margin-top: -26px; }\n.ind.coll { background: #0b0d0e; display: grid; place-items: center; } .ind.coll img { height: 188px; margin-top: -24px; }\n.ind.gh { background: #fff; color: #1f2328; padding: 26px; font-family: -apple-system, \"Segoe UI\", Helvetica, Arial, sans-serif; }\n.ind.gh .o { font-size: 15px; color: #59636e; } .ind.gh .n { font-size: 27px; font-weight: 600; margin-top: 4px; } .ind.gh p { font-size: 13px; color: #59636e; margin: 12px 0 0; line-height: 19px; }\n.ind.hui { background: #0e0f12; padding: 22px; display: flex; flex-direction: column; gap: 12px; } .ind.hui .pmark { font-size: 54px; }\n.ind.hui b { font: 600 22px/1 var(--sans); }\n</style>\n<div class=\"md\" data-bd=\"models\">\n  <p class=\"hl-eyebrow\">Brand model</p><h1 class=\"hl-h2\">Three ways the products can wear the name.</h1>\n  <div class=\"heads\">\n    <span></span>\n    <div data-bd=\"head-endorsed\"><span class=\"rec\">Your pick</span><h3>Endorsed family</h3><p>Own mark, own light; HorizonLoop signs it.</p></div>\n    <div class=\"studio\" data-bd=\"head-house\"><span class=\"hl-mono\">Option</span><h3>Branded house</h3><p>HorizonLoop's mark and violet; the product is a name.</p></div>\n    <div data-bd=\"head-independent\"><span class=\"hl-mono\">Option</span><h3>Independent</h3><p>Today's looks, plus a thin signature bar.</p></div>\n  </div>\n  <div class=\"rows\">\n    <div class=\"row\" data-bd=\"row-hui\"><span>HorizonUI</span>\n      <div class=\"cell space en p-hui\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"sig\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n      <div class=\"cell space bh p-hl studio quiet\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"lock\"><span data-mark></span>HorizonLoop <i>/</i> UI</span><small>design system</small></div>\n      <div class=\"cell ind hui p-hui\"><span class=\"pmark\" data-pmark=\"hui\"></span><b>HorizonUI</b><span class=\"hl-mono\">horizonui.dev today</span><span class=\"bar\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n    </div>\n    <div class=\"row\" data-bd=\"row-crisp\"><span>CRISP</span>\n      <div class=\"cell space en p-crisp\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"crisp\"></span><b>CRISP</b><span class=\"sig\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n      <div class=\"cell space bh p-hl studio quiet\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"lock\"><span data-mark></span>HorizonLoop <i>/</i> CRISP</span><small>writing protocol</small></div>\n      <div class=\"cell ind crisp\"><img src=\"crisp-logo-original.png\" alt=\"CRISP's current logo: navy bubble, blue lines, navy wordmark\"><span class=\"bar\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n    </div>\n    <div class=\"row\" data-bd=\"row-meter\"><span>Agent Cache Meter</span>\n      <div class=\"cell space en p-meter\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"meter\"></span><b>Agent Cache Meter</b><span class=\"sig\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n      <div class=\"cell space bh p-hl studio quiet\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"lock\"><span data-mark></span>HorizonLoop <i>/</i> Cache Meter</span><small>agent tooling</small></div>\n      <div class=\"cell ind gh\"><div class=\"o\">horizon-loop/</div><div class=\"n\">agent-cache-meter</div><p>Prompt-cache meter for omp: hits, writes, expiry countdown and what to do when it goes cold.</p><span class=\"bar\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n    </div>\n    <div class=\"row\" data-bd=\"row-collective\"><span>Agent Collective</span>\n      <div class=\"cell space en p-collective\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"pmark\" data-pmark=\"collective\"></span><b>Agent Collective</b><span class=\"sig\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n      <div class=\"cell space bh p-hl studio quiet\" style=\"--rise:26px\"><i class=\"horizon\"></i><span class=\"lock\"><span data-mark></span>HorizonLoop <i>/</i> Collective</span><small>agent interface</small></div>\n      <div class=\"cell ind coll\"><img src=\"collective-original.svg\" alt=\"Agent Collective's current logo: lime and charcoal cube, chrome wordmark\"><span class=\"bar\"><span class=\"endorse\">a&nbsp;<span class=\"hl-logo\"></span>&nbsp;project</span></span></div>\n    </div>\n  </div>\n</div>\n"
+ }
+}
