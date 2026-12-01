@@ -1,0 +1,121 @@
+/* Product pages (Agent Cache Meter, Agent Collective): the site's system, lit by the product's own accent.
+ * <main class="pd p-meter"> sets --a1/--a2 (site.css); the nav and footer keep the studio violet. */
+.pd .hl-tag { color: var(--a2); }
+.pd .hl-eyebrow::before { background: var(--a2); box-shadow: 0 0 10px 2px var(--a1); }
+.pd .code { overflow: auto; scrollbar-width: thin;
+  background: radial-gradient(120% 100% at 100% 0, color-mix(in oklab, var(--a1) 20%, transparent), transparent 60%), var(--ink); }
+.pd .code b { color: var(--a2); }
+.pd-glow { background: linear-gradient(90deg, var(--a1), var(--a2) 60%, #fff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* Hero: the product's horizon rises under it (the .poster .horizon recipe, at page scale). */
+.pd-hero { position: relative; overflow: hidden; isolation: isolate; padding: 156px 0 200px; }
+.pd-hero .horizon { position: absolute; z-index: -1; left: 50%; top: calc(100% - 96px); width: max(3200px, 240%); aspect-ratio: 1; border-radius: 50%;
+  transform: translateX(-50%); background: #000;
+  box-shadow: 0 0 0 1.5px rgb(255 255 255 / .85), 0 -2px 18px 2px var(--a2), 0 -10px 80px 12px var(--a1), 0 -40px 220px 40px color-mix(in oklab, var(--a1) 45%, transparent); }
+.pd-hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
+.pd-hero-txt { display: grid; gap: 22px; justify-items: start; min-width: 0; }
+.pd-crumb { display: flex; gap: 10px; align-items: center; margin: 0; }
+.pd-crumb a { color: var(--muted); transition: color .2s var(--ease); } .pd-crumb a:hover { color: var(--fg); }
+.pd-mark { width: 64px; height: 64px; display: block; filter: drop-shadow(0 0 24px color-mix(in oklab, var(--a1) 55%, transparent)); }
+.pd-promise { font: 500 26px/1.25 var(--sans); letter-spacing: -.02em; margin: 0; }
+.pd-hero .hl-lead { font-size: 18px; line-height: 29px; }
+.pd-hero .hl-actions { margin-top: 6px; }
+.pd-hero .vis { box-shadow: 0 40px 120px -40px color-mix(in oklab, var(--a1) 60%, transparent); }
+.pd-also { margin: 0; font-size: 14px; line-height: 22px; color: var(--subtle); }
+.pd-also a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 4px; }
+.pd-also a:hover { color: var(--fg); text-decoration-color: var(--a2); }
+
+/* Copyable command: the hero's primary button, and one line per command in the install cards. */
+.pd-cmd { font: 500 14px/1 var(--mono); gap: 14px; padding: 0 8px 0 20px; }
+.pd-cmd code { font: inherit; }
+.pd-cmd .cp { display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 999px; background: #07051a; color: #fff;
+  font: 500 12px/1 var(--sans); }
+.pd-line { display: flex; align-items: start; gap: 12px; padding: 12px 12px 12px 16px; border: 1px solid var(--line); border-radius: 12px;
+  background: rgb(255 255 255 / .02); font: 13px/20px var(--mono); color: var(--fg); }
+.pd-line code { flex: 1; min-width: 0; font: inherit; white-space: pre-wrap; overflow-wrap: break-word; }
+.pd-line code s { color: var(--subtle); text-decoration: none; }
+.pd-line button { flex: none; height: 24px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line-2); background: transparent; color: var(--muted);
+  font: 500 11px/1 var(--sans); cursor: pointer; transition: color .2s var(--ease), border-color .2s var(--ease); margin-top: -2px; }
+.pd-line button:hover { color: var(--fg); border-color: rgb(255 255 255 / .3); }
+
+/* Sections */
+.pd .sec-head { padding-top: 112px; }
+.pd :is(.hl-lead, .hl-body, .pd-notes, .pd-also, .pd-points) code { font-family: var(--mono); font-size: .86em; color: var(--fg); }
+.pd-points { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; color: var(--muted); }
+.pd-points li { position: relative; padding-left: 20px; }
+.pd-points li::before { content: ""; position: absolute; left: 0; top: 11px; width: 6px; height: 6px; border-radius: 50%; background: var(--a2); box-shadow: 0 0 8px var(--a1); }
+.pd-points b { color: var(--fg); font-weight: 500; }
+
+/* Figures and screenshots shown whole, at their own aspect ratio. */
+.vis.whole { aspect-ratio: auto; }
+.vis.whole img { height: auto; object-fit: contain; }
+.vis.fig { aspect-ratio: auto; padding: 28px 24px 20px; background: radial-gradient(90% 80% at 50% 100%, color-mix(in oklab, var(--a1) 12%, transparent), transparent 70%), var(--ink); }
+.vis.fig img { height: auto; object-fit: contain; }
+.vis .cap { display: block; padding: 14px 20px 16px; border-top: 1px solid var(--line); font: 12px/18px var(--mono); color: var(--subtle); }
+.vis.fig .cap { padding: 14px 0 0; margin-top: 12px; }
+.vis .code { height: auto; }
+
+/* Cache meter: the four states, two by two. */
+.pd-states { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 48px; padding-bottom: 24px; }
+.pd-states figure { margin: 0; }
+.pd-states img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--line); }
+.pd-states figcaption { display: grid; gap: 8px; padding: 18px 22px 22px; }
+.pd-states figcaption .hl-body { font-size: 15px; line-height: 24px; }
+.pd-states figcaption code { font: 13px/1 var(--mono); color: var(--fg); }
+
+/* Short facts as cards (rules, how it works). */
+.pd-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; padding-bottom: 120px; border-bottom: 1px solid var(--line); }
+.pd-cards.four { grid-template-columns: repeat(4, 1fr); }
+.pd-card { padding: 26px 24px 28px; display: grid; gap: 12px; align-content: start; }
+.pd-card .hl-body { font-size: 15px; line-height: 24px; }
+.pd-card .n { font: 500 13px/1 var(--mono); color: var(--a2); }
+
+/* Install */
+/* One row per host: its name on the left, commands and requirements on the right, so a command fits on one line. */
+.pd-install { display: grid; gap: 16px; margin-top: 48px; }
+.pd-host { padding: 28px; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 14px 40px; }
+.pd-host-body { display: grid; gap: 14px; min-width: 0; }
+.pd-host > .hl-h3 { display: grid; gap: 10px; align-content: start; }
+.pd-host .hl-h3 span { font: 500 11px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--subtle); }
+.pd-host .hl-body, .pd-notes { font-size: 15px; line-height: 24px; }
+.pd-notes { margin: 24px 0 0; max-width: 62em; color: var(--subtle); }
+.pd-notes b { color: var(--muted); font-weight: 500; }
+
+/* Closing row */
+.pd-close { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: end; margin-top: 120px; padding: 56px 0 96px; border-top: 1px solid var(--line); }
+.panel + .pd-close { margin-top: 0; border-top: 0; padding-top: 96px; }
+.pd figure { margin: 0; }
+/* A full-width status line strip; phones scroll it sideways at a readable size instead of shrinking it. */
+.pd .pd-strip { margin-top: 48px; overflow-x: auto; scrollbar-width: thin; }
+.pd-close .hl-h2 { margin-top: 4px; }
+.pd-links { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 24px; }
+.pd-close .sign { margin: 12px 0 0; color: var(--subtle); font-size: 14px; }
+
+@media (max-width: 1100px) {
+  .pd-hero { padding: 136px 0 176px; }
+  .pd-hero-grid { grid-template-columns: 1fr; gap: 48px; }
+  .pd .panel .txt { max-width: 46em; }
+  .pd-cards, .pd-cards.four { grid-template-columns: repeat(2, 1fr); }
+  .pd-host { grid-template-columns: 160px minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .pd-hero { padding: 112px 0 136px; }
+  .pd-hero .horizon { top: calc(100% - 64px); }
+  .pd-mark { width: 52px; height: 52px; }
+  .pd-promise { font-size: 21px; }
+  .pd-hero .hl-actions, .pd-hero .hl-actions .hl-btn { width: 100%; }
+  .pd-cmd { height: auto; min-height: 48px; padding: 8px 8px 8px 16px; justify-content: space-between; font-size: 12.5px; line-height: 18px; white-space: normal; text-align: left; }
+  .pd-cmd code { overflow-wrap: anywhere; }
+  .pd .sec-head { padding-top: 80px; }
+  .pd-states, .pd-cards, .pd-cards.four { grid-template-columns: 1fr; gap: 14px; margin-top: 32px; }
+  .pd-cards { padding-bottom: 64px; }
+  .pd-install { margin-top: 32px; gap: 14px; }
+  .pd-line { font-size: 12px; line-height: 19px; padding: 10px 10px 10px 12px; }
+  .pd-strip img { width: 900px; max-width: none; }
+  .vis.fig { padding: 16px 12px 14px; }
+  .pd .code { font-size: 12px; line-height: 20px; padding: 20px; }
+  .pd-close, .panel + .pd-close { grid-template-columns: 1fr; gap: 28px; margin-top: 72px; padding: 48px 0 64px; }
+  .pd-host { grid-template-columns: 1fr; padding: 22px 20px 24px; }
+  .pd-host > .hl-h3 { display: flex; align-items: baseline; gap: 10px; }
+  .pd-close .hl-actions, .pd-close .hl-actions .hl-btn { width: 100%; }
+}

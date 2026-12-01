@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products · HorizonLoop</title>
-  <meta name="description" content="The HorizonUI family: one set of tokens on React, Rust GPUI, SwiftUI and Jetpack Compose.">
+  <meta name="description" content="HorizonLoop products: the HorizonUI design system for React, Rust GPUI, SwiftUI and Compose, and three open-source tools for agents: CRISP, Agent Cache Meter and Agent Collective.">
   <meta property="og:title" content="Products · HorizonLoop">
   <meta property="og:image" content="https://horizonloop.com/og.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -16,10 +16,23 @@
   <!-- @nav:products -->
   <main>
     <section class="band band-products"><canvas id="dust" aria-hidden="true"></canvas>
-      <div class="hl-wrap"><p class="hl-eyebrow">Products</p><h1 class="hl-h1">The HorizonUI<br>family.</h1>
-        <p class="hl-lead" style="margin-top:20px;max-width:26em">The kit we build agents and their interfaces with: one set of tokens, four runtimes, published for yours.</p></div>
+      <div class="hl-wrap"><p class="hl-eyebrow">Products</p><h1 class="hl-h1">The kit, and the tools<br>we built with it.</h1>
+        <p class="hl-lead" style="margin-top:20px;max-width:28em">HorizonUI, the design system we build agents and their interfaces with, and three open-source tools for the agents themselves.</p></div>
     </section>
     <div class="hl-wrap">
+      <div class="products index" data-reveal>
+        <a class="hl-card p-hui" href="https://horizonui.dev/"><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/hui.svg" alt=""><span class="pn">HorizonUI</span></div>
+          <div class="hl-meta"><span class="hl-tag">Design system</span><p class="hl-body">One kit for React, Rust, SwiftUI and Compose.</p></div></a>
+        <a class="hl-card p-crisp" href="/products/crisp/"><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/crisp.svg" alt=""><span class="pn">CRISP</span></div>
+          <div class="hl-meta"><span class="hl-tag">Claude plugin</span><p class="hl-body">A writing protocol that makes LLMs say it once.</p></div></a>
+        <a class="hl-card p-meter" href="/products/agent-cache-meter/"><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/meter.svg" alt=""><span class="pn">Agent Cache Meter</span></div>
+          <div class="hl-meta"><span class="hl-tag">Agent tooling</span><p class="hl-body">Know before your prompt cache goes cold.</p></div></a>
+        <a class="hl-card p-collective" href="/products/agent-collective/"><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/collective.svg" alt=""><span class="pn">Agent Collective</span></div>
+          <div class="hl-meta"><span class="hl-tag">Agent interface</span><p class="hl-body">Agent sessions that talk to each other.</p></div></a>
+      </div>
+
+      <div class="sec-head" data-reveal><p class="hl-eyebrow">The kit</p><h2 class="hl-h2">The HorizonUI family.</h2>
+        <p class="hl-lead">One set of tokens, four runtimes, published for yours.</p></div>
       <div class="runtimes">
         <div><span class="hl-mono">One token generator</span><b>HorizonUI 1.1 · soft depth</b></div>
         <div><span class="hl-mono">Web</span><b>React 19</b></div>
@@ -55,6 +68,33 @@
           <p class="hl-body">Compose Desktop for macOS, Windows and Linux, and SwiftUI for macOS, at the web's density. The web screens are the visual target.</p>
           <span class="hl-chip">In progress</span></div>
         <div class="vis" aria-hidden="true"><div class="soon"><div class="win"><i></i><span></span></div></div></div>
+      </section>
+
+      <div class="sec-head" id="tools" data-reveal><p class="hl-eyebrow">Tools for agents</p><h2 class="hl-h2">Built with the kit. Open source.</h2>
+        <p class="hl-lead">Each tool keeps its own name and its own light; HorizonLoop signs every one.</p></div>
+
+      <section class="panel p-crisp" id="crisp" data-reveal>
+        <div class="txt"><span class="hl-tag">Claude plugin · writing protocol</span><h2 class="hl-h2 named"><img src="/src/assets/marks/crisp.svg" alt="">CRISP</h2>
+          <p class="hl-body">Ten checkable rules that make answers read like an engineer wrote them: answer first, say it once, stop. A Claude skill, a slash command, or a system prompt for any model.</p>
+          <div class="facts"><div><b>−47%</b><span>tokens</span></div><div><b>21/30</b><span>blind pairings won</span></div><div><b>97%</b><span>facts kept</span></div></div>
+          <div class="hl-actions"><a class="hl-btn primary" href="/products/crisp/">CRISP site <span class="arr" aria-hidden="true">→</span></a><a class="hl-btn" href="https://github.com/horizon-loop/crisp">GitHub</a></div></div>
+        <div class="vis card"><img src="/src/assets/img/cards/crisp.webp" alt="CRISP: say the useful thing once, then stop. A 43-word answer rewritten in 16 words." loading="lazy"></div>
+      </section>
+
+      <section class="panel flip p-meter" id="cache-meter" data-reveal>
+        <div class="txt"><span class="hl-tag">Agent tooling · omp, Claude Code, Tern</span><h2 class="hl-h2 named"><img src="/src/assets/marks/meter.svg" alt="">Agent Cache Meter</h2>
+          <p class="hl-body">A prompt-cache meter for coding agents: how much each request read from the cache, a countdown to expiry, and, once it goes cold, what rebuilding costs and whether /compact pays for itself.</p>
+          <div class="facts"><div><b>omp</b><span>extension</span></div><div><b>Claude Code</b><span>status line</span></div><div><b>Tern</b><span>plugin</span></div></div>
+          <div class="hl-actions"><a class="hl-btn primary" href="/products/agent-cache-meter/">Product page <span class="arr" aria-hidden="true">→</span></a><a class="hl-btn" href="https://github.com/horizon-loop/agent-cache-meter">GitHub</a></div></div>
+        <div class="vis card"><img src="/src/assets/img/cards/meter.webp" alt="Agent Cache Meter: a warm cache at 99.6% hit rate with 4:33 left, then a cold one and what /compact saves." loading="lazy"></div>
+      </section>
+
+      <section class="panel p-collective" id="collective" data-reveal>
+        <div class="txt"><span class="hl-tag">Agent interface · omp, pi, Tern</span><h2 class="hl-h2 named"><img src="/src/assets/marks/collective.svg" alt="">Agent Collective</h2>
+          <p class="hl-body">Every running omp and pi session sees the others by callsign and can ask one what it knows. A CLI and a Tern block show the whole collective and send from outside any session.</p>
+          <div class="facts"><div><b>omp</b><span>extension</span></div><div><b>pi</b><span>extension</span></div><div><b>Tern</b><span>block</span></div></div>
+          <div class="hl-actions"><a class="hl-btn primary" href="/products/agent-collective/">Product page <span class="arr" aria-hidden="true">→</span></a><a class="hl-btn" href="https://github.com/horizon-loop/agent-collective">GitHub</a></div></div>
+        <div class="vis card"><img src="/src/assets/img/cards/collective.webp" alt="Agent Collective: one session asks another whether a migration landed and gets the answer." loading="lazy"></div>
       </section>
     </div>
   </main>

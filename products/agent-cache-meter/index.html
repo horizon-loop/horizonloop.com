@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Cache Meter · HorizonLoop</title>
+  <meta name="description" content="Agent Cache Meter: a prompt-cache meter for omp and Claude Code, with a Tern plugin. Hit rate, a countdown to the cache's expiry, and whether /compact pays for itself. A HorizonLoop project.">
+  <meta property="og:title" content="Agent Cache Meter · HorizonLoop">
+  <meta property="og:description" content="Know before your prompt cache goes cold. Hit rate, the countdown to expiry, and what /compact saves.">
+  <meta property="og:image" content="https://horizonloop.com/og/agent-cache-meter.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#05040b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/pages/product.js"></script>
+</head>
+<body>
+  <!-- @nav:products -->
+  <main class="pd p-meter">
+    <section class="pd-hero"><i class="horizon" aria-hidden="true"></i>
+      <div class="hl-wrap pd-hero-grid">
+        <div class="pd-hero-txt">
+          <p class="pd-crumb hl-mono"><a href="/products/">Products</a><span aria-hidden="true">/</span><span>Agent tooling</span></p>
+          <img class="pd-mark" src="/src/assets/marks/meter.svg" alt="">
+          <h1 class="hl-h1">Agent Cache Meter</h1>
+          <p class="pd-promise pd-glow">Know before your prompt cache goes cold.</p>
+          <p class="hl-lead">A prompt-cache meter for omp and Claude Code. It shows how many tokens each request read from the cache, wrote to it and sent uncached, and counts down to the cache's expiry. When the cache goes cold it says what rebuilding it costs and whether <code>/compact</code> pays for itself.</p>
+          <div class="hl-actions">
+            <button class="hl-btn primary pd-cmd" type="button" data-copy="omp install @horizonloop/omp-cache-meter" aria-label="Copy the install command: omp install @horizonloop/omp-cache-meter"><code>omp install @horizonloop/omp-cache-meter</code><span class="cp">Copy</span></button>
+            <a class="hl-btn" href="https://github.com/horizon-loop/agent-cache-meter">GitHub <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+          <p class="pd-also">Also for <a href="#install">Claude Code</a>, and a <a href="#install">Tern plugin</a> that shows every agent's cache in one place.</p>
+        </div>
+        <div class="vis card"><img src="/src/assets/img/cards/meter.webp" alt="Agent Cache Meter: a warm cache at 99.6% hit rate with 4:33 left, then a cold one and what /compact saves."></div>
+      </div>
+    </section>
+
+    <div class="hl-wrap">
+      <section class="panel" id="why" data-reveal>
+        <div class="txt"><span class="hl-tag">Why it matters</span><h2 class="hl-h2">Coming back costs one rebuild.</h2>
+          <p class="hl-body">Every request sends the whole conversation again. The prompt cache makes that cheap: tokens read from it cost a tenth of normal input. But the cache lives only an hour after the last request (five minutes on an API key).</p>
+          <p class="hl-body">After it expires, the first request writes the whole conversation to the cache again, at the cache-write price. In a real 487k-token Opus 5.5 session that was $3.63, the price of 30 normal requests. The meter counts down to that moment, warns before it, and shows what the rebuild will cost.</p></div>
+        <figure class="vis fig"><img src="/src/assets/img/meter/cache-timeline.webp" width="1800" height="600" alt="Request costs in a 487k-token session at Opus 5.5 list prices: small green bars at $0.12 each while working, an hour where the cache stays warm, the expiry, and 15 hours later one tall red bar of $3.63 for the first request back, which rewrites 450k tokens, worth 30 warm requests." loading="lazy"></figure>
+      </section>
+
+      <section class="panel flip" id="compact" data-reveal>
+        <div class="txt"><span class="hl-tag">Continue or /compact</span><h2 class="hl-h2">A big context costs on every request.</h2>
+          <p class="hl-body">Even with a warm cache, each request reads all 487k tokens, $0.12 apiece, and one message with tool calls is often 10–30 requests. After <code>/compact</code> the same requests cost $0.04.</p>
+          <p class="hl-body">On a cold cache the meter compares both paths and recommends <code>/compact</code> when it pays: in Claude Code straight away, because its summary request is billed as plain input; in omp after about two requests, because omp writes the summarised history to the cache once more.</p></div>
+        <figure class="vis fig"><img src="/src/assets/img/meter/cache-cost.webp" width="1800" height="720" alt="Total spend over the 40 requests after coming back: continuing climbs from $3.63 to $8.55; compacting first in omp starts at $3.72 and ends at $5.31; compacting first in Claude Code starts at $2.16 and ends at $3.83." loading="lazy">
+          <figcaption class="cap">List prices. On a subscription you don't pay them per token, but your usage limits fill in the same proportions.</figcaption></figure>
+      </section>
+
+      <div class="sec-head" id="meter" data-reveal><p class="hl-eyebrow">The meter</p><h2 class="hl-h2">One line above the composer.</h2>
+        <p class="hl-lead">It redraws every second and takes one line, two when the cache is cold. What happened is on the left; the hit bar, hit rate and time (or the sizes) sit at the right end.</p></div>
+      <div class="pd-states" data-reveal>
+        <figure class="hl-card"><img src="/src/assets/img/meter/omp-meter-warm.webp" width="1520" height="330" alt="The meter with a green warm badge: read 96.2k · write 380 · uncached 14, then hit rate, the split bar, 99.6% | 4:33." loading="lazy">
+          <figcaption><span class="hl-tag">Warm</span><p class="hl-body">More than the warning time left, or omp will refresh the cache in time. Shows <code>read · write · uncached</code> of the last request.</p></figcaption></figure>
+        <figure class="hl-card"><img src="/src/assets/img/meter/omp-meter-expiring.webp" width="1520" height="330" alt="The meter with an amber expires soon badge: rebuild cost 96.6k ≈ $0.39 after, and 99.6% | 0:37." loading="lazy">
+          <figcaption><span class="hl-tag">Expires soon</span><p class="hl-body">Inside the warning time (default 60 s) with no refresh planned. The rebuild cost on the left, the countdown in amber.</p></figcaption></figure>
+        <figure class="hl-card"><img src="/src/assets/img/meter/omp-meter-cold.webp" width="1520" height="330" alt="The meter on a cold cache, two lines: rebuild cost 96.6k ≈ $0.61, 1h · expired | 4:00 ago; then /compact recommended · ≈ $0.74 · +$0.12 now, pays back in ~7 turns." loading="lazy">
+          <figcaption><span class="hl-tag">Cold</span><p class="hl-body">The cache entry has expired. The rebuild cost, and on a second line what to do: continue or <code>/compact</code>.</p></figcaption></figure>
+        <figure class="hl-card"><img src="/src/assets/img/meter/omp-meter-compacted.webp" width="1520" height="330" alt="The meter after /compact: ~$0.02 less per turn · +$0.12 now · next ≈ $0.25, and 96.6k → 60.0k." loading="lazy">
+          <figcaption><span class="hl-tag">Reset by /compact</span><p class="hl-body">A compaction is newer than the last request. <b>Per turn</b> is what every later request saves; <b>now</b> is the compaction's one-off result.</p></figcaption></figure>
+      </div>
+      <p class="pd-notes">The screenshots render the extension's own code in omp and Tern with a fixed Opus 4.5 session: a 96.6k-token prompt whose first 37k tokens, the tools and system prompt, stay cached.</p>
+
+      <section class="panel" id="cache" data-reveal>
+        <div class="txt"><span class="hl-tag">/cache</span><h2 class="hl-h2">The breakdown, one command away.</h2>
+          <p class="hl-body"><code>/cache</code> toggles a panel with session totals and the last eight requests, including warming refreshes and misses. Its title bar shows the next auto-refresh and its cost.</p>
+          <p class="hl-body">While the cache is expiring or cold it starts with what the meter leaves out: why omp didn't warm it, and on a cold cache what continue, <code>/compact</code> and <code>/new</code> each cost. The meter recommends <code>/compact</code> when it pays back within 10 turns, and continue otherwise.</p></div>
+        <figure class="vis whole"><img src="/src/assets/img/meter/omp-cache-panel.webp" width="1520" height="930" alt="The /cache panel on a cold cache: why it went cold; continue ≈ $0.61, /compact ≈ $0.74 with its payback, and /new; then session totals and the last requests with split bars." loading="lazy"></figure>
+      </section>
+
+      <div class="sec-head" id="claude-code" data-reveal><p class="hl-eyebrow">Claude Code</p><h2 class="hl-h2">The same meter, as the status line.</h2>
+        <p class="hl-lead">The same code omp's extension runs, under Claude Code's prompt. On a Claude subscription it adds <code>list price</code>: its dollar amounts compare options at API prices, they aren't a bill.</p></div>
+      <figure class="vis whole pd-strip" data-reveal><img src="/src/assets/img/meter/claude-statusline.webp" width="2560" height="200" alt="Claude Code's status line under the prompt: cache warm, read 37.8k · write 0 · uncached 2, then hit rate, the split bar, 100.0% | 60:00." loading="lazy"></figure>
+      <p class="pd-notes"><b>claude-cache-meter panel</b>, run in a project directory, shows that directory's newest session: totals, the last eight requests with their split, and on a cold or compacted cache the breakdown behind the meter. Claude Code has no command that shows output without spending a turn, so the panel lives in the terminal.</p>
+
+      <section class="panel" id="tern" data-reveal>
+        <div class="txt"><span class="hl-tag">Tern plugin</span><h2 class="hl-h2">Every agent's cache in one place.</h2>
+          <ul class="pd-points">
+            <li><b>Status-line segment</b> for the focused agent; clicking it opens the canvas.</li>
+            <li><b>Tab titles</b> with a countdown suffix.</li>
+            <li><b>A toast</b> per agent when its cache is about to expire with no refresh planned.</li>
+            <li><b>A canvas</b> listing every agent with its split, hit %, prefix, expiry, warming and advice. <b>Focus</b> switches to an agent; <b>Compact</b> sends it <code>/compact</code>.</li>
+          </ul>
+          <p class="hl-body">All colours come from the active omp or Tern theme, so light and dark themes both work.</p></div>
+        <div class="vis whole"><pre class="code" aria-label="What the Tern plugin adds"><s>status line · focused agent</s>
+<b>⛁</b> <em>4:12</em> · 97.6% hit
+
+<s>tab title · horizontal tabs</s>
+my-app <b>⛁</b> <em>4:12</em>
+
+<s>toast · default 60 s ahead</s>
+one per agent, before its cache expires
+
+<s>command palette</s>
+<em>Cache: open</em>       every agent, its split,
+                  hit %, prefix, expiry,
+                  warming and advice
+<em>Cache: settings</em>   shared by every window</pre></div>
+      </section>
+
+      <section class="panel flip" id="settings" data-reveal>
+        <div class="txt"><span class="hl-tag">Settings</span><h2 class="hl-h2">Four settings, all optional.</h2>
+          <p class="hl-body">omp keeps them in <code>~/.omp/agent/cache-meter.json</code>, and <code>/cache settings</code> edits them in place; Claude Code reads <code>~/.claude/cache-meter.json</code>. A missing or invalid field falls back to its default.</p></div>
+        <div class="vis whole"><pre class="code" aria-label="Settings and their defaults"><s>setting                default</s>
+<b>meter.show</b>             <em>always</em>
+<s>  always, near-expiry or off</s>
+<b>meter.warnLeadSeconds</b>  <em>60</em>
+<s>  when a cache counts as expiring</s>
+<b>advice.paybackTurns</b>    <em>10</em>
+<s>  omp: recommend /compact when it pays
+  back within this many turns</s>
+<b>tern.publish</b>           <em>auto</em>
+<s>  write Tern's state file; off never</s></pre></div>
+      </section>
+
+      <div class="sec-head" id="install" data-reveal><p class="hl-eyebrow">Install</p><h2 class="hl-h2">One meter, three hosts.</h2>
+        <p class="hl-lead">The omp extension and the Claude Code status line each work on their own in any terminal. The Tern plugin needs one of them.</p></div>
+      <div class="pd-install" data-reveal>
+        <div class="hl-card pd-host"><h3 class="hl-h3">omp <span>extension</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>omp install @horizonloop/omp-cache-meter</code><button type="button" data-copy="omp install @horizonloop/omp-cache-meter">Copy</button></div>
+          <p class="hl-body">Draws the meter above the composer and adds <code>/cache</code> and <code>/cache settings</code>. Sessions that are already running pick it up after a restart.</p></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Claude Code <span>status line</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>npx @horizonloop/claude-cache-meter install</code><button type="button" data-copy="npx @horizonloop/claude-cache-meter install">Copy</button></div>
+          <p class="hl-body">Needs Node.js 18 or later and Claude Code 2.1.251 or later. Sets <code>statusLine</code> in <code>~/.claude/settings.json</code> and keeps the old file as <code>settings.json.bak</code>; if you already have a status line it stops and changes nothing.</p>
+          <p class="hl-body">Or as a Claude Code plugin:</p>
+          <div class="pd-line"><code>/plugin install cache-meter --marketplace horizon-loop/agent-cache-meter
+/cache-meter:setup</code></div></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Tern <span>plugin, optional</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>tern plugin install github.com/horizon-loop/agent-cache-meter/tern-plugin</code><button type="button" data-copy="tern plugin install github.com/horizon-loop/agent-cache-meter/tern-plugin">Copy</button></div>
+          <p class="hl-body">Reads the state files the omp extension and the Claude Code status line write in a Tern pane. The segment needs Tern's status bar (Settings → Appearance); the tab countdown needs horizontal tabs.</p></div></div>
+      </div>
+      <p class="pd-notes">Tested on omp 18.12.6, Claude Code 2.1.311 and Tern 0.9.13.</p>
+
+      <section class="pd-close" data-reveal>
+        <div><p class="hl-eyebrow">Open source · MIT</p><h2 class="hl-h2">Building something for agents?</h2>
+          <div class="pd-links">
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/agent-cache-meter">GitHub</a>
+            <a class="hl-btn sm" href="https://www.npmjs.com/package/@horizonloop/omp-cache-meter">npm · omp-cache-meter</a>
+            <a class="hl-btn sm" href="https://www.npmjs.com/package/@horizonloop/claude-cache-meter">npm · claude-cache-meter</a>
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/agent-cache-meter/blob/main/LICENSE">MIT license</a>
+          </div>
+          <p class="sign">Agent Cache Meter is a HorizonLoop project.</p></div>
+        <div class="hl-actions"><a class="hl-btn primary" href="/contact/">Start a project <span class="arr" aria-hidden="true">→</span></a></div>
+      </section>
+    </div>
+  </main>
+  <!-- @footer -->
+</body>
+</html>

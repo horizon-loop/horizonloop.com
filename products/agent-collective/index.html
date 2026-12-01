@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Collective · HorizonLoop</title>
+  <meta name="description" content="Agent Collective: peer messaging between omp and pi sessions on one machine. Sessions find each other by callsign and prompt each other with peers and peer_send. A HorizonLoop project.">
+  <meta property="og:title" content="Agent Collective · HorizonLoop">
+  <meta property="og:description" content="Your agent sessions, talking to each other.">
+  <meta property="og:image" content="https://horizonloop.com/og/agent-collective.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#05040b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/pages/product.js"></script>
+</head>
+<body>
+  <!-- @nav:products -->
+  <main class="pd p-collective">
+    <section class="pd-hero"><i class="horizon" aria-hidden="true"></i>
+      <div class="hl-wrap pd-hero-grid">
+        <div class="pd-hero-txt">
+          <p class="pd-crumb hl-mono"><a href="/products/">Products</a><span aria-hidden="true">/</span><span>Agent interface</span></p>
+          <img class="pd-mark" src="/src/assets/marks/collective.svg" alt="">
+          <h1 class="hl-h1">Agent Collective</h1>
+          <p class="pd-promise pd-glow">Your agent sessions, talking to each other.</p>
+          <p class="hl-lead">Peer messaging between omp and pi sessions on one machine. Every running session sees the others by callsign and can ask one what it knows. A CLI and a Tern block show the whole collective and send from outside any session.</p>
+          <div class="hl-actions">
+            <button class="hl-btn primary pd-cmd" type="button" data-copy="omp plugin install @horizonloop/agent-collective" aria-label="Copy the install command: omp plugin install @horizonloop/agent-collective"><code>omp plugin install @horizonloop/agent-collective</code><span class="cp">Copy</span></button>
+            <a class="hl-btn" href="https://github.com/horizon-loop/agent-collective">GitHub <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+          <p class="pd-also">Also for <a href="#install">pi</a>, and a <a href="#install">Tern block</a> beside your agent panes.</p>
+        </div>
+        <div class="vis card"><img src="/src/assets/img/cards/collective.webp" alt="Agent Collective: one session asks another whether a migration landed and gets the answer."></div>
+      </div>
+    </section>
+
+    <div class="hl-wrap">
+      <section class="panel" id="ask" data-reveal>
+        <div class="txt"><span class="hl-tag">peers · peer_send</span><h2 class="hl-h2">Ask one session to talk to another.</h2>
+          <p class="hl-body">Say “ask @be-audio whether the migration landed” and it does: <code>peers</code> finds the exact callsign, and <code>peer_send</code> puts a real prompt in that session. Its reply arrives back here.</p>
+          <p class="hl-body">An idle peer wakes into a turn. A busy omp peer receives the message as an aside, which does not interrupt its running tool batch; a busy pi peer is steered.</p></div>
+        <div class="vis whole"><pre class="code" aria-label="One session asking another through peers and peer_send"><s>you</s>
+<em>ask @be-audio whether the migration landed</em>
+
+<s>agent</s>
+<b>peers</b> filter="audio"
+<s>  → find the exact callsign</s>
+<b>peer_send</b> to="be-audio" message="…"
+<s>  → a real prompt in that session</s>
+
+<s>peer message from</s> <em>be-audio</em>
+<s>  its reply arrives here</s></pre></div>
+      </section>
+
+      <section class="panel flip" id="collective" data-reveal>
+        <div class="txt"><span class="hl-tag">/collective</span><h2 class="hl-h2">See who's online, without spending a turn.</h2>
+          <p class="hl-body"><code>/collective</code> opens a panel along the bottom of the screen, over the editor, with the transcript still visible above it: one row per session. <code>tab</code> switches to full screen, with contacts, others and offline callsigns in sections and a detail column.</p>
+          <p class="hl-body"><code>enter</code> opens the thread with that peer: every message both ways, each tagged with what happened to it, and a composer. It reads the collective from disk every 2 s; opening it costs no model turn.</p></div>
+        <div class="vis whole"><pre class="code" aria-label="The collective's sessions: contacts, others, offline"><s>collective · default</s>
+
+<s>contacts</s>
+<em>be-audio</em>       idle         be-audio/
+
+<s>others</s>
+<em>be-audio-002</em>   <b>working</b>      be-audio/
+<em>web-app-001</em>    quiet 12m    web-app/
+
+<s>offline</s>
+<s>be-audio-003   offline 2h   be-audio/</s>
+
+<s>↑↓ select · enter thread · / filter
+c contacts · y copy callsign
+tab full screen · esc close</s></pre></div>
+      </section>
+
+      <section class="panel" id="callsigns" data-reveal>
+        <div class="txt"><span class="hl-tag">Callsigns</span><h2 class="hl-h2">An address that stays put.</h2>
+          <p class="hl-body">Unnamed sessions are numbered by directory: the first in <code>be-audio/</code> is <code>be-audio-001</code>, the next <code>be-audio-002</code>. <code>/rename</code> or <code>/callsign</code> chooses one.</p>
+          <p class="hl-body">A callsign belongs to its session, not its process. When a session exits its callsign stays reserved for 7 days: a message to it is answered “offline” instead of reaching someone else, and resuming the session takes it back. No two sessions in a collective ever share one.</p></div>
+        <div class="vis whole"><pre class="code" aria-label="How callsigns are numbered and reserved"><s>~/work/be-audio</s>
+
+<b>start</b>    <em>be-audio-001</em>  <em>be-audio-002</em>
+         <em>be-audio-003</em>
+<b>close</b>    be-audio-002
+<s>         reserved for its session, 7 days</s>
+<b>start</b>    <em>be-audio-004</em>
+<b>resume</b>   <em>be-audio-002</em>
+<s>         takes it back</s>
+
+<b>/rename</b> be-audio
+<s>  saved as the session title</s>
+<b>/callsign</b> be-audio
+<s>  callsign only</s></pre></div>
+      </section>
+
+      <div class="sec-head" id="rules" data-reveal><p class="hl-eyebrow">Three rules</p><h2 class="hl-h2">Quiet until asked.</h2></div>
+      <div class="pd-cards" data-reveal>
+        <div class="hl-card pd-card"><span class="n">01</span><h3 class="hl-h3">Scoped by omp profile</h3>
+          <p class="hl-body">Sessions started with <code>omp --profile &lt;name&gt;</code> form their own collective; they never see sessions in the default profile, and vice versa. pi has no profiles, so pi sessions join <code>default</code>.</p></div>
+        <div class="hl-card pd-card"><span class="n">02</span><h3 class="hl-h3">Silent</h3>
+          <p class="hl-body">Starting or closing a session notifies nobody. Nothing is added to prompts. A session finds out who is online only when it asks (<code>peers</code>, <code>/collective</code>).</p></div>
+        <div class="hl-card pd-card"><span class="n">03</span><h3 class="hl-h3">Need-to-know</h3>
+          <p class="hl-body">A session's contacts are the peers it has messaged or heard from. Only those show in its footer chip, and they are remembered per session across resume.</p></div>
+      </div>
+
+      <section class="panel flip" id="cli" data-reveal>
+        <div class="txt"><span class="hl-tag">CLI · Tern block</span><h2 class="hl-h2">Send from outside any session.</h2>
+          <p class="hl-body">The <code>agent-collective</code> CLI lists the collective, sends a message and reads a session's thread. It runs under node ≥ 22 or bun. <code>send</code> delivers as a person, not a session: the peer is told the message came from the user and to answer in its own pane.</p>
+          <p class="hl-body">The Tern block puts the same list beside your agent panes: who is working, idle, quiet, waiting for input or offline, a thread view, a composer that sends through the CLI, and <b>Go to pane</b>.</p></div>
+        <div class="vis whole"><pre class="code" aria-label="agent-collective CLI usage"><s>$</s> agent-collective <b>list</b>
+    [--profile P] [--json]
+
+<s>$</s> agent-collective <b>send</b>
+    [--profile P] [--from LABEL]
+    &lt;callsign&gt; &lt;message…&gt;
+
+<s>$</s> agent-collective <b>thread</b>
+    [--profile P] --session &lt;id&gt;
+    [--peer &lt;callsign&gt;] [--json]
+
+<s>exit codes</s>
+<em>0</em>  delivered
+<em>2</em>  unknown or offline callsign
+<em>1</em>  any other failure</pre></div>
+      </section>
+
+      <div class="sec-head" id="how" data-reveal><p class="hl-eyebrow">How it works</p><h2 class="hl-h2">Files and sockets on your machine.</h2></div>
+      <div class="pd-cards four" data-reveal>
+        <div class="hl-card pd-card"><h3 class="hl-h3">Same machine only</h3>
+          <p class="hl-body">Each process writes a record (0600) under <code>~/.agent-collective/&lt;profile&gt;/</code> and listens on a Unix socket beside it. No heartbeat loop; no process reads another's record until a tool asks.</p></div>
+        <div class="hl-card pd-card"><h3 class="hl-h3">Per-session state</h3>
+          <p class="hl-body">Callsign, <code>/callsign</code> override and contacts per session, plus its last 500 messages: time, peer, direction, hop, outcome, text.</p></div>
+        <div class="hl-card pd-card"><h3 class="hl-h3">Chains stop at 4 hops</h3>
+          <p class="hl-body">Every message carries its distance from the human prompt that started the chain; past the limit, delivery is refused with an explicit error. Mutual wake is a loop (A wakes B, B's turn wakes A) that no transport-level guard would catch.</p></div>
+        <div class="hl-card pd-card"><h3 class="hl-h3">Bursts become one wake</h3>
+          <p class="hl-body">Messages from one peer arriving within 400 ms are delivered as a single numbered batch, so N messages cost one turn rather than N.</p></div>
+      </div>
+
+      <div class="sec-head" id="install" data-reveal><p class="hl-eyebrow">Install</p><h2 class="hl-h2">omp, pi and Tern.</h2>
+        <p class="hl-lead">Restart each session you want reachable: extensions load at session start.</p></div>
+      <div class="pd-install" data-reveal>
+        <div class="hl-card pd-host"><h3 class="hl-h3">omp <span>extension</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>omp plugin install @horizonloop/agent-collective</code><button type="button" data-copy="omp plugin install @horizonloop/agent-collective">Copy</button></div>
+          <p class="hl-body">Once per extra profile:</p>
+          <div class="pd-line"><code>omp --profile &lt;name&gt; plugin install @horizonloop/agent-collective</code><button type="button" data-copy="omp --profile &lt;name&gt; plugin install @horizonloop/agent-collective">Copy</button></div></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">pi <span>extension</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>pi install npm:@horizonloop/agent-collective</code><button type="button" data-copy="pi install npm:@horizonloop/agent-collective">Copy</button></div>
+          <p class="hl-body">pi has no profiles, so pi sessions join the <code>default</code> collective.</p></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Tern <span>block</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>tern plugin install github.com/horizon-loop/agent-collective/tern</code><button type="button" data-copy="tern plugin install github.com/horizon-loop/agent-collective/tern">Copy</button></div>
+          <p class="hl-body">The block runs the agent-collective CLI, so agent-collective itself must be installed. It runs the CLI with bun or Node 22.18+. Open it from the command palette (⌘K) → <b>New Collective block</b>.</p></div></div>
+      </div>
+      <p class="pd-notes"><b>Install it one way only.</b> Two copies loaded in one process means two nodes per session: two records and two sockets.</p>
+
+      <section class="pd-close" data-reveal>
+        <div><p class="hl-eyebrow">Open source · MIT</p><h2 class="hl-h2">Building something for agents?</h2>
+          <div class="pd-links">
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/agent-collective">GitHub</a>
+            <a class="hl-btn sm" href="https://www.npmjs.com/package/@horizonloop/agent-collective">npm · agent-collective</a>
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/agent-collective/blob/main/LICENSE">MIT license</a>
+          </div>
+          <p class="sign">Agent Collective is a HorizonLoop project.</p></div>
+        <div class="hl-actions"><a class="hl-btn primary" href="/contact/">Start a project <span class="arr" aria-hidden="true">→</span></a></div>
+      </section>
+    </div>
+  </main>
+  <!-- @footer -->
+</body>
+</html>

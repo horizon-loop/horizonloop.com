@@ -1,10 +1,13 @@
-# Builds the site with Vite and publishes dist/ to GitHub Pages on every push to main.
+# Builds the site with Vite and publishes dist/ to GitHub Pages on every push to main. CRISP's site
+# (horizon-loop/crisp, web/) is copied in at /products/crisp/; the hourly run redeploys only when CRISP has a new commit.
 name: Deploy
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
 
 permissions:
   contents: read
@@ -16,10 +19,32 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      stale: ${{ steps.cmp.outputs.stale }}
+    steps:
+      - id: cmp
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "stale=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          head=$(gh api repos/horizon-loop/crisp/commits/main -q .sha)
+          live=$(curl -fsS https://horizonloop.com/products/crisp/crisp-sha.txt || true)
+          echo "crisp main $head, live $live"
+          [ "$head" = "$live" ] && echo "stale=false" >> "$GITHUB_OUTPUT" || echo "stale=true" >> "$GITHUB_OUTPUT"
+
   build:
+    needs: check
+    if: needs.check.outputs.stale == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: horizon-loop/crisp
+          path: _crisp
+      - run: sh scripts/sync-crisp.sh _crisp
       - uses: actions/setup-node@v7
         with:
           node-version: 22
