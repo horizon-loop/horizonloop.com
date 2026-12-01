@@ -1,0 +1,61 @@
+<style>
+.ac { padding: 64px var(--pad) 72px; }
+.ac .rows { display: grid; gap: 26px; margin-top: 40px; }
+.ac .row { display: grid; grid-template-columns: 220px repeat(4, 1fr); gap: 16px; align-items: stretch; }
+.ac .lbl h3 { margin: 6px 0 8px; font: 500 22px/1.15 var(--sans); letter-spacing: -.02em; }
+.ac .lbl p { margin: 0; color: var(--muted); font-size: 14px; line-height: 22px; }
+.ac .rec { font: 500 10px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #0b0918; background: #fff; border-radius: 999px; padding: 5px 8px; }
+.mini { height: 200px; border-radius: 18px; border: 1px solid var(--line); padding: 22px; display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; }
+.mini .pmark { font-size: 56px; }
+.mini > b { font: 500 20px/1 var(--sans); letter-spacing: -.02em; }
+.mini .chip { align-self: flex-start; font-size: 12px; padding: 7px 11px; }
+.ac .heads { display: grid; grid-template-columns: 220px repeat(4, 1fr); gap: 16px; }
+.ac .heads span { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); }
+</style>
+<div class="ac" data-bd="accents">
+  <p class="hl-eyebrow">Accent schemes</p><h1 class="hl-h2">One space, a different light for each tool.</h1>
+  <p class="hl-lead" style="margin-top:16px">Space black, Geist and the HorizonLoop endorsement stay the same everywhere. Only each tool's accent changes: the light in its mark, its horizon and its numbers.</p>
+  <div class="rows">
+    <div class="heads"><span></span><span>HorizonUI</span><span>CRISP</span><span>Agent Cache Meter</span><span>Agent Collective</span></div>
+
+    <div class="row studio" data-bd="scheme-violet">
+      <div class="lbl"><span class="hl-mono">Today</span><h3>One light</h3><p>Every tool in the studio's violet. Calm and unmistakably ours; the tools blur together.</p></div>
+      <div class="mini space p-hl" style="--rise:30px"><i class="horizon"></i><span class="pmark" data-pmark="hui"></span><b>HorizonUI</b><span class="chip"><b>128</b> components</span></div>
+      <div class="mini space p-hl" style="--rise:30px"><i class="horizon"></i><span class="pmark" data-pmark="crisp"></span><b>CRISP</b><span class="chip"><b>−47%</b> tokens</span></div>
+      <div class="mini space p-hl" style="--rise:30px"><i class="horizon"></i><span class="pmark" data-pmark="meter"></span><b>Agent Cache Meter</b><span class="chip"><b>99.6%</b> hit rate</span></div>
+      <div class="mini space p-hl" style="--rise:30px"><i class="horizon"></i><span class="pmark" data-pmark="collective"></span><b>Agent Collective</b><span class="chip"><b>@callsign</b></span></div>
+    </div>
+
+    <div class="row" data-bd="scheme-stars">
+      <div class="lbl"><span class="hl-mono">Option</span><h3>Star classes</h3><p>Each tool lit like a star of a different temperature: blue-white, orange, red. HorizonUI keeps its sunrise.</p></div>
+      <div class="mini space" style="--rise:30px;--a0:#2A1F6E;--a1:#6F6CF6;--a2:#B45CF0;--a3:#F4A94A"><i class="horizon"></i><span class="pmark" data-pmark="hui"></span><b>HorizonUI</b><span class="chip"><b>128</b> components</span></div>
+      <div class="mini space" style="--rise:30px;--a0:#0B2A5C;--a1:#3B82F6;--a2:#9CC9FF;--a3:#FFFFFF"><i class="horizon"></i><span class="pmark" data-pmark="crisp"></span><b>CRISP</b><span class="chip"><b>−47%</b> tokens</span></div>
+      <div class="mini space" style="--rise:30px;--a0:#4A1A00;--a1:#F97316;--a2:#FFB27A;--a3:#FFF4E8"><i class="horizon"></i><span class="pmark" data-pmark="meter"></span><b>Agent Cache Meter</b><span class="chip"><b>99.6%</b> hit rate</span></div>
+      <div class="mini space" style="--rise:30px;--a0:#4A0616;--a1:#F43F5E;--a2:#FF9AAE;--a3:#FFF0F3"><i class="horizon"></i><span class="pmark" data-pmark="collective"></span><b>Agent Collective</b><span class="chip"><b>@callsign</b></span></div>
+    </div>
+
+    <div class="row" data-bd="scheme-green" style="--a0:#04291F;--a1:#10C98F;--a2:#5CFFC8;--a3:#F0FFF9">
+      <div class="lbl"><span class="hl-mono">Option</span><h3>Space green</h3><p>Every tool in one aurora green, the oxygen glow of a nebula. One family colour that still sets the tools apart from the violet studio.</p></div>
+      <div class="mini space" style="--rise:30px"><i class="horizon"></i><span class="pmark" data-pmark="hui"></span><b>HorizonUI</b><span class="chip"><b>128</b> components</span></div>
+      <div class="mini space" style="--rise:30px"><i class="horizon"></i><span class="pmark" data-pmark="crisp"></span><b>CRISP</b><span class="chip"><b>−47%</b> tokens</span></div>
+      <div class="mini space" style="--rise:30px"><i class="horizon"></i><span class="pmark" data-pmark="meter"></span><b>Agent Cache Meter</b><span class="chip"><b>99.6%</b> hit rate</span></div>
+      <div class="mini space" style="--rise:30px"><i class="horizon"></i><span class="pmark" data-pmark="collective"></span><b>Agent Collective</b><span class="chip"><b>@callsign</b></span></div>
+    </div>
+
+    <div class="row" data-bd="scheme-heritage">
+      <div class="lbl"><span class="rec">Your pick</span><h3>Heritage</h3><p>Each tool keeps the colour it had: CRISP's blue, Collective's lime, HorizonUI's sunrise; the meter gets amber. The other screens use it.</p></div>
+      <div class="mini space" style="--rise:30px;--a0:#2A1F6E;--a1:#6F6CF6;--a2:#B45CF0;--a3:#F4A94A"><i class="horizon"></i><span class="pmark" data-pmark="hui"></span><b>HorizonUI</b><span class="chip"><b>128</b> components</span></div>
+      <div class="mini space" style="--rise:30px;--a0:#062A5E;--a1:#0A7CF6;--a2:#7CC0FF;--a3:#FFFFFF"><i class="horizon"></i><span class="pmark" data-pmark="crisp"></span><b>CRISP</b><span class="chip"><b>−47%</b> tokens</span></div>
+      <div class="mini space" style="--rise:30px;--a0:#4A2600;--a1:#F08A00;--a2:#FFC857;--a3:#FFF8E6"><i class="horizon"></i><span class="pmark" data-pmark="meter"></span><b>Agent Cache Meter</b><span class="chip"><b>99.6%</b> hit rate</span></div>
+      <div class="mini space" style="--rise:30px;--a0:#1F3D06;--a1:#6CC51E;--a2:#B2FF57;--a3:#F4FFE4"><i class="horizon"></i><span class="pmark" data-pmark="collective"></span><b>Agent Collective</b><span class="chip"><b>@callsign</b></span></div>
+    </div>
+
+    <div class="row" data-bd="scheme-spectrum">
+      <div class="lbl"><span class="hl-mono">Option</span><h3>Spectrum</h3><p>Cool and bright: mint, amber and cyan, all far from the violet. Most contrast; the least "space".</p></div>
+      <div class="mini space" style="--rise:30px;--a0:#2A1F6E;--a1:#6F6CF6;--a2:#B45CF0;--a3:#F4A94A"><i class="horizon"></i><span class="pmark" data-pmark="hui"></span><b>HorizonUI</b><span class="chip"><b>128</b> components</span></div>
+      <div class="mini space" style="--rise:30px;--a0:#053B2C;--a1:#10B981;--a2:#5EF2B8;--a3:#F0FFF8"><i class="horizon"></i><span class="pmark" data-pmark="crisp"></span><b>CRISP</b><span class="chip"><b>−47%</b> tokens</span></div>
+      <div class="mini space" style="--rise:30px;--a0:#4A2600;--a1:#F08A00;--a2:#FFC857;--a3:#FFF8E6"><i class="horizon"></i><span class="pmark" data-pmark="meter"></span><b>Agent Cache Meter</b><span class="chip"><b>99.6%</b> hit rate</span></div>
+      <div class="mini space" style="--rise:30px;--a0:#032F45;--a1:#0EA5E9;--a2:#67E8F9;--a3:#F0FDFF"><i class="horizon"></i><span class="pmark" data-pmark="collective"></span><b>Agent Collective</b><span class="chip"><b>@callsign</b></span></div>
+    </div>
+  </div>
+</div>

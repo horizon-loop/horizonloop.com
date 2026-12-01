@@ -1,0 +1,42 @@
+<style>
+.cs { min-height: 900px; }
+.cs nav { display: flex; align-items: center; gap: 28px; padding: 26px var(--pad); }
+.cs nav .brand { display: flex; align-items: center; gap: 12px; font: 600 20px/1 var(--sans); letter-spacing: -.02em; }
+.cs nav .brand .pmark { font-size: 30px; }
+.cs nav a { color: var(--muted); font-size: 15px; } .cs nav .sp { flex: 1; }
+.cs .hero { display: grid; grid-template-columns: 1fr 520px; gap: 64px; padding: 70px var(--pad) 0; align-items: start; }
+.cs h1 { font: 500 80px/.98 var(--sans); letter-spacing: -.045em; margin: 0; }
+.cs .lead { font: 400 21px/33px var(--sans); color: var(--muted); margin: 26px 0 0; max-width: 31em; }
+.cs .cmd { margin-top: 34px; display: flex; gap: 12px; align-items: center; }
+.cs .cmd code { font: 500 16px/1 var(--mono); color: var(--fg); border: 1px solid var(--line-2); background: rgb(11 9 24 / .8); border-radius: 14px; padding: 18px 20px; }
+.cs .cmd code b { color: var(--c2); font-weight: 500; }
+.cs .stats { display: grid; grid-template-columns: repeat(4, auto); gap: 40px; margin-top: 54px; justify-content: start; }
+.cs .stats b { display: block; font: 500 46px/1 var(--sans); letter-spacing: -.04em; } .cs .stats span { font: 500 12px/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--subtle); }
+.cs .rules { margin-top: 18px; }
+</style>
+<div class="cs space p-crisp" data-bd="crisp-site" style="--rise:130px">
+  <i class="horizon"></i>
+  <nav data-bd="nav"><span class="brand"><span class="pmark" data-pmark="crisp"></span>CRISP</span><span class="sp"></span>
+    <a data-bd="nav-protocol">Protocol</a><a data-bd="nav-benchmark">Benchmark</a><a data-bd="nav-install">Install</a><a data-bd="nav-github">GitHub</a>
+    <a class="hl-btn primary" data-bd="nav-add">Add to Claude <span aria-hidden="true">→</span></a></nav>
+  <section class="hero">
+    <div>
+      <p class="hl-eyebrow">A writing protocol for LLMs</p>
+      <h1 data-bd="headline">Say the useful thing once, <span class="hl-glow-text">then stop.</span></h1>
+      <p class="lead" data-bd="lead">Ten checkable rules that make answers read like an engineer wrote them. Use it as a Claude skill, a slash command, or a system prompt for any model.</p>
+      <div class="cmd" data-bd="install"><code><b>$</b> claude plugins marketplace add horizon-loop/crisp</code><a class="hl-btn" data-bd="copy">Copy</a></div>
+      <div class="stats" data-bd="stats">
+        <div><b class="glow">−47%</b><span>tokens vs baseline</span></div><div><b>21/30</b><span>blind pairings won</span></div>
+        <div><b>97%</b><span>facts kept</span></div><div><b>−30%</b><span>tokens vs ASD-STE100</span></div></div>
+    </div>
+    <div class="term" data-bd="before-after">
+      <div class="bar"><i></i><i></i><i></i>&nbsp;Before · 43 words</div>
+      <pre><s>Great question! There are a few different ways you could approach this, but generally speaking, the best option in most cases would probably be to look into using a connection pool. I hope this helps, let me know if you have any questions!</s></pre>
+      <div class="bar" style="border-top:1px solid var(--line)"><i style="background:var(--c2)"></i>&nbsp;CRISP · 16 words · −63%</div>
+      <pre><em>Use a connection pool. Opening a connection per request exhausts the database's connection limit under load.</em></pre>
+      <div class="bar rules" style="border-top:1px solid var(--line)">1 Answer first · 2 Say it once · … · 10 Stop</div>
+    </div>
+  </section>
+  <div style="position:absolute;left:var(--pad);right:var(--pad);bottom:34px;display:flex;justify-content:space-between" data-bd="footer">
+    <span class="hl-mono">crisp.horizonloop.com · MIT</span><span class="endorse">a&nbsp;<span class="hl-logo"></span>&nbsp;project</span></div>
+</div>

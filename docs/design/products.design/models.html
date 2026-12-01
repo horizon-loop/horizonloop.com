@@ -1,0 +1,61 @@
+<style>
+.md { padding: 64px var(--pad) 72px; }
+.md .heads, .md .row { display: grid; grid-template-columns: 170px repeat(3, 1fr); gap: 18px; }
+.md .heads { margin-top: 40px; align-items: end; }
+.md .heads div h3 { margin: 6px 0 6px; font: 500 22px/1.15 var(--sans); letter-spacing: -.02em; }
+.md .heads div p { margin: 0; color: var(--muted); font-size: 14px; line-height: 22px; }
+.md .rows { display: grid; gap: 18px; margin-top: 22px; }
+.md .row > span { align-self: center; font: 500 11px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); }
+.md .rec { font: 500 10px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #0b0918; background: #fff; border-radius: 999px; padding: 5px 8px; }
+.cell { position: relative; height: 210px; border-radius: 18px; border: 1px solid var(--line); overflow: hidden; }
+/* Endorsed: own mark, own light, signed small. */
+.en { padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+.en .pmark { font-size: 54px; } .en > b { font: 500 22px/1 var(--sans); letter-spacing: -.02em; }
+.cell .sig { position: absolute; right: 18px; top: 20px; } .cell .sig .endorse { font-size: 11px; } .cell .sig .endorse .hl-logo { height: 11px; }
+/* Branded house: the studio mark and violet for every product; the product is a name after a slash. */
+.bh { padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+.bh .lock { display: flex; align-items: center; gap: 10px; font: 500 22px/1 var(--sans); letter-spacing: -.02em; }
+.bh .lock [data-mark] { width: 46px; height: 46px; display: inline-grid; } .bh .lock [data-mark] svg { width: 100%; height: 100%; }
+.bh .lock i { font-style: normal; color: var(--subtle); font-weight: 400; }
+.bh small { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+/* Independent: each keeps today's look; only a thin bar says whose it is. */
+.ind .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 30px; display: flex; align-items: center; padding: 0 14px; background: rgb(5 4 11 / .92); border-top: 1px solid var(--line); }
+.ind .bar .endorse { font-size: 10px; } .ind .bar .endorse .hl-logo { height: 10px; }
+.ind.crisp { background: #fff; display: grid; place-items: center; } .ind.crisp img { height: 170px; margin-top: -26px; }
+.ind.coll { background: #0b0d0e; display: grid; place-items: center; } .ind.coll img { height: 188px; margin-top: -24px; }
+.ind.gh { background: #fff; color: #1f2328; padding: 26px; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+.ind.gh .o { font-size: 15px; color: #59636e; } .ind.gh .n { font-size: 27px; font-weight: 600; margin-top: 4px; } .ind.gh p { font-size: 13px; color: #59636e; margin: 12px 0 0; line-height: 19px; }
+.ind.hui { background: #0e0f12; padding: 22px; display: flex; flex-direction: column; gap: 12px; } .ind.hui .pmark { font-size: 54px; }
+.ind.hui b { font: 600 22px/1 var(--sans); }
+</style>
+<div class="md" data-bd="models">
+  <p class="hl-eyebrow">Brand model</p><h1 class="hl-h2">Three ways the products can wear the name.</h1>
+  <div class="heads">
+    <span></span>
+    <div data-bd="head-endorsed"><span class="rec">Your pick</span><h3>Endorsed family</h3><p>Own mark, own light; HorizonLoop signs it.</p></div>
+    <div class="studio" data-bd="head-house"><span class="hl-mono">Option</span><h3>Branded house</h3><p>HorizonLoop's mark and violet; the product is a name.</p></div>
+    <div data-bd="head-independent"><span class="hl-mono">Option</span><h3>Independent</h3><p>Today's looks, plus a thin signature bar.</p></div>
+  </div>
+  <div class="rows">
+    <div class="row" data-bd="row-hui"><span>HorizonUI</span>
+      <div class="cell space en p-hui" style="--rise:26px"><i class="horizon"></i><span class="pmark" data-pmark="hui"></span><b>HorizonUI</b><span class="sig"><span class="endorse">a&nbsp;<span class="hl-logo"></span>&nbsp;project</span></span></div>
+      <div class="cell space bh p-hl studio quiet" style="--rise:26px"><i class="horizon"></i><span class="lock"><span data-mark></span>HorizonLoop <i>/</i> UI</span><small>design system</small></div>
+      <div class="cell ind hui p-hui"><span class="pmark" data-pmark="hui"></span><b>HorizonUI</b><span class="hl-mono">horizonui.dev today</span><span class="bar"><span class="endorse">a&nbsp;<span class="hl-logo"></span>&nbsp;project</span></span></div>
+    </div>
+    <div class="row" data-bd="row-crisp"><span>CRISP</span>
+      <div class="cell space en p-crisp" style="--rise:26px"><i class="horizon"></i><span class="pmark" data-pmark="crisp"></span><b>CRISP</b><span class="sig"><span class="endorse">a&nbsp;<span class="hl-logo"></span>&nbsp;project</span></span></div>
+      <div class="cell space bh p-hl studio quiet" style="--rise:26px"><i class="horizon"></i><span class="lock"><span data-mark></span>HorizonLoop <i>/</i> CRISP</span><small>writing protocol</small></div>
+      <div class="cell ind crisp"><img src="crisp-logo-original.png" alt="CRISP's current logo: navy bubble, blue lines, navy wordmark"><span class="bar"><span class="endorse">a&nbsp;<span class="hl-logo"></span>&nbsp;project</span></span></div>
+    </div>
+    <div class="row" data-bd="row-meter"><span>Agent Cache Meter</span>
+      <div class="cell space en p-meter" style="--rise:26px"><i class="horizon"></i><span class="pmark" data-pmark="meter"></span><b>Agent Cache Meter</b><span class="sig"><span class="endorse">a&nbsp;<span class="hl-logo"></span>&nbsp;project</span></span></div>
+      <div class="cell space bh p-hl studio quiet" style="--rise:26px"><i class="horizon"></i><span class="lock"><span data-mark></span>HorizonLoop <i>/</i> Cache Meter</span><small>agent tooling</small></div>
+      <div class="cell ind gh"><div class="o">horizon-loop/</div><div class="n">agent-cache-meter</div><p>Prompt-cache meter for omp: hits, writes, expiry countdown and what to do when it goes cold.</p><span class="bar"><span class="endorse">a&nbsp;<span class="hl-logo"></span>&nbsp;project</span></span></div>
+    </div>
+    <div class="row" data-bd="row-collective"><span>Agent Collective</span>
+      <div class="cell space en p-collective" style="--rise:26px"><i class="horizon"></i><span class="pmark" data-pmark="collective"></span><b>Agent Collective</b><span class="sig"><span class="endorse">a&nbsp;<span class="hl-logo"></span>&nbsp;project</span></span></div>
+      <div class="cell space bh p-hl studio quiet" style="--rise:26px"><i class="horizon"></i><span class="lock"><span data-mark></span>HorizonLoop <i>/</i> Collective</span><small>agent interface</small></div>
+      <div class="cell ind coll"><img src="collective-original.svg" alt="Agent Collective's current logo: lime and charcoal cube, chrome wordmark"><span class="bar"><span class="endorse">a&nbsp;<span class="hl-logo"></span>&nbsp;project</span></span></div>
+    </div>
+  </div>
+</div>

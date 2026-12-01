@@ -1,0 +1,27 @@
+<style>
+.wk { padding: 80px var(--pad) 96px; }
+.wk .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 48px; }
+.poster { height: 100%; display: grid; place-items: center; align-content: center; gap: 16px; padding-bottom: 34px; }
+.poster .pmark { font-size: 84px; }
+.poster .pn { font: 500 24px/1 var(--sans); letter-spacing: -.03em; }
+.wk .hl-shot { aspect-ratio: 4 / 3; } .wk .hl-shot.space { --rise: 30px !important; }
+.wk .hl-split { flex-direction: column; align-items: flex-start; gap: 8px; }
+.wk .hl-meta .endorse { margin-top: 18px; font-size: 11px; } .wk .hl-meta .endorse .hl-logo { height: 12px; } .wk .hl-meta .endorse [data-mark] { width: 14px; height: 14px; }
+</style>
+<div class="wk" data-bd="work">
+  <p class="hl-eyebrow">Work · our own products</p><h2 class="hl-h2">The kit, and the tools we built with it.</h2>
+  <div class="grid">
+    <a class="hl-card" data-bd="card-hui"><div class="hl-shot space p-hui" style="--rise:46px"><i class="horizon"></i><div class="poster"><span class="pmark" data-pmark="hui"></span><span class="pn">HorizonUI</span></div></div>
+      <div class="hl-meta"><div class="hl-split"><span class="hl-tag">Design system · 2026</span><span class="hl-mono">horizonui.dev</span></div>
+        <h3 class="hl-h3" style="margin-top:10px">One kit, every surface</h3><p class="hl-body">128 React components for IDEs and agent consoles, plus Rust GPUI, Compose and SwiftUI.</p></div></a>
+    <a class="hl-card" data-bd="card-crisp"><div class="hl-shot space p-crisp" style="--rise:46px"><i class="horizon"></i><div class="poster"><span class="pmark" data-pmark="crisp"></span><span class="pn">CRISP</span></div></div>
+      <div class="hl-meta"><div class="hl-split"><span class="hl-tag">Claude plugin · 2026</span><span class="hl-mono">crisp.horizonloop.com</span></div>
+        <h3 class="hl-h3" style="margin-top:10px">Say it once, then stop</h3><p class="hl-body">A writing protocol as a Claude skill: 47% fewer tokens, 21 of 30 blind pairings won.</p></div></a>
+    <a class="hl-card" data-bd="card-meter"><div class="hl-shot space p-meter" style="--rise:46px"><i class="horizon"></i><div class="poster"><span class="pmark" data-pmark="meter"></span><span class="pn">Agent Cache Meter</span></div></div>
+      <div class="hl-meta"><div class="hl-split"><span class="hl-tag">Agent tooling · 2026</span><span class="hl-mono">omp · Claude Code</span></div>
+        <h3 class="hl-h3" style="margin-top:10px">Know before the cache goes cold</h3><p class="hl-body">Hit rate, the countdown to expiry, and what /compact saves once it expires.</p></div></a>
+    <a class="hl-card" data-bd="card-collective"><div class="hl-shot space p-collective" style="--rise:46px"><i class="horizon"></i><div class="poster"><span class="pmark" data-pmark="collective"></span><span class="pn">Agent Collective</span></div></div>
+      <div class="hl-meta"><div class="hl-split"><span class="hl-tag">Agent interface · 2026</span><span class="hl-mono">omp · pi</span></div>
+        <h3 class="hl-h3" style="margin-top:10px">Sessions that talk to each other</h3><p class="hl-body">Every running agent sees the others by callsign and can ask one what it knows.</p></div></a>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+<div class="card space p-meter" data-bd="card" style="--rise:130px">
+  <i class="horizon"></i>
+  <div>
+    <div class="id" data-bd="identity"><span class="pmark" data-pmark="meter"></span><h1 class="name">Agent Cache Meter</h1></div>
+    <p class="tag" data-bd="tagline">Know before your prompt cache goes cold.</p>
+    <p class="sub" data-bd="sub">Hit rate, the countdown to expiry, and what /compact saves once it expires. For omp and Claude Code.</p>
+    <div class="chips" data-bd="stats"><span class="chip"><b>99.6%</b> hit rate</span><span class="chip"><b>4:33</b> left</span><span class="chip">omp · Claude Code · Tern</span></div>
+  </div>
+  <div class="term" data-bd="meter">
+    <div class="bar"><i></i><i></i><i></i>&nbsp;omp · cache</div>
+    <pre><em>cache</em> <span class="ok">warm</span>  read <em>96.2k</em> · write 380
+hit rate <b>━━━━━━━━━━━━━━</b> <em>99.6%</em> | <em>4:33</em>
+
+<s>an hour later</s>
+<em>cache</em> <span class="warn">cold</span>  rebuild 96.6k ≈ <em>$0.61</em>
+<b>&gt;</b> /cache
+<em>continue</em>   ≈ $0.61  rebuilds 96.6k
+<em>/compact</em>   ≈ $0.74  pays back in ~7 turns</pre>
+  </div>
+  <div class="foot"><span class="url" data-bd="url">github.com/horizon-loop/agent-cache-meter</span><span class="endorse" data-bd="endorse">a&nbsp;<span class="hl-logo"></span>&nbsp;project</span></div>
+</div>
