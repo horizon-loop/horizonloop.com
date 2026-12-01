@@ -159,6 +159,7 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
 .products.three { grid-template-columns: repeat(3, 1fr); padding: 0; }
 .sec-head { display: grid; gap: 16px; padding-top: 120px; }
 .sec-head + .runtimes { margin-top: 48px; }
+#horizonui { border-bottom: 0; padding-bottom: 48px; }   /* its platforms strip follows directly */
 .named { display: flex; align-items: center; gap: 18px; } .named img { width: 1em; height: 1em; flex: none; }
 .vis.card { aspect-ratio: 2 / 1; } .vis.card img { object-position: center; }
 .poster img { width: 84px; height: 84px; }
