@@ -147,6 +147,20 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
 .cases .big { grid-column: span 2; } .cases .big .hl-shot { aspect-ratio: 21 / 9; }
 .cases .hl-meta { display: grid; grid-template-columns: 1fr auto; gap: 6px 24px; align-items: start; }
 .cases .hl-meta > :nth-child(n+3) { grid-column: 1 / -1; }
+/* Our own products: each tile is lit by its product's light (the approved "Heritage" accents), over a horizon. */
+.products { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding: 32px 0 24px; }
+.products-head { grid-column: 1 / -1; }
+.p-hui { --a1: #6F6CF6; --a2: #B45CF0; } .p-crisp { --a1: #0A7CF6; --a2: #7CC0FF; }
+.p-meter { --a1: #F08A00; --a2: #FFC857; } .p-collective { --a1: #6CC51E; --a2: #B2FF57; }
+.products .hl-tag { color: var(--a2); }
+.cases .products .hl-shot.poster { aspect-ratio: 4 / 3; position: relative; isolation: isolate; display: grid; place-items: center; align-content: center;
+  gap: 16px; padding-bottom: 34px; background: var(--space); }
+.poster img { width: 84px; height: 84px; }
+.poster .pn { font: 500 22px/1 var(--sans); letter-spacing: -.03em; color: var(--fg); }
+.poster .horizon { position: absolute; z-index: -1; left: 50%; top: calc(100% - 30px); width: 520%; aspect-ratio: 1; border-radius: 50%;
+  transform: translateX(-50%); background: #000;
+  box-shadow: 0 0 0 1.5px rgb(255 255 255 / .85), 0 -2px 18px 2px var(--a2), 0 -10px 80px 12px var(--a1), 0 -40px 220px 40px color-mix(in oklab, var(--a1) 45%, transparent); }
+.products .hl-meta { grid-template-columns: 1fr; }
 .yours { display: grid; place-items: center; text-align: center; gap: 18px; padding: 56px 32px;
   background: radial-gradient(60% 70% at 50% 50%, rgb(92 33 212 / .3), transparent 70%), var(--ink); }
 .yours svg { width: 48px; height: 48px; color: #fff; }
@@ -193,6 +207,7 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
   .runtimes > div:nth-child(2), .runtimes > div:nth-child(4) { border-left: 0; } .runtimes > div:nth-child(n+2) { border-top: 1px solid var(--line); }
   .panel, .panel.flip { grid-template-columns: 1fr; gap: 40px; padding: 88px 0; } .panel.flip .vis { order: 0; }
   .hl-row { grid-template-columns: 56px 1fr 1.2fr 24px; }
+  .products { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 760px) {
   :root { --pad: 22px; }
@@ -221,6 +236,7 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
   .prod, .ai-grid { grid-template-columns: 1fr; margin-top: 40px; gap: 14px; }
   .ai-grid .code, .work-grid .code { font-size: 12px; line-height: 20px; padding: 20px; }
   .work-grid, .cases { grid-template-columns: 1fr; } .cases .big { grid-column: auto; } .cases .big .hl-shot { aspect-ratio: 16 / 11; }
+  .products { grid-template-columns: 1fr; }
   .hl-row { grid-template-columns: 36px 1fr 20px; padding: 18px 0; gap: 12px; } .hl-row .t { font-size: 19px; } .hl-row .d { display: none; }
   .close { padding-bottom: 64px; } .close .hl-actions { width: 100%; } .close .hl-actions .hl-btn { width: 100%; }
   .band-work { height: 460px; } .band-products { height: 560px; } .band-products .hl-wrap { top: 120px; }

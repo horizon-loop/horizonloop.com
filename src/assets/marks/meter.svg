@@ -1,0 +1,8 @@
+<svg viewBox="0 0 120 120" aria-label="meter" xmlns="http://www.w3.org/2000/svg"><defs>
+    <linearGradient id="pm2_l" x1="0" x2="1"><stop offset="0" stop-color="rgb(240, 138, 0)"></stop><stop offset="0.55" stop-color="rgb(255, 200, 87)"></stop><stop offset="1" stop-color="rgb(255, 248, 230)"></stop></linearGradient>
+    <radialGradient id="pm2_r"><stop offset="0" stop-color="rgb(255, 255, 255)"></stop><stop offset="0.45" stop-color="oklab(0.951512 0.00640494 0.0494175)"></stop><stop offset="0.75" stop-color="rgb(255, 200, 87)"></stop><stop offset="1" stop-color="rgb(240, 138, 0)"></stop></radialGradient>
+    <filter id="pm2_g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter></defs><circle cx="60" cy="60" r="44" fill="none" stroke="rgb(242, 240, 250)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".22" stroke-dasharray="207.3 276.5" transform="rotate(135 60 60)"></circle>
+      <circle cx="60" cy="60" r="44" fill="none" stroke="url(#pm2_l)" stroke-width="7" stroke-linecap="round" stroke-dasharray="150 276.5" transform="rotate(135 60 60)"></circle>
+      <circle cx="98.6" cy="38.9" r="7.5" fill="#fff" filter="url(#pm2_g)"></circle>
+      <circle cx="60" cy="60" r="13" fill="url(#pm2_r)" filter="url(#pm2_g)"></circle>
+      <path fill="none" stroke="rgb(242, 240, 250)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M60 60 L78 48"></path></svg>
