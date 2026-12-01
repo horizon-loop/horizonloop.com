@@ -121,7 +121,7 @@ export function createBlackHole(canvas, opts = {}) {
   const params = Object.assign({ dist: 26, incl: 0.1, yaw: 0, roll: 0, zoom: 1.6, shiftX: 0, shiftY: 0, fade: 1, glow: 1 }, opts.params);
   if (!gl) {
     canvas.style.background = 'radial-gradient(ellipse 40% 8% at 50% 50%, #fff 0, #6E8CFF 30%, #5C21D4 60%, transparent 75%), #05040B';
-    return { set(p) { Object.assign(params, p); }, frame() {}, destroy() {} };
+    return { set(p) { Object.assign(params, p); }, frame() {}, destroy() {}, shadow: () => null };
   }
   const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
     if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; };
@@ -162,6 +162,12 @@ export function createBlackHole(canvas, opts = {}) {
   return {
     set(p) { Object.assign(params, p); if (reduce) frame(); },
     frame,
+    // The shadow's outline on screen, in CSS px of the canvas: a ray leaves the camera at angle θ to the view axis
+    // with impact parameter b = dist·sin θ and falls in below b = 3√3/2; on screen |uv| = zoom·tan θ, in canvas heights.
+    shadow() {
+      const w = canvas.clientWidth, h = canvas.clientHeight, s = Math.min(.999, 2.598 / params.dist);
+      return { x: w / 2 + params.shiftX * h, y: h / 2 - params.shiftY * h, r: params.zoom * Math.tan(Math.asin(s)) * h };
+    },
     destroy() { cancelAnimationFrame(raf); io.disconnect(); },
   };
 }

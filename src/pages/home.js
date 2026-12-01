@@ -37,7 +37,7 @@ function frame() {
     : { dist: 30, incl: -.13, zoom: 1.9, yaw: .55, shiftX: .36, shiftY: .06 };
   const roll = (back > dive ? 15 : mix(15, 45, e)) * Math.PI / 180;
   bh.set({ ...(back > dive ? loop : fall), roll, fade: Math.max(dive, back) });
-  motes.set({ opacity: Math.max(dive, back) });   // the motes share the hole's scenes
+  motes.set({ opacity: Math.max(dive, back), hole: bh.shadow() });   // the motes share the hole's scenes
 
   const hero = 1 - smooth(0, .55, s);
   fading.forEach((el) => (el.style.opacity = hero));

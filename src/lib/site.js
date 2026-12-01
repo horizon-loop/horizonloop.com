@@ -31,10 +31,11 @@ const sprite = (rgb) => { const c = document.createElement('canvas'); c.width = 
   const g = x.createRadialGradient(16, 16, 0, 16, 16, 16); g.addColorStop(0, `rgba(${rgb},1)`); g.addColorStop(.18, `rgba(${rgb},.55)`);
   g.addColorStop(1, `rgba(${rgb},0)`); x.fillStyle = g; x.fillRect(0, 0, 32, 32); return c; };
 
-/** driftField(canvas, {count}) -> { set({opacity}) }: near-camera motes gliding in straight lines at constant speed,
- * nearer ones larger, brighter and faster, wrapping at the edges. One still frame under reduced motion. */
+/** driftField(canvas, {count, hole}) -> { set({opacity, hole}) }: near-camera motes gliding in straight lines at constant
+ * speed, nearer ones larger, brighter and faster, wrapping at the edges. `hole` ({x, y, r} in CSS px) hides motes inside
+ * the black hole's shadow, which nothing shows through. One still frame under reduced motion. */
 export function driftField(canvas, o = {}) {
-  const ctx = canvas.getContext('2d'), rand = mulberry(23), S = { count: 140, opacity: 1, ...o };
+  const ctx = canvas.getContext('2d'), rand = mulberry(23), S = { count: 140, opacity: 1, hole: null, ...o };
   const tints = ['255,255,255', '200,212,255', '140,160,255'].map(sprite);
   const dir = [-.94, .34];   // one heading for every mote: down and to the left
   const P = Array.from({ length: S.count }, () => {
@@ -47,10 +48,15 @@ export function driftField(canvas, o = {}) {
   const draw = (t) => {
     const dt = last ? Math.min(.05, (t - last) / 1000) : 0; last = t;
     ctx.clearRect(0, 0, w, h); ctx.globalCompositeOperation = 'lighter';
+    const H = S.hole;
     for (const p of P) {
       if (!reduceMotion) { p.x = (p.x + dir[0] * p.speed * dt / w + 1) % 1; p.y = (p.y + dir[1] * p.speed * dt / h + 1) % 1; }
-      ctx.globalAlpha = p.a * S.opacity;
-      ctx.drawImage(tints[p.tint], p.x * w - p.size / 2, p.y * h - p.size / 2, p.size, p.size);
+      const x = p.x * w, y = p.y * h;
+      // Hidden inside the shadow, fading back in across the starless band just outside it (b ≈ 2.6 to 3.1).
+      const vis = H ? Math.min(1, Math.max(0, (Math.hypot(x - H.x, y - H.y) - H.r) / (H.r * .2))) : 1;
+      if (vis <= 0) continue;
+      ctx.globalAlpha = p.a * S.opacity * vis;
+      ctx.drawImage(tints[p.tint], x - p.size / 2, y - p.size / 2, p.size, p.size);
     }
     ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
     if (!reduceMotion && S.opacity > .01) raf = requestAnimationFrame(draw);
