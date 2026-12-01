@@ -108,7 +108,8 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
 .js [data-reveal].in { opacity: 1; transform: none; }
 
 /* ---------- Home ---------- */
-.hero { position: relative; height: 100vh; min-height: 640px; }
+/* svh: on phones the hero fits the viewport with the browser bars shown, so its bottom button is never cut off. */
+.hero { position: relative; height: 100vh; height: 100svh; min-height: 640px; }
 .hero-title { margin: 0; }
 .hero-quote { position: absolute; right: var(--edge); bottom: 120px; width: min(36vw, 500px); height: auto; }
 /* Home only: the nav logo starts large in the hero and settles into the nav as you scroll (home.js drives it). */
@@ -196,7 +197,9 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
 @media (max-width: 760px) {
   :root { --pad: 22px; }
   body { font-size: 16px; line-height: 26px; }
-  .hl-nav { height: 64px; gap: 12px; } .hl-nav .hl-logo { height: 18px; } .is-home .hl-nav .hl-logo { height: 26px; } .hl-cta { display: none; }
+  /* Phones: the logo sits in the nav from the start, without the hero-to-nav transition. */
+  .hl-nav { height: 64px; gap: 12px; } .hl-nav .hl-logo, .is-home .hl-nav .hl-logo { height: 18px; will-change: auto; } .hl-cta { display: none; }
+  .hero { min-height: 540px; }
   .hl-burger { display: grid; place-content: center; gap: 5px; width: 40px; height: 40px; margin-left: auto; border-radius: 50%;
     border: 1px solid var(--line-2); background: rgb(255 255 255 / .03); cursor: pointer; }
   .hl-burger i { width: 16px; height: 1.5px; background: var(--fg); display: block; transition: transform .3s var(--ease); }

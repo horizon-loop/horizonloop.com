@@ -12,14 +12,16 @@ const dustEl = $('dust');
 const dust = dustRing(dustEl, phone.matches ? { count: 1200, radius: .44, cx: .5, cy: .3, paused: true } : { count: 2400, radius: .36, cx: .74, cy: .52, paused: true });
 const motes = driftField($('motes'), { count: phone.matches ? 70 : 140 });
 const fading = ['h-side', 'h-coords', 'h-cue', 'h-bot'].map($);
-// The nav logo opens large in the hero (top left) and settles into the nav over the first half screen of scroll.
+// The nav logo opens large in the hero (top left) and settles into the nav over the first half screen of scroll;
+// on phones it stays in the nav throughout.
 const logo = document.querySelector('.hl-nav .hl-logo');
 const logoHome = logo.parentElement;
 
 function placeLogo(s) {
+  if (phone.matches) { logo.style.transform = ''; return; }
   // The logo's real size is the hero size (CSS); it scales down to the nav size as you scroll. Scaling down keeps the
   // vector crisp, where scaling a small one up showed its pixels.
-  const t = smooth(0, .45, s), navH = phone.matches ? 18 : 22, heroTop = phone.matches ? 92 : 128;
+  const t = smooth(0, .45, s), navH = 22, heroTop = 128;
   const base = logoHome.getBoundingClientRect(), navBar = logo.closest('.hl-nav').offsetHeight, h = logo.offsetHeight;
   const top = mix(heroTop, (navBar - navH) / 2, t), k = mix(1, navH / h, t);
   logo.style.transform = `translateY(${top - base.top - (base.height - h) / 2}px) scale(${k})`;
@@ -30,7 +32,7 @@ function frame() {
   const closeS = $('close').getBoundingClientRect().top / vh;
   const e = smooth(0, 1.7, s), dive = 1 - smooth(1.25, 1.85, s), back = 1 - smooth(.15, 1, closeS);
   const fall = phone.matches
-    ? { dist: mix(30, 5.2, e), incl: mix(.12, .42, e), zoom: mix(1.15, .85, e), yaw: 0, shiftX: 0, shiftY: .02 }
+    ? { dist: mix(30, 5.2, e), incl: mix(.12, .42, e), zoom: mix(.78, .85, e), yaw: 0, shiftX: 0, shiftY: mix(.2, .02, e) }
     : { dist: mix(28, 5.2, e), incl: mix(.09, .42, e), zoom: mix(1.7, 1.05, e), yaw: 0, shiftX: 0, shiftY: 0 };
   const loop = phone.matches
     ? { dist: 30, incl: -.13, zoom: 1.3, yaw: .55, shiftX: .05, shiftY: .3 }
