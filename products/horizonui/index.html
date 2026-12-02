@@ -44,8 +44,31 @@
       </section>
 
       <div class="sec-head" id="built" data-reveal><p class="hl-eyebrow">Built with HorizonUI</p><h2 class="hl-h2">titan, a home AI server's console.</h2>
-        <p class="hl-lead">Two RTX 3090s serving a local model: GPU load, power and heat, VRAM cell by cell, every CPU thread and the health checks, live every two seconds. Stat cards, gauges, sparklines and tabs, all HorizonUI.</p></div>
-      <figure class="vis whole titan" data-reveal><img src="/src/assets/img/titan/titan.webp" width="1600" height="1800" alt="titan's overview: health, model, GPU power and uptime cards; two RTX 3090 cards with load, power and temperature gauges and VRAM grids; the host's CPU threads and memory" loading="lazy"></figure>
+        <p class="hl-lead">Two RTX 3090s serving a local model, watched live every two seconds. Each piece below is a part of titan's overview, cut out as it renders.</p></div>
+      <div class="tparts" data-reveal>
+        <div class="tvitals">
+          <figure class="tp"><img src="/src/assets/img/titan/vital-health.webp" width="572" height="212" alt="Health card: all normal, 17 of 17 checks, with a check ring" loading="lazy"></figure>
+          <figure class="tp"><img src="/src/assets/img/titan/vital-model.webp" width="572" height="212" alt="Model card: qwen3.8-27b serving on GPUStack" loading="lazy"></figure>
+          <figure class="tp"><img src="/src/assets/img/titan/vital-power.webp" width="572" height="212" alt="GPU power card: 480 of 700 W with a sparkline" loading="lazy"></figure>
+          <figure class="tp"><img src="/src/assets/img/titan/vital-uptime.webp" width="572" height="212" alt="Uptime card: 7 h 15 min with CPU and RAM use" loading="lazy"></figure>
+          <p class="tcap">Stat cards: a number, its context and a sparkline or a status ring.</p>
+        </div>
+        <div class="tcol">
+          <figure class="tp"><img src="/src/assets/img/titan/gpu.webp" width="1168" height="1082" alt="GPU card: load, power and core temperature gauges with sparklines, and a VRAM map cell by cell" loading="lazy"></figure>
+          <p class="tcap">A GPU card: three gauges, their last five minutes, and VRAM as a map of 256 MB cells, by process.</p>
+          <div class="tnote">
+            <p class="hl-mono">What titan takes from HorizonUI</p>
+            <ul><li>Cards, tabs, badges and status pills</li><li>Gauges, sparklines and cell maps drawn in its tokens</li><li>Light and dark from one theme switch</li></ul>
+            <a class="hl-btn sm" href="https://horizonui.dev/">horizonui.dev <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="tcol">
+          <figure class="tp"><img src="/src/assets/img/titan/cpu.webp" width="1304" height="894" alt="CPU panel: 20% overall, load, clock and temperature, a bar per thread on each CCD, and five minutes of history" loading="lazy"></figure>
+          <p class="tcap">Every CPU thread, grouped by chiplet, hot ones in red.</p>
+          <figure class="tp"><img src="/src/assets/img/titan/mem.webp" width="1102" height="894" alt="Memory map: 26.9 of 128 GB in use, one cell per GB, coloured by apps, shared, cache, crash kernel, free and firmware" loading="lazy"></figure>
+          <p class="tcap">128 GB of memory, one cell per gigabyte.</p>
+        </div>
+      </div>
 
       <section class="panel flip" id="agents" data-reveal>
         <div class="txt"><span class="hl-tag">Agent components</span><h2 class="hl-h2">Interfaces people can follow and trust.</h2>
