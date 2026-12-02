@@ -122,3 +122,4 @@
   .pd-host > .hl-h3 { display: flex; align-items: baseline; gap: 10px; }
   .pd-close .hl-actions, .pd-close .hl-actions .hl-btn { width: 100%; }
 }
+.vis.titan { margin: 48px 0 0; }   /* the full titan screenshot under its section head */
