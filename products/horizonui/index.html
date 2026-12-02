@@ -43,14 +43,6 @@
         <div class="vis"><img src="/src/assets/img/hzui-kitchensink.webp" width="1200" height="750" alt="HorizonUI kitchen sink: every component, live" loading="lazy"></div>
       </section>
 
-      <div class="sec-head" id="built" data-reveal><p class="hl-eyebrow">Built with HorizonUI</p><h2 class="hl-h2">titan, a home AI server's console.</h2>
-        <p class="hl-lead">Two RTX 3090s serving a local model. These are titan's own GPU, memory and CPU panels, running live on a simulated machine: HorizonUI's cards, badges, status dots and sparklines, with titan's gauges and cell maps on its tokens.</p></div>
-      <div class="tlive" data-reveal>
-        <iframe class="titan-embed" src="https://horizonui.dev/embed/titan/?part=gpu&amp;theme=dark" title="titan's GPU panel, live: load, power and temperature gauges and the VRAM map" loading="lazy"></iframe>
-        <iframe class="titan-embed" src="https://horizonui.dev/embed/titan/?part=mem&amp;theme=dark" title="titan's memory map, live: 128 GB, one cell per gigabyte" loading="lazy"></iframe>
-        <iframe class="titan-embed wide" src="https://horizonui.dev/embed/titan/?part=cpu&amp;theme=dark" title="titan's CPU panel, live: a bar per thread on each chiplet" loading="lazy"></iframe>
-      </div>
-
       <section class="panel flip" id="agents" data-reveal>
         <div class="txt"><span class="hl-tag">Agent components</span><h2 class="hl-h2">Interfaces people can follow and trust.</h2>
           <p class="hl-body">Chat, thinking, tool runs, approvals and diffs: the parts an agent console needs, so a person can see what the agent did and approve what it wants to do next. Apollo, the demo agent in the playground, is built from them.</p></div>
@@ -85,6 +77,14 @@
         <div class="hl-card pd-host"><h3 class="hl-h3">Rust <span>GPUI · macOS</span></h3><div class="pd-host-body">
           <div class="pd-line"><code>horizon = { git = "https://github.com/horizon-loop/horizon-gpui", tag = "v0.2.1" }</code><button type="button" data-copy='horizon = { git = "https://github.com/horizon-loop/horizon-gpui", tag = "v0.2.1" }'>Copy</button></div>
           <p class="hl-body">Plain Rust on GPUI, measured frame by frame against the web.</p></div></div>
+      </div>
+
+      <div class="sec-head" id="built" data-reveal><p class="hl-eyebrow">Case study</p><h2 class="hl-h2">titan: a home AI server, watched live.</h2>
+        <p class="hl-lead">titan is a home server with two RTX 3090s serving a local model. Its console is built on HorizonUI, and these are three of its panels running for real: GPU, memory and CPU, fed by a simulated machine that changes every half second.</p></div>
+      <div class="tlive" data-reveal>
+        <iframe class="titan-embed" src="https://horizonui.dev/embed/titan/?part=gpu&amp;theme=dark" title="titan's GPU panel, live: load, power and temperature gauges and the VRAM map" loading="lazy"></iframe>
+        <iframe class="titan-embed" src="https://horizonui.dev/embed/titan/?part=mem&amp;theme=dark" title="titan's memory map, live: 128 GB, one cell per gigabyte" loading="lazy"></iframe>
+        <iframe class="titan-embed wide" src="https://horizonui.dev/embed/titan/?part=cpu&amp;theme=dark" title="titan's CPU panel, live: a bar per thread on each chiplet" loading="lazy"></iframe>
       </div>
 
       <section class="pd-close" data-reveal>
