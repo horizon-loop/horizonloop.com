@@ -1,5 +1,6 @@
-# Builds the site with Vite and publishes dist/ to GitHub Pages on every push to main. CRISP's site
-# (horizon-loop/crisp, web/) is copied in at /products/crisp/; the hourly run redeploys only when CRISP has a new commit.
+# Builds the site with Vite and publishes dist/ to GitHub Pages on every push to main. CRISP's pages live here; its
+# artifacts (horizon-loop/crisp: the skill zip and the benchmark's data.json) are copied into /products/crisp/ by
+# scripts/sync-crisp.sh, and the hourly run redeploys only when CRISP has a new commit.
 name: Deploy
 
 on:

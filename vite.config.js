@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite';
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const root = import.meta.dirname;
@@ -11,6 +11,8 @@ const pages = {
   horizonui: 'products/horizonui/index.html',
   meter: 'products/agent-cache-meter/index.html',
   collective: 'products/agent-collective/index.html',
+  crisp: 'products/crisp/index.html',
+  crispBenchmark: 'products/crisp/benchmark/index.html',
   contact: 'contact/index.html',
   privacy: 'privacy/index.html',
   notFound: '404.html',
@@ -35,23 +37,9 @@ function htmlPartials() {
   };
 }
 
-/** Dev only: `/products/crisp/` serves public/products/crisp/index.html, as GitHub Pages does; Vite serves public files only by exact path. */
-function publicIndex() {
-  return {
-    name: 'public-index',
-    configureServer(server) {
-      server.middlewares.use((req, _res, next) => {
-        const path = req.url.split('?')[0];
-        if (path.endsWith('/') && existsSync(resolve(root, 'public', `.${path}index.html`))) req.url = `${path}index.html`;
-        next();
-      });
-    },
-  };
-}
-
 export default defineConfig({
   appType: 'mpa',
-  plugins: [htmlPartials(), publicIndex()],
+  plugins: [htmlPartials()],
   build: {
     rolldownOptions: { input: Object.fromEntries(Object.entries(pages).map(([k, v]) => [k, resolve(root, v)])) },
   },

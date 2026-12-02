@@ -5,5 +5,5 @@ dist
 *.pdf
 # bluedoc page snapshots (140 MB of review renders) stay local.
 docs/website.bluedoc.snapshots/
-# CRISP's site, copied in by scripts/sync-crisp.sh (local runs and the deploy workflow).
+# CRISP's artifacts (crisp-skill.zip, the benchmark's data.json, crisp-sha.txt), copied in by scripts/sync-crisp.sh.
 public/products/crisp/

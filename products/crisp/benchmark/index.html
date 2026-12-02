@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRISP benchmark · HorizonLoop</title>
+  <meta name="description" content="Blind pairwise benchmark of the CRISP writing protocol: 47% fewer tokens and 21 of 30 wins against no prompt, 30% fewer tokens than ASD-STE100, and a head-to-head between two independent builds. Every answer and judge note included.">
+  <meta property="og:title" content="CRISP benchmark · HorizonLoop">
+  <meta property="og:description" content="47% fewer tokens, 21/30 blind pairings won, 97% of facts kept. Every answer and judge note included.">
+  <meta property="og:url" content="https://horizonloop.com/products/crisp/benchmark/">
+  <meta property="og:image" content="https://horizonloop.com/og/crisp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#05040b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/pages/crisp-benchmark.js"></script>
+</head>
+<body>
+  <!-- @nav:products -->
+  <main class="pd p-crisp crisp">
+    <section class="pd-hero cb-hero"><i class="horizon" aria-hidden="true"></i>
+      <div class="hl-wrap">
+        <div class="pd-hero-txt">
+          <p class="pd-crumb hl-mono"><a href="/products/">Products</a><span aria-hidden="true">/</span><a href="/products/crisp/">CRISP</a><span aria-hidden="true">/</span><span>Benchmark</span></p>
+          <h1 class="hl-h1">The benchmark, <span class="pd-glow">every answer included.</span></h1>
+          <p class="hl-lead">10 prompts across five scenarios, 3 samples each, blind-judged against the same model with no instructions. Each prompt's required facts were fixed before the run. Pick a comparison:</p>
+          <div class="cb-tabs" role="tablist" aria-label="Comparison">
+            <button type="button" role="tab" aria-selected="true" aria-controls="bench" data-tab="baseline">CRISP vs baseline</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="bench" data-tab="ste">CRISP vs ASD-STE100</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="bench" data-tab="teams">Anthropic vs OpenAI</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hl-wrap">
+      <div id="bench" role="tabpanel" aria-live="polite">
+        <div class="hl-card cb-state"><span class="cb-spin" aria-hidden="true"></span><p class="hl-body">Loading the benchmark data…</p></div>
+      </div>
+
+      <div class="sec-head" id="method" data-reveal><p class="hl-eyebrow">How we measured</p><h2 class="hl-h2">Same counting for every answer.</h2></div>
+      <div class="cb-method" data-reveal>
+        <div class="hl-card"><h3 class="hl-h3">Words</h3><p class="hl-body">Counted by splitting on whitespace.</p></div>
+        <div class="hl-card"><h3 class="hl-h3">Tokens</h3><p class="hl-body">Estimated with OpenAI's tiktoken (o200k_base) on the answer text only, so both models are counted the same way.</p></div>
+        <div class="hl-card"><h3 class="hl-h3">Judges</h3><p class="hl-body">Claude answers were judged by Claude Opus, GPT answers by GPT-6.1 Sol. The Anthropic-vs-OpenAI head-to-head is the only comparison where the judge (Claude Opus) didn't write either answer.</p></div>
+      </div>
+
+      <section class="pd-close" data-reveal>
+        <div><p class="hl-eyebrow">Don't trust us</p><h2 class="hl-h2">Rerun it.</h2>
+          <div class="pd-links">
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/crisp/tree/main/shared">Raw data, fixtures and rubric</a>
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/crisp/blob/main/bench/README.md">How to rerun</a>
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/crisp/blob/main/CRISP.md">CRISP.md · the protocol</a>
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/crisp/blob/main/LICENSE">MIT license</a>
+          </div>
+          <p class="sign">CRISP is a HorizonLoop project.</p></div>
+        <div class="hl-actions"><a class="hl-btn primary" href="/products/crisp/#install">Install CRISP <span class="arr" aria-hidden="true">→</span></a></div>
+      </section>
+    </div>
+  </main>
+  <!-- @footer -->
+</body>
+</html>

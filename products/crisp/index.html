@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRISP · HorizonLoop</title>
+  <meta name="description" content="CRISP: a skill for steering LLMs to be concise, relevant, intuitive and simple. Ten rules, each with a check, as a Claude plugin, a skill, a slash command or a system prompt. 47% fewer tokens, 21 of 30 blind pairings won, 97% of facts kept. A HorizonLoop project.">
+  <meta property="og:title" content="CRISP · HorizonLoop">
+  <meta property="og:description" content="Concise · Relevant · Intuitive · Simple · Protocol. 47% fewer tokens, 21/30 blind pairings won, 97% of facts kept.">
+  <meta property="og:url" content="https://horizonloop.com/products/crisp/">
+  <meta property="og:image" content="https://horizonloop.com/og/crisp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#05040b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/pages/crisp.js"></script>
+</head>
+<body>
+  <!-- @nav:products -->
+  <main class="pd p-crisp crisp">
+    <section class="pd-hero"><i class="horizon" aria-hidden="true"></i>
+      <div class="hl-wrap pd-hero-grid">
+        <div class="pd-hero-txt">
+          <p class="pd-crumb hl-mono"><a href="/products/">Products</a><span aria-hidden="true">/</span><span>Claude plugin</span></p>
+          <img class="pd-mark" src="/src/assets/marks/crisp.svg" alt="">
+          <h1 class="hl-h1">CRISP</h1>
+          <p class="hl-mono cr-acronym" aria-label="Concise, Relevant, Intuitive, Simple, Protocol"><b>C</b>oncise<i>·</i><b>R</b>elevant<i>·</i><b>I</b>ntuitive<i>·</i><b>S</b>imple<i>·</i><b>P</b>rotocol</p>
+          <p class="pd-promise pd-glow">Say the useful thing once, then stop.</p>
+          <p class="hl-lead">A writing protocol that steers LLMs to be concise, relevant, intuitive and simple: ten rules, each with a check a person or a model can apply. Use it as a Claude plugin, a skill, a system prompt, or a verb: <code>/crisp</code>.</p>
+          <div class="hl-actions">
+            <button class="hl-btn primary pd-cmd" type="button" data-copy="claude plugins marketplace add horizon-loop/crisp" aria-label="Copy the install command: claude plugins marketplace add horizon-loop/crisp"><code>claude plugins marketplace add horizon-loop/crisp</code><span class="cp">Copy</span></button>
+            <a class="hl-btn" href="/products/crisp/benchmark/">Benchmark <span class="arr" aria-hidden="true">→</span></a>
+            <a class="hl-btn gh" href="https://github.com/horizon-loop/crisp">Star on GitHub</a>
+          </div>
+          <p class="pd-also">Also for <a href="#install">the Claude app, Codex and any other model</a>. Benchmarked: 47% fewer tokens, 21 of 30 blind pairings won.</p>
+        </div>
+        <div class="vis card"><img src="/src/assets/img/cards/crisp.webp" alt="CRISP: say the useful thing once, then stop. A 43-word answer rewritten in 16 words."></div>
+      </div>
+    </section>
+
+    <div class="hl-wrap">
+      <div class="sec-head" id="stands" data-reveal><p class="hl-eyebrow">What it stands for</p><h2 class="hl-h2">Five letters, five goals.</h2>
+        <p class="hl-lead">CRISP is an acronym and a verb. Each letter is a design goal, and each goal has rules a person or a model can check.</p></div>
+      <div class="cr-letters" data-reveal>
+        <div class="cr-letter" style="--c: #8f5cff"><span class="big" aria-hidden="true">C</span>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4h14l8 8v24H10z"/><path d="M24 4v8h8M15 20h12M15 26h12M15 32h7"/></svg>
+          <h3><em>C</em>oncise</h3><p>Everything necessary, nothing more. Fewer tokens, same meaning.</p>
+          <div class="rule">say it once, then stop</div></div>
+        <div class="cr-letter" style="--c: #2a7fff"><span class="big" aria-hidden="true">R</span>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="22" r="14"/><circle cx="18" cy="22" r="8"/><circle cx="18" cy="22" r="2.5" fill="currentColor"/><path d="M18 22L34 6M28 6h6v6"/></svg>
+          <h3><em>R</em>elevant</h3><p>Only what helps the question at hand. No fluff, no unasked tangents.</p>
+          <div class="rule">keep what changes action</div></div>
+        <div class="cr-letter" style="--c: #2fe07f"><span class="big" aria-hidden="true">I</span>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 28c0-4-5-6-5-13a11 11 0 0 1 22 0c0 7-5 9-5 13zM15 33h10M17 37h6M20 2v2M6 7l2 2M34 7l-2 2"/></svg>
+          <h3><em>I</em>ntuitive</h3><p>Understood on first read. Answer first, natural order, structure that's easy to follow.</p>
+          <div class="rule">answer first</div></div>
+        <div class="cr-letter" style="--c: #ff8a1f"><span class="big" aria-hidden="true">S</span>
+          <svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M23 2L7 23h11l-3 15 18-22H21z"/></svg>
+          <h3><em>S</em>imple</h3><p>The plainest words that keep the precision. Less to hold in your head.</p>
+          <div class="rule">plain words, same words</div></div>
+        <div class="cr-letter" style="--c: #ffe95c"><span class="big" aria-hidden="true">P</span>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="6" width="26" height="30" rx="3"/><path d="M14 4h12v6H14zM13 19l3 3 6-6M13 29l3 3 6-6M25 20h3M25 30h3"/></svg>
+          <h3><em>P</em>rotocol</h3><p>Not a vibe: ten explicit rules, each with a yes/no check. Repeatable by people and models.</p>
+          <div class="rule">every rule has a check</div></div>
+      </div>
+
+      <section class="panel" id="example" data-reveal>
+        <div class="txt"><span class="hl-tag">Before / after</span><h2 class="hl-h2">Same facts, fewer words.</h2>
+          <p class="hl-body">CRISP cuts what doesn't change what the reader does: the praise for the question, the preview, the hedges, the offer to help. What stays is the answer and the reason for it.</p>
+          <p class="hl-body">Ask for it on any text with <code>crispify this</code>, or have every answer written that way with <code>/crisp</code>.</p></div>
+        <div class="vis whole cr-ba">
+          <div class="bar"><i></i><i></i><i></i><span>Before · 43 words</span></div>
+          <pre>Great question! There are a few different ways you could approach this, but generally speaking, the best option in most cases would probably be to look into using a connection pool. I hope this helps, let me know if you have any questions!</pre>
+          <div class="bar"><i class="on"></i><span>CRISP · 16 words · <b>−63% words, nothing lost</b></span></div>
+          <pre><em>Use a connection pool. Opening a connection per request exhausts the database's connection limit under load.</em></pre>
+        </div>
+      </section>
+
+      <div class="sec-head" id="rules" data-reveal><p class="hl-eyebrow">The protocol</p><h2 class="hl-h2">Ten rules. Each one has a check.</h2>
+        <p class="hl-lead">When rules conflict: no ambiguity, then easy to understand, easy to scan, relevant, conversational, simple, concise, few tokens. Precision is never traded for length. <a href="https://github.com/horizon-loop/crisp/blob/main/CRISP.md">The full protocol, with reasons and research →</a></p></div>
+      <ol class="cr-rules" data-reveal>
+        <li><i>01</i><div><b>Answer first</b><span>The first sentence is the answer, decision, result, or ask.</span></div></li>
+        <li><i>02</i><div><b>Say it once</b><span>No preview, recap, restated question, or restated shared context.</span></div></li>
+        <li><i>03</i><div><b>Keep what changes action</b><span>Delete any sentence whose removal breaks nothing.</span></div></li>
+        <li><i>04</i><div><b>Plain words, same words</b><span>Common verbs; one term per concept; no intensifiers without a measurement.</span></div></li>
+        <li><i>05</i><div><b>Name the actor, state the condition</b><span>“If X, do Y.” “X failed because Y.”</span></div></li>
+        <li><i>06</i><div><b>Replace vague with checkable</b><span>Soon, appropriate, usually become a number, a name, a condition, or “unknown”.</span></div></li>
+        <li><i>07</i><div><b>Structure is earned</b><span>Prose by default; lists, tables, headings only when they aid scanning.</span></div></li>
+        <li><i>08</i><div><b>Short is not cryptic</b><span>Keep code, corrections, risks, and real uncertainty. No telegraphese.</span></div></li>
+        <li><i>09</i><div><b>Sound like a colleague</b><span>No flattery, ceremony, apology, or ritual hedges. Disagree plainly.</span></div></li>
+        <li><i>10</i><div><b>Stop</b><span>No closing summary, no “let me know”.</span></div></li>
+      </ol>
+
+      <div class="sec-head" id="depths" data-reveal><p class="hl-eyebrow">Three depths</p><h2 class="hl-h2">Same rules, more or less detail.</h2>
+        <p class="hl-lead">A level changes how much is said, never how well.</p></div>
+      <div class="pd-cards" data-reveal>
+        <div class="hl-card pd-card cr-depth"><div class="t"><code>/crisp 1</code><span>just the answer</span></div>
+          <p class="hl-body"><b>Use Redis, with a TTL on each session key.</b></p></div>
+        <div class="hl-card pd-card cr-depth"><div class="t"><code>/crisp 2</code><span>default</span></div>
+          <p class="hl-body"><b>Use Redis, with a TTL on each session key.</b> Set <code>maxmemory-policy volatile-ttl</code> so eviction only removes keys that have a TTL.</p></div>
+        <div class="hl-card pd-card cr-depth"><div class="t"><code>/crisp 3</code><span>plus the why</span></div>
+          <p class="hl-body"><b>Use Redis, with a TTL on each session key:</b> sessions are small, short-lived, and read on every request. Set <code>maxmemory-policy volatile-ttl</code> so eviction only removes keys that have a TTL. If you don't run Redis yet, Postgres works. Risk: a Redis restart without persistence logs everyone out.</p></div>
+      </div>
+
+      <section class="panel flip" id="benchmark" data-reveal>
+        <div class="txt"><span class="hl-tag">The benchmark</span><h2 class="hl-h2">Blind-judged against no prompt at all.</h2>
+          <p class="hl-body">10 prompts across five scenarios, 3 samples each, judged in blind pairs, with each prompt's required facts fixed before the run. Plus a second model lane, a comparison with ASD-STE100, and a head-to-head between two independent builds.</p>
+          <div class="cr-stats"><div><b class="g">−47%</b><span>tokens</span></div><div><b>21/30</b><span>pairings won</span></div><div><b>97%</b><span>facts kept</span></div></div>
+          <div class="hl-actions"><a class="hl-btn primary" href="/products/crisp/benchmark/">Open the benchmark <span class="arr" aria-hidden="true">→</span></a></div></div>
+        <div class="vis cr-bars" role="img" aria-label="Average answer length: baseline 706 tokens; ASD-STE100 rewrite +13%; Crispify rewrite −20%; /crisp −47%. CRISP wins 21 of 30 blind pairings and keeps 97% of required facts.">
+          <div class="cr-bar"><span>Baseline, no prompt</span><span class="track"><span class="fill base" style="width:100%"></span></span><span class="v">706 tok</span></div>
+          <div class="cr-bar"><span>ASD-STE100 rewrite</span><span class="track"><span class="fill bad" style="width:100%"></span></span><span class="v bad">+13%</span></div>
+          <div class="cr-bar"><span>Crispify (rewrite)</span><span class="track"><span class="fill" style="width:80%"></span></span><span class="v">−20%</span></div>
+          <div class="cr-bar"><span>/crisp (direct)</span><span class="track"><span class="fill best" style="width:53%"></span></span><span class="v best">−47%</span></div>
+          <div class="cr-bar"><span>Wins vs baseline</span><span class="track"><span class="fill" style="width:70%"></span></span><span class="v">21/30</span></div>
+          <div class="cr-bar"><span>Facts kept</span><span class="track"><span class="fill" style="width:97%"></span></span><span class="v">97%</span></div>
+        </div>
+      </section>
+
+      <div class="sec-head" id="install" data-reveal><p class="hl-eyebrow">Install</p><h2 class="hl-h2">Claude, Codex, or any model.</h2>
+        <p class="hl-lead">In Claude it works in the desktop app, claude.ai and Claude Code: add it once and it follows your account. Codex and other models take the same skill or prompt.</p></div>
+      <div class="pd-install" data-reveal>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Claude Code <span>plugin</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>claude plugins marketplace add horizon-loop/crisp
+claude plugins install crisp@crisp</code><button type="button" data-copy="claude plugins marketplace add horizon-loop/crisp && claude plugins install crisp@crisp">Copy</button></div>
+          <p class="hl-body">Then type <code>/crisp</code> for one answer, <code>/crisp 1</code> to <code>/crisp 3</code> for a depth, or ask to <code>crispify this</code>.</p></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Claude app <span>plugin · Pro, Max, Team, Enterprise</span></h3><div class="pd-host-body">
+          <ol class="cr-steps">
+            <li>In Claude, click <b>Customize</b> in the left sidebar, then <b>Plugins</b>.</li>
+            <li>Click <b>Add</b> → <b>Add marketplace</b> → <b>Add from a repository</b>.</li>
+            <li>Enter <code>horizon-loop/crisp</code> and confirm.</li>
+            <li>Open <b>Discover</b>, pick <b>CRISP</b>, click <b>Add</b>.</li>
+          </ol>
+          <p class="hl-body">Updates arrive automatically. One-click install from Claude's plugin directory is in review.</p></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Claude app <span>skill · any plan, Free too</span></h3><div class="pd-host-body">
+          <div><a class="cr-dl" href="/products/crisp/crisp-skill.zip" download>crisp-skill.zip</a></div>
+          <ol class="cr-steps">
+            <li>In Claude, click <b>Customize</b> → <b>Skills</b> → <b>+</b> → <b>Create skill</b> → <b>Upload a skill</b>.</li>
+            <li>Choose the ZIP. CRISP appears in your skills list, switched on.</li>
+          </ol>
+          <p class="hl-body">Skills need <b>Code execution and file creation</b> on, under Settings → Capabilities. Then ask in any chat:</p>
+          <div class="cr-say"><code>/crisp</code><code>crispify this</code><code>make this crispier</code><code>/crisp 3</code></div></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Codex <span>skill · app, CLI, IDE</span></h3><div class="pd-host-body">
+          <p class="hl-body">Codex reads skills from <code>~/.agents/skills</code>. Ask Codex to install it, in a new task:</p>
+          <div class="pd-line"><code>$skill-installer install the crisp skill from https://github.com/horizon-loop/crisp/tree/main/skills/crisp</code><button type="button" data-copy="$skill-installer install the crisp skill from https://github.com/horizon-loop/crisp/tree/main/skills/crisp">Copy</button></div>
+          <p class="hl-body">Or from a terminal (or unzip <a href="/products/crisp/crisp-skill.zip" download>crisp-skill.zip</a> into that folder by hand; on Windows, <code>%USERPROFILE%\.agents\skills</code>), then restart Codex:</p>
+          <div class="pd-line"><code>mkdir -p ~/.agents/skills && cd ~/.agents/skills
+curl -sL https://horizonloop.com/products/crisp/crisp-skill.zip -o crisp.zip
+unzip -q crisp.zip && rm crisp.zip</code><button type="button" data-copy="mkdir -p ~/.agents/skills && cd ~/.agents/skills && curl -sL https://horizonloop.com/products/crisp/crisp-skill.zip -o crisp.zip && unzip -q crisp.zip && rm crisp.zip">Copy</button></div>
+          <p class="hl-body">Codex mentions skills with <code>$</code>: ask for <code>$crisp</code>, <code>crispify this</code> or <code>use CRISP</code>. It also picks CRISP up on its own when you ask for a crisper answer. To share it with a repo, commit the <b>crisp</b> folder under <code>.agents/skills/</code>.</p></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Every agent in a repo <span>AGENTS.md, CLAUDE.md</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>python3 ~/.agents/skills/crisp/scripts/install.py --command</code><button type="button" data-copy="python3 ~/.agents/skills/crisp/scripts/install.py --command">Copy</button></div>
+          <p class="hl-body">Run in the project's root, with the path to <code>install.py</code> in your skill install or a checkout of the repo. It writes CRISP into <code>AGENTS.md</code> and <code>CLAUDE.md</code>, so Codex, Cursor and Claude Code all follow it; <code>--command</code> also adds <code>/crisp</code> as a Claude Code slash command. <code>--level crisp|minimal|full</code> picks the prompt size.</p></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Any other model <span>system prompt</span></h3><div class="pd-host-body">
+          <p class="hl-body">Paste one of the three prompts, 80, 200 or 590 words, into the system prompt. <a href="https://github.com/horizon-loop/crisp/tree/main/skills/crisp/prompts">The prompts →</a></p></div></div>
+      </div>
+
+      <section class="pd-close" data-reveal>
+        <div><p class="hl-eyebrow">Open source · MIT</p><h2 class="hl-h2">Make LLMs crisp.</h2>
+          <div class="pd-links">
+            <a class="hl-btn sm gh" href="https://github.com/horizon-loop/crisp">GitHub</a>
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/crisp/blob/main/CRISP.md">CRISP.md · the protocol</a>
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/crisp/tree/main/skills/crisp/prompts">Prompts</a>
+            <a class="hl-btn sm" href="/products/crisp/benchmark/">Benchmark</a>
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/crisp/blob/main/LICENSE">MIT license</a>
+          </div>
+          <p class="sign">CRISP is a HorizonLoop project.</p></div>
+        <div class="hl-actions"><a class="hl-btn primary" href="/contact/">Start a project <span class="arr" aria-hidden="true">→</span></a></div>
+      </section>
+    </div>
+  </main>
+  <!-- @footer -->
+</body>
+</html>
