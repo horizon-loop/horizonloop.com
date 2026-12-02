@@ -19,7 +19,10 @@
 .pd-mark { width: 64px; height: 64px; display: block; filter: drop-shadow(0 0 24px color-mix(in oklab, var(--a1) 55%, transparent)); }
 .pd-promise { font: 500 26px/1.25 var(--sans); letter-spacing: -.02em; margin: 0; }
 .pd-hero .hl-lead { font-size: 18px; line-height: 29px; }
-.pd-hero .hl-actions { margin-top: 6px; }
+/* Two rows, always: the link buttons on top, the copyable install command alone underneath (the ::after breaks the row). */
+.pd-hero .hl-actions { margin-top: 6px; flex-wrap: wrap; }
+.pd-hero .hl-actions::after { content: ""; flex-basis: 100%; order: 1; }
+.pd-hero .hl-actions .pd-cmd { order: 2; }
 .pd-hero .vis { box-shadow: 0 40px 120px -40px color-mix(in oklab, var(--a1) 60%, transparent); }
 .pd-also { margin: 0; font-size: 14px; line-height: 22px; color: var(--subtle); }
 .pd-also a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 4px; }
