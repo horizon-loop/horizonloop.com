@@ -12,6 +12,7 @@ const pages = {
   meter: 'products/agent-cache-meter/index.html',
   collective: 'products/agent-collective/index.html',
   contact: 'contact/index.html',
+  privacy: 'privacy/index.html',
   notFound: '404.html',
 };
 
