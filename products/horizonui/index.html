@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HorizonUI · HorizonLoop</title>
+  <meta name="description" content="HorizonUI: one design system for IDEs, agents and devtools. 128 React 19 components, and the same tokens natively in Compose Multiplatform, SwiftUI and Rust on GPUI. A HorizonLoop project.">
+  <meta property="og:title" content="HorizonUI · HorizonLoop">
+  <meta property="og:description" content="One design system for IDEs, agents and devtools: React 19 on the web, the same tokens in Compose, SwiftUI and Rust.">
+  <meta property="og:image" content="https://horizonloop.com/og/horizonui.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#05040b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/pages/product.js"></script>
+</head>
+<body>
+  <!-- @nav:products -->
+  <main class="pd p-hui">
+    <section class="pd-hero"><i class="horizon" aria-hidden="true"></i>
+      <div class="hl-wrap pd-hero-grid">
+        <div class="pd-hero-txt">
+          <p class="pd-crumb hl-mono"><a href="/products/">Products</a><span aria-hidden="true">/</span><span>Design system</span></p>
+          <img class="pd-mark" src="/src/assets/marks/hui.svg" alt="">
+          <h1 class="hl-h1">HorizonUI</h1>
+          <p class="pd-promise pd-glow">One design system for IDEs, agents and devtools.</p>
+          <p class="hl-lead">128 React 19 components on Tailwind v4 and Radix, in a light and a dark theme with two densities: window chrome, dock panels, a code editor surface, data grids, settings screens and a full set of components for AI agents.</p>
+          <div class="hl-actions">
+            <button class="hl-btn primary pd-cmd" type="button" data-copy="npm install @horizonloop/ui" aria-label="Copy the install command: npm install @horizonloop/ui"><code>npm install @horizonloop/ui</code><span class="cp">Copy</span></button>
+            <a class="hl-btn" href="https://horizonui.dev/">horizonui.dev <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+          <p class="pd-also">The same tokens ship natively: <a href="#platforms">Compose Multiplatform, SwiftUI and Rust on GPUI</a>.</p>
+        </div>
+        <div class="vis card"><img src="/src/assets/img/cards/hui.webp" alt="HorizonUI: one design system for IDEs, agents and devtools."></div>
+      </div>
+    </section>
+
+    <div class="hl-wrap">
+      <section class="panel" id="components" data-reveal>
+        <div class="txt"><span class="hl-tag">The components</span><h2 class="hl-h2">Everything an IDE-style app needs.</h2>
+          <p class="hl-body">Window chrome, dock panels, a code editor surface, data grids and settings screens, built for dense desktop tools rather than marketing pages. Two themes and two densities, set once on <code>HorizonProvider</code> for everything inside it.</p>
+          <div class="facts"><div><b>128</b><span>components</span></div><div><b>2</b><span>themes</span></div><div><b>2</b><span>densities</span></div></div></div>
+        <div class="vis"><img src="/src/assets/img/hzui-kitchensink.webp" width="1200" height="750" alt="HorizonUI kitchen sink: every component, live" loading="lazy"></div>
+      </section>
+
+      <section class="panel flip" id="agents" data-reveal>
+        <div class="txt"><span class="hl-tag">Agent components</span><h2 class="hl-h2">Interfaces people can follow and trust.</h2>
+          <p class="hl-body">Chat, thinking, tool runs, approvals and diffs: the parts an agent console needs, so a person can see what the agent did and approve what it wants to do next. Apollo, the demo agent in the playground, is built from them.</p></div>
+        <div class="vis"><img src="/src/assets/img/apollo-panel.webp" alt="Apollo, HorizonUI's demo agent, asking permission to run a test command" loading="lazy"></div>
+      </section>
+
+      <section class="panel" id="docs" data-reveal>
+        <div class="txt"><span class="hl-tag">Docs</span><h2 class="hl-h2">A page per component.</h2>
+          <p class="hl-body">horizonui.dev has a live preview, examples, props, keyboard behaviour and the runtimes for every component, a kitchen sink of all of them, and an <code>llms.txt</code> so your agent can build with it too.</p>
+          <div class="hl-actions"><a class="hl-btn" href="https://horizonui.dev/docs/">Docs <span class="arr" aria-hidden="true">→</span></a><a class="hl-btn" href="https://horizonui.dev/kitchensink/">Kitchen sink</a><a class="hl-btn" href="https://horizonui.dev/llms.txt">llms.txt</a></div></div>
+        <div class="vis"><img src="/src/assets/img/hzui-docs.webp" alt="A HorizonUI docs page with a live preview" loading="lazy"></div>
+      </section>
+
+      <section class="panel flip" id="native" data-reveal>
+        <div class="txt"><span class="hl-tag">Native</span><h2 class="hl-h2">The same look on phones and desktops.</h2>
+          <p class="hl-body">Compose Multiplatform for Android, iOS and desktop, and SwiftUI for iOS and macOS, from the same tokens as the web. 44pt touch targets on phones, the web's density on desktops, native behaviour on each platform.</p></div>
+        <div class="vis"><div class="phones"><img src="/src/assets/img/ios-session-dark.webp" alt="HorizonUI on iOS: an agent session" loading="lazy"><img src="/src/assets/img/android-agents-dark.webp" alt="HorizonUI on Android: the agents list" loading="lazy"></div></div>
+      </section>
+
+      <div class="sec-head" id="platforms" data-reveal><p class="hl-eyebrow">Install</p><h2 class="hl-h2">One token source, every platform.</h2>
+        <p class="hl-lead">The web package is the source of truth; the native libraries follow its tokens and look.</p></div>
+      <div class="pd-install" data-reveal>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Web <span>React 19 · npm</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>npm install @horizonloop/ui</code><button type="button" data-copy="npm install @horizonloop/ui">Copy</button></div>
+          <p class="hl-body">React and React DOM 19 are peer dependencies. Import <code>@horizonloop/ui/styles.css</code> once and wrap the app in <code>HorizonProvider</code>.</p></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Compose <span>Android · iOS · desktop</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>implementation("com.horizonloop:horizon-compose:0.2.2")</code><button type="button" data-copy='implementation("com.horizonloop:horizon-compose:0.2.2")'>Copy</button></div>
+          <p class="hl-body">Compose Multiplatform from Maven Central: Android, iOS, and desktop on macOS, Windows and Linux.</p></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">SwiftUI <span>iOS 17 · macOS 14</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>https://github.com/horizon-loop/horizon-native</code><button type="button" data-copy="https://github.com/horizon-loop/horizon-native">Copy</button></div>
+          <p class="hl-body">A Swift package, from 0.2.2, with the products <code>HorizonMobile</code> and <code>HorizonDesktop</code>.</p></div></div>
+        <div class="hl-card pd-host"><h3 class="hl-h3">Rust <span>GPUI · macOS</span></h3><div class="pd-host-body">
+          <div class="pd-line"><code>horizon = { git = "https://github.com/horizon-loop/horizon-gpui", tag = "v0.2.1" }</code><button type="button" data-copy='horizon = { git = "https://github.com/horizon-loop/horizon-gpui", tag = "v0.2.1" }'>Copy</button></div>
+          <p class="hl-body">Plain Rust on GPUI, measured frame by frame against the web.</p></div></div>
+      </div>
+
+      <section class="pd-close" data-reveal>
+        <div><p class="hl-eyebrow">Open source · Apache 2.0</p><h2 class="hl-h2">Building something for agents?</h2>
+          <div class="pd-links">
+            <a class="hl-btn sm" href="https://horizonui.dev/">horizonui.dev</a>
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/horizon-ui">GitHub</a>
+            <a class="hl-btn sm" href="https://www.npmjs.com/package/@horizonloop/ui">npm · @horizonloop/ui</a>
+            <a class="hl-btn sm" href="https://github.com/horizon-loop/horizon-ui/blob/main/LICENSE">Apache 2.0 license</a>
+          </div>
+          <p class="sign">HorizonUI is a HorizonLoop project.</p></div>
+        <div class="hl-actions"><a class="hl-btn primary" href="/contact/">Start a project <span class="arr" aria-hidden="true">→</span></a></div>
+      </section>
+    </div>
+  </main>
+  <!-- @footer -->
+</body>
+</html>

@@ -8,6 +8,7 @@ const pages = {
   home: 'index.html',
   work: 'work/index.html',
   products: 'products/index.html',
+  horizonui: 'products/horizonui/index.html',
   meter: 'products/agent-cache-meter/index.html',
   collective: 'products/agent-collective/index.html',
   contact: 'contact/index.html',
