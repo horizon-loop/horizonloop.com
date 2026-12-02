@@ -1,6 +1,7 @@
 /* Shared by every page: the mark as inline SVG, the mobile menu, reveal-on-scroll and the dust ring (the event horizon
  * drawn in particles, Keplerian speeds, white-hot inside to violet outside). */
 import '../styles/site.css';
+import './telemetry.js';
 
 document.documentElement.classList.add('js');
 
