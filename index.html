@@ -27,7 +27,7 @@
       <div class="hero-side" id="h-side">
         <p class="hl-lead">HorizonLoop builds agentic tools, AI integrations and the interfaces people use to trust them, on HorizonUI, our own design system for React, Rust and native apps.</p>
         <div class="hl-actions">
-          <a class="hl-btn primary" href="#ai">See what we build <span class="arr" aria-hidden="true">→</span></a>
+          <a class="hl-btn primary" href="#products">See what we build <span class="arr" aria-hidden="true">→</span></a>
           <a class="hl-btn" href="/contact/">Start a project</a>
         </div>
       </div>
@@ -39,64 +39,33 @@
       <p id="cross"><span class="hl-eyebrow" style="margin:0">Crossing the event horizon</span></p>
     </section>
 
-    <section class="hl-section" id="ai">
-      <div class="hl-wrap">
-        <div data-reveal>
-          <p class="hl-eyebrow">What we build</p>
-          <h2 class="hl-h2" style="max-width:13em">Agents that do the work.<br><span class="hl-muted">Interfaces people trust.</span></h2>
-        </div>
-        <div class="ai-grid">
-          <a class="hl-card" href="/contact/" data-reveal>
-            <div class="hl-shot"><div class="agent" aria-hidden="true">
-              <div class="msg"><b>You</b> · Reconcile November invoices against Stripe.</div>
-              <div class="run"><i></i>tool · stripe.list_charges · 214 charges</div>
-              <div class="run"><i></i>tool · sheets.read · Invoices!A:F</div>
-              <div class="msg"><b>Agent</b> · 3 invoices don't match. Update them? <b>Approve</b> · Deny</div>
-            </div></div>
-            <div class="hl-meta"><span class="hl-tag">Agentic tools</span><h3 class="hl-h3" style="margin-top:10px">An agent that does one job end to end</h3><p class="hl-body">Reconciling invoices, triaging support tickets, reviewing pull requests: it works through your own APIs, asks before anything it can't undo, and logs every step.</p></div>
-          </a>
-          <a class="hl-card" href="/contact/" data-reveal>
-            <div class="hl-shot"><pre class="code" aria-hidden="true"><s>// your model, your systems</s>
-
-<em>model</em> ── <b>MCP</b> ──┬── orders API <s>· OpenAPI</s>
-               ├── Postgres <s>· read-only</s>
-               ├── docs <s>· retrieval</s>
-               └── Slack <s>· asks first</s></pre></div>
-            <div class="hl-meta"><span class="hl-tag">AI integrations</span><h3 class="hl-h3" style="margin-top:10px">Your systems, callable by any model</h3><p class="hl-body">MCP servers and OpenAPI tools over your APIs, databases and docs, read-only unless you say otherwise. Claude, ChatGPT, Cursor and your own agents can use them.</p></div>
-          </a>
-          <a class="hl-card" href="/products/horizonui/" data-reveal>
-            <div class="hl-shot"><img src="/src/assets/img/apollo-panel.webp" alt="Apollo, HorizonUI's demo agent, asking permission to run a test command" loading="lazy"></div>
-            <div class="hl-meta"><span class="hl-tag">Agent interfaces</span><h3 class="hl-h3" style="margin-top:10px">A console people trust the agent through</h3><p class="hl-body">Chat, thinking, tool runs, approvals and diffs on the web, desktop, iOS and Android, built from HorizonUI's 128 components.</p></div>
-          </a>
-          <a class="hl-card" href="/products/crisp/" data-reveal>
-            <div class="hl-shot"><pre class="code" aria-hidden="true"><b>&gt;</b> /crisp 2
-
-<em>1</em> Answer first.
-<em>2</em> Say it once.
-<em>3</em> Keep what changes action.
-   <s>… ten checkable rules</s>
-<em>10</em> Stop.</pre></div>
-            <div class="hl-meta"><span class="hl-tag">AI developer tools</span><h3 class="hl-h3" style="margin-top:10px">Plugins for the tools your team codes in</h3><p class="hl-body">IntelliJ plugins, Claude Code plugins and skills, omp extensions: the kind we ship ourselves as CRISP and Agent Cache Meter.</p></div>
-          </a>
-        </div>
-      </div>
-    </section>
-
     <section class="hl-section" id="products">
       <div class="hl-wrap">
         <div class="hl-between" data-reveal style="margin-bottom:56px">
-          <div><p class="hl-eyebrow">Our products</p><h2 class="hl-h2" style="max-width:17em">Built for agents and the people who run them.<br><span class="hl-muted">Open source.</span></h2></div>
+          <div><p class="hl-eyebrow">What we build</p><h2 class="hl-h2" style="max-width:17em">Tools for agents and the people who run them.<br><span class="hl-muted">Shipped and open source.</span></h2></div>
           <a class="hl-btn" href="/products/">All products <span class="arr" aria-hidden="true">→</span></a>
         </div>
-        <div class="products home">
-          <a class="hl-card p-hui" href="/products/horizonui/" data-reveal><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/hui.svg" alt=""><span class="pn">HorizonUI</span></div>
-            <div class="hl-meta"><span class="hl-tag">Design system</span><h3 class="hl-h3" style="margin-top:10px">One kit for agent interfaces</h3><p class="hl-body">128 components for IDEs, agent consoles and dense tools, on the web and natively.</p></div></a>
-          <a class="hl-card p-crisp" href="/products/crisp/" data-reveal><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/crisp.svg" alt=""><span class="pn">CRISP</span></div>
-            <div class="hl-meta"><span class="hl-tag">Claude plugin</span><h3 class="hl-h3" style="margin-top:10px">Say it once, then stop</h3><p class="hl-body">A writing protocol as a Claude skill: 47% fewer tokens, 21 of 30 blind pairings won.</p></div></a>
-          <a class="hl-card p-meter" href="/products/agent-cache-meter/" data-reveal><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/meter.svg" alt=""><span class="pn">Agent Cache Meter</span></div>
-            <div class="hl-meta"><span class="hl-tag">Agent tooling</span><h3 class="hl-h3" style="margin-top:10px">Know before the cache goes cold</h3><p class="hl-body">Hit rate, the countdown to expiry, and what /compact saves once it expires.</p></div></a>
-          <a class="hl-card p-collective" href="/products/agent-collective/" data-reveal><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/collective.svg" alt=""><span class="pn">Agent Collective</span></div>
-            <div class="hl-meta"><span class="hl-tag">Agent interface</span><h3 class="hl-h3" style="margin-top:10px">Sessions that talk to each other</h3><p class="hl-body">Every running agent sees the others by callsign and can ask one what it knows.</p></div></a>
+        <div class="showcase">
+          <a class="hl-card p-hui" href="/products/horizonui/" data-reveal>
+            <div class="hl-shot"><img src="/src/assets/img/cards/hui.webp" width="1600" height="800" alt="HorizonUI: one design system for IDEs, agents and devtools." loading="lazy"></div>
+            <div class="hl-meta"><span class="hl-tag">Agent interfaces · HorizonUI</span>
+              <p class="hl-body">128 components for chat, thinking, tool runs, approvals and diffs. React 19 on the web; the same tokens natively in Compose, SwiftUI and Rust.</p>
+              <code class="sc-cmd">npm install @horizonloop/ui</code></div></a>
+          <a class="hl-card p-crisp" href="/products/crisp/" data-reveal>
+            <div class="hl-shot"><img src="/src/assets/img/cards/crisp.webp" width="1600" height="800" alt="CRISP: a 43-word answer rewritten in 16 words." loading="lazy"></div>
+            <div class="hl-meta"><span class="hl-tag">Developer tools · CRISP</span>
+              <p class="hl-body">Ten checkable writing rules as a Claude skill, a slash command or a system prompt for any model: 47% fewer tokens, 21 of 30 blind pairings won.</p>
+              <code class="sc-cmd">claude plugins marketplace add horizon-loop/crisp</code></div></a>
+          <a class="hl-card p-meter" href="/products/agent-cache-meter/" data-reveal>
+            <div class="hl-shot"><img src="/src/assets/img/cards/meter.webp" width="1600" height="800" alt="Agent Cache Meter: a warm cache at 99.6% hit rate, then a cold one and what /compact saves." loading="lazy"></div>
+            <div class="hl-meta"><span class="hl-tag">Agent tooling · Agent Cache Meter</span>
+              <p class="hl-body">For omp, Claude Code and Tern: how much each request read from the cache, a countdown to expiry, and once it's cold, what rebuilding costs and whether /compact pays.</p>
+              <code class="sc-cmd">omp install @horizonloop/omp-cache-meter</code></div></a>
+          <a class="hl-card p-collective" href="/products/agent-collective/" data-reveal>
+            <div class="hl-shot"><img src="/src/assets/img/cards/collective.webp" width="1600" height="800" alt="Agent Collective: one session asks another whether a migration landed." loading="lazy"></div>
+            <div class="hl-meta"><span class="hl-tag">Agentic tools · Agent Collective</span>
+              <p class="hl-body">Every running omp and pi session sees the others by callsign and can ask one what it knows, so you stop copying context between windows.</p>
+              <code class="sc-cmd">omp plugin install @horizonloop/agent-collective</code></div></a>
         </div>
       </div>
     </section>
