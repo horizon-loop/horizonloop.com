@@ -5,6 +5,12 @@ import './telemetry.js';
 
 document.documentElement.classList.add('js');
 
+// horizonui.dev's live titan panels (iframe.titan-embed) post their height; fit each frame to it.
+addEventListener('message', (e) => {
+  if (e.origin !== 'https://horizonui.dev' || !e.data?.titanEmbed) return;
+  for (const frame of document.querySelectorAll('iframe.titan-embed')) if (frame.contentWindow === e.source) frame.style.height = `${e.data.height}px`;
+});
+
 const MARK = 'M5.6 88.2C7.7 80.8 6.9 72.3 4.7 64.6C0 48.5 4.1 29.5 16.8 16.7C29.2 4.3 47.6 0 63.4 4.2C70.7 6.1 80.9 6.9 88.2 5.3L70.7 22.9C67.9 25.7 63.8 26.5 60.2 25.1C50.4 21.4 38.8 22.9 30.9 30.8C22.9 38.8 21.6 50.4 25.3 60.3C26.7 63.9 25.8 67.9 23.1 70.6L13.9 79.9L5.6 88.2M67.4 49.8C67.4 59.5 59.6 67.3 50 67.3C40.4 67.3 32.6 59.5 32.6 49.8C32.6 40.2 40.4 32.4 50 32.4C59.6 32.4 67.4 40.2 67.4 49.8M95.3 35C93.1 27.3 92.3 18.8 94.4 11.5L86.1 19.9L76.9 29.1C74.1 31.9 73.3 35.7 74.7 39.4C78.4 49.3 77.1 60.9 69.1 68.8C61.2 76.8 49.6 78.3 39.8 74.5C36.2 73.1 32.1 74 29.4 76.7L11.8 94.4C19.1 92.8 29.3 93.5 36.6 95.4C52.4 99.6 70.8 95.3 83.2 82.9C95.9 70.2 100 51.2 95.3 35';
 const markSvg = `<svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="${MARK}"/></svg>`;
 document.querySelectorAll('[data-mark]').forEach((el) => (el.innerHTML = markSvg));

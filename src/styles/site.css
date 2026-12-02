@@ -143,6 +143,10 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
 .sc-cmd::before { content: "$ "; color: var(--a2); }
 .work-one { display: grid; grid-template-columns: 1.5fr 1fr; margin-top: 56px; }   /* one case, shot left, words right */
 .work-one + .work-one { margin-top: 20px; }
+.work-one .hl-shot.live { display: grid; align-content: center; padding: 24px; background: radial-gradient(80% 70% at 30% 0%, rgb(92 33 212 / .18), transparent 70%), var(--ink); }
+.work-one .hl-shot.live iframe { pointer-events: none; }   /* the card is the link */
+/* horizonui.dev/embed/titan/: a live HorizonUI panel in a frame; site.js sizes it to the height the page reports. */
+.titan-embed { display: block; width: 100%; height: 560px; border: 0; background: transparent; color-scheme: dark; }
 .work-one .hl-shot { aspect-ratio: auto; height: 100%; border-bottom: 0; border-right: 1px solid var(--line); }
 .work-one .hl-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block; }
 .work-one .hl-meta { grid-template-columns: 1fr; align-content: center; gap: 14px; padding: 40px; }
