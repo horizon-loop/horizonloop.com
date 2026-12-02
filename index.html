@@ -84,50 +84,13 @@
 
     <section class="hl-section" id="products">
       <div class="hl-wrap">
-        <div data-reveal>
-          <p class="hl-eyebrow">Our kit</p>
-          <h2 class="hl-h2" style="max-width:13em">HorizonUI, the kit we build them with.<br><span class="hl-muted">One design system, every surface.</span></h2>
-        </div>
-        <div class="prod">
-          <a class="hl-card" href="https://horizonui.dev/" data-reveal>
-            <div class="hl-shot"><img src="/src/assets/img/hzui-kitchensink.webp" alt="HorizonUI kitchen sink: every component, live" loading="lazy" width="1200" height="750"></div>
-            <div class="hl-meta"><div class="hl-split"><h3 class="hl-h3">HorizonUI</h3><span class="hl-chip">npm · @horizonloop/ui</span></div>
-              <p class="hl-body">128 React components for IDEs, agent consoles and dense tools. Tailwind v4, Radix, light and dark.</p></div>
-          </a>
-          <a class="hl-card" href="https://github.com/horizon-loop/horizon-gpui" data-reveal>
-            <div class="hl-shot"><pre class="code"><b>use</b> horizon_core::{ActiveTheme, Theme, ThemeName, ThemeOptions};
-
-<em>horizon_core::infra::init</em>(
-    ThemeOptions::new(ThemeName::Dark).glass(<b>true</b>), cx);
-<b>let</b> root = <em>horizon_core::infra::window_root</em>(content, window, cx);
-
-<b>let</b> theme = cx.theme();
-theme.color.fg_muted;      <s>// token `fg-muted`</s>
-theme.depth.elevation[1];  <s>// `shadow-hz-1`</s>
-Theme::set(ThemeName::Light, cx);</pre></div>
-            <div class="hl-meta"><div class="hl-split"><h3 class="hl-h3">horizon-gpui</h3><span class="hl-chip">Rust · GPUI</span></div>
-              <p class="hl-body">HorizonUI in plain Rust for native desktop apps, measured frame by frame against the web.</p></div>
-          </a>
-          <a class="hl-card" href="https://github.com/horizon-loop/horizon-native" data-reveal>
-            <div class="hl-shot"><div class="phones"><img src="/src/assets/img/ios-session-dark.webp" alt="Horizon Mobile on iOS" loading="lazy"><img src="/src/assets/img/android-agents-dark.webp" alt="Horizon Mobile on Android" loading="lazy"></div></div>
-            <div class="hl-meta"><h3 class="hl-h3">Horizon Native</h3><p class="hl-body">SwiftUI and Jetpack Compose, from one token generator.</p></div>
-          </a>
-          <a class="hl-card" href="/products/#desktop" data-reveal>
-            <div class="hl-shot"><div class="glowbox"><span data-mark></span></div></div>
-            <div class="hl-meta"><div class="hl-split"><h3 class="hl-h3">Horizon Desktop</h3><span class="hl-chip">In progress</span></div>
-              <p class="hl-body">Compose Desktop and SwiftUI for macOS, at web density.</p></div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="hl-section" id="tools">
-      <div class="hl-wrap">
         <div class="hl-between" data-reveal style="margin-bottom:56px">
-          <div><p class="hl-eyebrow">Our tools</p><h2 class="hl-h2" style="max-width:17em">Built for agents, with our own kit.<br><span class="hl-muted">Open source.</span></h2></div>
+          <div><p class="hl-eyebrow">Our products</p><h2 class="hl-h2" style="max-width:17em">Built for agents and the people who run them.<br><span class="hl-muted">Open source.</span></h2></div>
           <a class="hl-btn" href="/products/">All products <span class="arr" aria-hidden="true">→</span></a>
         </div>
-        <div class="products three">
+        <div class="products home">
+          <a class="hl-card p-hui" href="https://horizonui.dev/" data-reveal><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/hui.svg" alt=""><span class="pn">HorizonUI</span></div>
+            <div class="hl-meta"><span class="hl-tag">Design system</span><h3 class="hl-h3" style="margin-top:10px">One kit for agent interfaces</h3><p class="hl-body">128 components for IDEs, agent consoles and dense tools, on the web and natively.</p></div></a>
           <a class="hl-card p-crisp" href="/products/crisp/" data-reveal><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/crisp.svg" alt=""><span class="pn">CRISP</span></div>
             <div class="hl-meta"><span class="hl-tag">Claude plugin</span><h3 class="hl-h3" style="margin-top:10px">Say it once, then stop</h3><p class="hl-body">A writing protocol as a Claude skill: 47% fewer tokens, 21 of 30 blind pairings won.</p></div></a>
           <a class="hl-card p-meter" href="/products/agent-cache-meter/" data-reveal><div class="hl-shot poster"><i class="horizon"></i><img src="/src/assets/marks/meter.svg" alt=""><span class="pn">Agent Cache Meter</span></div>

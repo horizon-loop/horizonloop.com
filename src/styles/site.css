@@ -123,15 +123,13 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
 @keyframes drip { 0% { transform: scaleY(0); transform-origin: top } 50% { transform: scaleY(1); transform-origin: top } 51% { transform-origin: bottom } 100% { transform: scaleY(0); transform-origin: bottom } }
 .crossing { height: 120vh; }
 .crossing p { position: sticky; top: 46%; margin: 0; text-align: center; opacity: 0; }
-.prod, .ai-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 72px; }
+.ai-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 72px; }
 .ai-grid .code { align-content: center; font-size: 16px; line-height: 28px; padding: 36px 40px; }   /* block align-content centres the text */
 .agent { display: grid; gap: 10px; padding: 28px; align-content: center; height: 100%; background: radial-gradient(90% 120% at 0 50%, rgb(92 33 212 / .2), transparent 60%), var(--ink); }
 .agent .msg { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; font-size: 14px; line-height: 22px; color: var(--muted); background: rgb(255 255 255 / .02); }
 .agent .msg b { color: var(--fg); font-weight: 500 }
 .agent .run { font: 12px/18px var(--mono); color: var(--subtle); display: flex; gap: 10px; align-items: center }
 .agent .run i { width: 8px; height: 8px; border-radius: 50%; background: var(--c2); box-shadow: 0 0 8px var(--c2) }
-.glowbox { display: grid; place-items: center; height: 100%; background: radial-gradient(70% 80% at 50% 110%, rgb(92 33 212 / .45), transparent 70%), var(--ink); }
-.glowbox svg { width: 56px; height: 56px; color: #fff; }
 .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 56px; }
 .close { min-height: 100vh; display: grid; align-content: end; padding-bottom: 110px; }
 .close .hl-wrap { display: grid; gap: 28px; justify-items: start; }
@@ -156,7 +154,7 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
 .products .hl-shot.poster { aspect-ratio: 4 / 3; position: relative; isolation: isolate; display: grid; place-items: center; align-content: center;
   gap: 16px; padding-bottom: 34px; background: var(--space); }
 .products.index { margin-top: -80px; position: relative; padding: 0; }   /* rises over the Products band */
-.products.three { grid-template-columns: repeat(3, 1fr); padding: 0; }
+.products.home { padding: 0; }
 .sec-head { display: grid; gap: 16px; padding-top: 120px; }
 .sec-head + .runtimes { margin-top: 48px; }
 #horizonui { border-bottom: 0; padding-bottom: 48px; }   /* its platforms strip follows directly */
@@ -209,6 +207,7 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
   :root { --pad: 40px; }
+  .products.home { grid-template-columns: repeat(2, 1fr); }
   .hl-display { font-size: 76px; } .hl-h1, .close .hl-h1, .contact-title { font-size: 64px; } .hl-h2 { font-size: 44px; }
   .runtimes { grid-template-columns: repeat(2, 1fr); } .runtimes > div:first-child { grid-column: 1 / -1; }
   .runtimes > div:nth-child(2), .runtimes > div:nth-child(4) { border-left: 0; } .runtimes > div:nth-child(n+2) { border-top: 1px solid var(--line); }
@@ -240,10 +239,10 @@ a.hl-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
   .hero-side p { font-size: 15px; line-height: 24px; }
   .hero-side .hl-actions .hl-btn:not(.primary) { display: none; } .hero-side .hl-btn.primary { width: 100%; }
   .hero-coords, .hero-cue { display: none; }
-  .prod, .ai-grid { grid-template-columns: 1fr; margin-top: 40px; gap: 14px; }
+  .ai-grid { grid-template-columns: 1fr; margin-top: 40px; gap: 14px; }
   .ai-grid .code, .work-grid .code { font-size: 12px; line-height: 20px; padding: 20px; }
   .work-grid, .cases { grid-template-columns: 1fr; } .cases .big { grid-column: auto; } .cases .big .hl-shot { aspect-ratio: 16 / 11; }
-  .products, .products.three { grid-template-columns: 1fr; } .products.index { margin-top: -40px; } .sec-head { padding-top: 72px; }
+  .products, .products.home { grid-template-columns: 1fr; } .products.index { margin-top: -40px; } .sec-head { padding-top: 72px; }
   .hl-row { grid-template-columns: 36px 1fr 20px; padding: 18px 0; gap: 12px; } .hl-row .t { font-size: 19px; } .hl-row .d { display: none; }
   .close { padding-bottom: 64px; } .close .hl-actions { width: 100%; } .close .hl-actions .hl-btn { width: 100%; }
   .band-work { height: 460px; } .band-products { height: 560px; } .band-products .hl-wrap { top: 120px; }
