@@ -3108,6 +3108,2457 @@
      ]
     }
    ]
+  },
+  {
+   "rev": "27",
+   "date": "2026-12-02",
+   "built": "2026-12-02T18:36:55+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "27",
+     "date": "2026-12-02"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "CRISP's home and benchmark are now pages of horizonloop.com, in the product template with the site's nav, footer and analytics; the CRISP repo keeps only the skill, its zip and the benchmark data"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "28",
+   "date": "2026-12-02",
+   "built": "2026-12-02T19:01:35+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "28",
+     "date": "2026-12-02"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Hero: a Benchmark button beside GitHub"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ],
+     "cmx6hqxlq1587": [
+      {
+       "rev": "28",
+       "md": "Done: a Benchmark button sits between the install command and GitHub, and the line under it keeps the two headline numbers."
+      }
+     ],
+     "cmx6hrc9ie3m9": [
+      {
+       "rev": "28",
+       "md": "Not HorizonUI: the charts are plain SVG and CSS drawn by the page's own script (src/pages/crisp-benchmark.js) in the site's tokens, so nothing to update."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx6hqxlq1587",
+     "cmx6hrc9ie3m9"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "29",
+   "date": "2026-12-02",
+   "built": "2026-12-02T19:07:09+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "29",
+     "date": "2026-12-02"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Every GitHub button carries the GitHub mark, a brighter solid look and reads Star on GitHub; HorizonUI gains one; the footer's GitHub link has the mark"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ],
+     "cmx6hqxlq1587": [
+      {
+       "rev": "28",
+       "md": "Done: a Benchmark button sits between the install command and GitHub, and the line under it keeps the two headline numbers."
+      }
+     ],
+     "cmx6hrc9ie3m9": [
+      {
+       "rev": "28",
+       "md": "Not HorizonUI: the charts are plain SVG and CSS drawn by the page's own script (src/pages/crisp-benchmark.js) in the site's tokens, so nothing to update."
+      }
+     ],
+     "cmx6hwnlu871g": [
+      {
+       "rev": "29",
+       "md": "Done on every page: GitHub buttons now carry the GitHub mark and a brighter, solid look. Repo buttons read Star on GitHub, and the small ones in each page's close keep GitHub. HorizonUI's page and its Products panel get one they lacked, and the footer's GitHub link has the mark too. Live except on CRISP's pages, which ship with the CRISP move."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx6hwnlu871g"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "30",
+   "date": "2026-12-02",
+   "built": "2026-12-02T19:10:46+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "30",
+     "date": "2026-12-02"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Every product hero: link buttons on the first row, the copyable install command alone on the second"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ],
+     "cmx6hqxlq1587": [
+      {
+       "rev": "28",
+       "md": "Done: a Benchmark button sits between the install command and GitHub, and the line under it keeps the two headline numbers."
+      }
+     ],
+     "cmx6hrc9ie3m9": [
+      {
+       "rev": "28",
+       "md": "Not HorizonUI: the charts are plain SVG and CSS drawn by the page's own script (src/pages/crisp-benchmark.js) in the site's tokens, so nothing to update."
+      }
+     ],
+     "cmx6hwnlu871g": [
+      {
+       "rev": "29",
+       "md": "Done on every page: GitHub buttons now carry the GitHub mark and a brighter, solid look. Repo buttons read Star on GitHub, and the small ones in each page's close keep GitHub. HorizonUI's page and its Products panel get one they lacked, and the footer's GitHub link has the mark too. Live except on CRISP's pages, which ship with the CRISP move."
+      }
+     ],
+     "cmx6i2434q8vy": [
+      {
+       "rev": "30",
+       "md": "Done on all four product pages: the link buttons sit on the first row and the install command on its own row below, at every width. It's pushed."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx6i2434q8vy"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "31",
+   "date": "2026-12-02",
+   "built": "2026-12-02T19:14:31+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "31",
+     "date": "2026-12-02"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "Selected work leads with titan, a home AI server's console built with HorizonUI, above the HorizonUI website",
+     "Built with HorizonUI: titan's full overview under the components panel"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ],
+     "cmx6hqxlq1587": [
+      {
+       "rev": "28",
+       "md": "Done: a Benchmark button sits between the install command and GitHub, and the line under it keeps the two headline numbers."
+      }
+     ],
+     "cmx6hrc9ie3m9": [
+      {
+       "rev": "28",
+       "md": "Not HorizonUI: the charts are plain SVG and CSS drawn by the page's own script (src/pages/crisp-benchmark.js) in the site's tokens, so nothing to update."
+      }
+     ],
+     "cmx6hwnlu871g": [
+      {
+       "rev": "29",
+       "md": "Done on every page: GitHub buttons now carry the GitHub mark and a brighter, solid look. Repo buttons read Star on GitHub, and the small ones in each page's close keep GitHub. HorizonUI's page and its Products panel get one they lacked, and the footer's GitHub link has the mark too. Live except on CRISP's pages, which ship with the CRISP move."
+      }
+     ],
+     "cmx6i2434q8vy": [
+      {
+       "rev": "30",
+       "md": "Done on all four product pages: the link buttons sit on the first row and the install command on its own row below, at every width. It's pushed."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "32",
+   "date": "2026-12-02",
+   "built": "2026-12-02T19:23:30+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "32",
+     "date": "2026-12-02"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "titan shown as its parts: four stat cards, a GPU card, the CPU threads and the memory map, each framed and captioned; horizonui.dev gets the same, in the reader's theme"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ],
+     "cmx6hqxlq1587": [
+      {
+       "rev": "28",
+       "md": "Done: a Benchmark button sits between the install command and GitHub, and the line under it keeps the two headline numbers."
+      }
+     ],
+     "cmx6hrc9ie3m9": [
+      {
+       "rev": "28",
+       "md": "Not HorizonUI: the charts are plain SVG and CSS drawn by the page's own script (src/pages/crisp-benchmark.js) in the site's tokens, so nothing to update."
+      }
+     ],
+     "cmx6hwnlu871g": [
+      {
+       "rev": "29",
+       "md": "Done on every page: GitHub buttons now carry the GitHub mark and a brighter, solid look. Repo buttons read Star on GitHub, and the small ones in each page's close keep GitHub. HorizonUI's page and its Products panel get one they lacked, and the footer's GitHub link has the mark too. Live except on CRISP's pages, which ship with the CRISP move."
+      }
+     ],
+     "cmx6i2434q8vy": [
+      {
+       "rev": "30",
+       "md": "Done on all four product pages: the link buttons sit on the first row and the install command on its own row below, at every width. It's pushed."
+      }
+     ],
+     "cmx6ieb0286yl": [
+      {
+       "rev": "32",
+       "md": "You're right, one pasted screenshot was lazy. titan is now cut into its parts: the four stat cards in a row, then a GPU card (gauges, sparklines, VRAM map), the CPU threads and the memory map. Each piece sits in its own frame with a caption, next to a short note on what titan takes from HorizonUI. horizonui.dev got the same showcase, in light or dark to match the reader. Home keeps titan only as the thumbnail of its Selected work card."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx6ieb0286yl"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "33",
+   "date": "2026-12-02",
+   "built": "2026-12-02T19:45:23+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "33",
+     "date": "2026-12-02"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "titan: only the GPU, memory and CPU panels, now live HorizonUI components updating every 500 ms (framed from horizonui.dev), no pictures"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ],
+     "cmx6hqxlq1587": [
+      {
+       "rev": "28",
+       "md": "Done: a Benchmark button sits between the install command and GitHub, and the line under it keeps the two headline numbers."
+      }
+     ],
+     "cmx6hrc9ie3m9": [
+      {
+       "rev": "28",
+       "md": "Not HorizonUI: the charts are plain SVG and CSS drawn by the page's own script (src/pages/crisp-benchmark.js) in the site's tokens, so nothing to update."
+      }
+     ],
+     "cmx6hwnlu871g": [
+      {
+       "rev": "29",
+       "md": "Done on every page: GitHub buttons now carry the GitHub mark and a brighter, solid look. Repo buttons read Star on GitHub, and the small ones in each page's close keep GitHub. HorizonUI's page and its Products panel get one they lacked, and the footer's GitHub link has the mark too. Live except on CRISP's pages, which ship with the CRISP move."
+      }
+     ],
+     "cmx6i2434q8vy": [
+      {
+       "rev": "30",
+       "md": "Done on all four product pages: the link buttons sit on the first row and the install command on its own row below, at every width. It's pushed."
+      }
+     ],
+     "cmx6ieb0286yl": [
+      {
+       "rev": "32",
+       "md": "You're right, one pasted screenshot was lazy. titan is now cut into its parts: the four stat cards in a row, then a GPU card (gauges, sparklines, VRAM map), the CPU threads and the memory map. Each piece sits in its own frame with a caption, next to a short note on what titan takes from HorizonUI. horizonui.dev got the same showcase, in light or dark to match the reader. Home keeps titan only as the thumbnail of its Selected work card."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "34",
+   "date": "2026-12-02",
+   "built": "2026-12-02T19:48:58+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "34",
+     "date": "2026-12-02"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "titan closes the page as a case study, with a rewritten intro; its frames no longer show a light rim"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ],
+     "cmx6hqxlq1587": [
+      {
+       "rev": "28",
+       "md": "Done: a Benchmark button sits between the install command and GitHub, and the line under it keeps the two headline numbers."
+      }
+     ],
+     "cmx6hrc9ie3m9": [
+      {
+       "rev": "28",
+       "md": "Not HorizonUI: the charts are plain SVG and CSS drawn by the page's own script (src/pages/crisp-benchmark.js) in the site's tokens, so nothing to update."
+      }
+     ],
+     "cmx6hwnlu871g": [
+      {
+       "rev": "29",
+       "md": "Done on every page: GitHub buttons now carry the GitHub mark and a brighter, solid look. Repo buttons read Star on GitHub, and the small ones in each page's close keep GitHub. HorizonUI's page and its Products panel get one they lacked, and the footer's GitHub link has the mark too. Live except on CRISP's pages, which ship with the CRISP move."
+      }
+     ],
+     "cmx6i2434q8vy": [
+      {
+       "rev": "30",
+       "md": "Done on all four product pages: the link buttons sit on the first row and the install command on its own row below, at every width. It's pushed."
+      }
+     ],
+     "cmx6ieb0286yl": [
+      {
+       "rev": "32",
+       "md": "You're right, one pasted screenshot was lazy. titan is now cut into its parts: the four stat cards in a row, then a GPU card (gauges, sparklines, VRAM map), the CPU threads and the memory map. Each piece sits in its own frame with a caption, next to a short note on what titan takes from HorizonUI. horizonui.dev got the same showcase, in light or dark to match the reader. Home keeps titan only as the thumbnail of its Selected work card."
+      }
+     ],
+     "cmx6jdopm73tn": [
+      {
+       "rev": "34",
+       "md": "Rewritten: titan is a home server with two RTX 3090s serving a local model. Its console is built on HorizonUI, and these are three of its panels running for real (GPU, memory and CPU), fed by a simulated machine that changes every half second."
+      }
+     ],
+     "cmx6jdue0p3xo": [
+      {
+       "rev": "34",
+       "md": "Moved to the end, after Install and before the close, under the eyebrow Case study: titan: a home AI server, watched live. horizonui.dev got the same move and title."
+      }
+     ],
+     "cmx6jeuafjc82": [
+      {
+       "rev": "34",
+       "md": "Fixed. The rim was the frame itself: the embedded page didn't declare a dark colour scheme, so the browser painted the frame white behind the rounded card corners. It now matches the host, and the frame stays see-through."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx6jdopm73tn",
+     "cmx6jdue0p3xo",
+     "cmx6jeuafjc82"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "35",
+   "date": "2026-12-02",
+   "built": "2026-12-02T19:58:31+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "35",
+     "date": "2026-12-02"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "titan: GPU and memory panels share one height; no white rim around the frames in any browser"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ],
+     "cmx6hqxlq1587": [
+      {
+       "rev": "28",
+       "md": "Done: a Benchmark button sits between the install command and GitHub, and the line under it keeps the two headline numbers."
+      }
+     ],
+     "cmx6hrc9ie3m9": [
+      {
+       "rev": "28",
+       "md": "Not HorizonUI: the charts are plain SVG and CSS drawn by the page's own script (src/pages/crisp-benchmark.js) in the site's tokens, so nothing to update."
+      }
+     ],
+     "cmx6hwnlu871g": [
+      {
+       "rev": "29",
+       "md": "Done on every page: GitHub buttons now carry the GitHub mark and a brighter, solid look. Repo buttons read Star on GitHub, and the small ones in each page's close keep GitHub. HorizonUI's page and its Products panel get one they lacked, and the footer's GitHub link has the mark too. Live except on CRISP's pages, which ship with the CRISP move."
+      }
+     ],
+     "cmx6i2434q8vy": [
+      {
+       "rev": "30",
+       "md": "Done on all four product pages: the link buttons sit on the first row and the install command on its own row below, at every width. It's pushed."
+      }
+     ],
+     "cmx6ieb0286yl": [
+      {
+       "rev": "32",
+       "md": "You're right, one pasted screenshot was lazy. titan is now cut into its parts: the four stat cards in a row, then a GPU card (gauges, sparklines, VRAM map), the CPU threads and the memory map. Each piece sits in its own frame with a caption, next to a short note on what titan takes from HorizonUI. horizonui.dev got the same showcase, in light or dark to match the reader. Home keeps titan only as the thumbnail of its Selected work card."
+      }
+     ],
+     "cmx6jdopm73tn": [
+      {
+       "rev": "34",
+       "md": "Rewritten: titan is a home server with two RTX 3090s serving a local model. Its console is built on HorizonUI, and these are three of its panels running for real (GPU, memory and CPU), fed by a simulated machine that changes every half second."
+      }
+     ],
+     "cmx6jdue0p3xo": [
+      {
+       "rev": "34",
+       "md": "Moved to the end, after Install and before the close, under the eyebrow Case study: titan: a home AI server, watched live. horizonui.dev got the same move and title."
+      }
+     ],
+     "cmx6jeuafjc82": [
+      {
+       "rev": "34",
+       "md": "Fixed. The rim was the frame itself: the embedded page didn't declare a dark colour scheme, so the browser painted the frame white behind the rounded card corners. It now matches the host, and the frame stays see-through."
+      }
+     ],
+     "cmx6jkpbkxc45": [
+      {
+       "rev": "35",
+       "md": "Done: GPU and memory now share the taller one's height, with the memory card stretched to match. When they stack on a phone, each keeps its own height. The white lines are gone too: the frames now paint the page's own background behind the cards. Checked in Chromium and WebKit."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx6jkpbkxc45"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "36",
+   "date": "2026-12-03",
+   "built": "2026-12-03T14:12:01+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "36",
+     "date": "2026-12-03"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "A2UI badge wherever HorizonUI is named: after the hero line, on the HorizonUI product card (now 131 components and an A2UI catalog) and on the HorizonUI website work card (now describing the live agent and the A2UI page, with a fresh screenshot of horizonui.dev)",
+     "HorizonUI page: A2UI badge beside the title (jumps to the new section); new 'Agents answer in HorizonUI' section with a live A2UI stage capture, 67 / 5 / 24 facts and links to the live page, playground and catalog; each install card names its A2UI renderer; a zgx card; versions current (native 0.3.0, GPUI v0.3.1, 131 components); an A2UI link in the closing row"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ],
+     "cmx6hqxlq1587": [
+      {
+       "rev": "28",
+       "md": "Done: a Benchmark button sits between the install command and GitHub, and the line under it keeps the two headline numbers."
+      }
+     ],
+     "cmx6hrc9ie3m9": [
+      {
+       "rev": "28",
+       "md": "Not HorizonUI: the charts are plain SVG and CSS drawn by the page's own script (src/pages/crisp-benchmark.js) in the site's tokens, so nothing to update."
+      }
+     ],
+     "cmx6hwnlu871g": [
+      {
+       "rev": "29",
+       "md": "Done on every page: GitHub buttons now carry the GitHub mark and a brighter, solid look. Repo buttons read Star on GitHub, and the small ones in each page's close keep GitHub. HorizonUI's page and its Products panel get one they lacked, and the footer's GitHub link has the mark too. Live except on CRISP's pages, which ship with the CRISP move."
+      }
+     ],
+     "cmx6i2434q8vy": [
+      {
+       "rev": "30",
+       "md": "Done on all four product pages: the link buttons sit on the first row and the install command on its own row below, at every width. It's pushed."
+      }
+     ],
+     "cmx6ieb0286yl": [
+      {
+       "rev": "32",
+       "md": "You're right, one pasted screenshot was lazy. titan is now cut into its parts: the four stat cards in a row, then a GPU card (gauges, sparklines, VRAM map), the CPU threads and the memory map. Each piece sits in its own frame with a caption, next to a short note on what titan takes from HorizonUI. horizonui.dev got the same showcase, in light or dark to match the reader. Home keeps titan only as the thumbnail of its Selected work card."
+      }
+     ],
+     "cmx6jdopm73tn": [
+      {
+       "rev": "34",
+       "md": "Rewritten: titan is a home server with two RTX 3090s serving a local model. Its console is built on HorizonUI, and these are three of its panels running for real (GPU, memory and CPU), fed by a simulated machine that changes every half second."
+      }
+     ],
+     "cmx6jdue0p3xo": [
+      {
+       "rev": "34",
+       "md": "Moved to the end, after Install and before the close, under the eyebrow Case study: titan: a home AI server, watched live. horizonui.dev got the same move and title."
+      }
+     ],
+     "cmx6jeuafjc82": [
+      {
+       "rev": "34",
+       "md": "Fixed. The rim was the frame itself: the embedded page didn't declare a dark colour scheme, so the browser painted the frame white behind the rounded card corners. It now matches the host, and the frame stays see-through."
+      }
+     ],
+     "cmx6jkpbkxc45": [
+      {
+       "rev": "35",
+       "md": "Done: GPU and memory now share the taller one's height, with the memory card stretched to match. When they stack on a phone, each keeps its own height. The white lines are gone too: the frames now paint the page's own background behind the cards. Checked in Chromium and WebKit."
+      }
+     ]
+    }
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
+  },
+  {
+   "rev": "37",
+   "date": "2026-12-03",
+   "built": "2026-12-03T14:37:29+00:00",
+   "head": {
+    "id": "website",
+    "title": "horizonloop.com: the built site",
+    "subtitle": "The approved design, built: Home, Work, Products, Contact and the 404, live from the Vite dev server.",
+    "meta": {
+     "org": "HorizonLoop",
+     "kind": "Website",
+     "type": "website",
+     "rev": "37",
+     "date": "2026-12-03"
+    },
+    "state": [
+     {
+      "label": "live from the dev server",
+      "kind": "ok"
+     }
+    ],
+    "tldr": "The site is built from design rev 2 and runs live here at 1440, 768 and 390 px. Check Home in Viewport mode to see the scroll fall into the black hole, then pick the closing line and the host. Approve, and I deploy.",
+    "emoji": "🕳️",
+    "changes": [
+     "HorizonUI page: the A2UI section leads, rewritten in A2UI terms, with a capture of horizonui.dev's sample surfaces; The components becomes 'Tactile, with real depth.' and shows the horizonui.dev home page"
+    ],
+    "threads": {
+     "cmx391j309g25": [
+      {
+       "rev": "2",
+       "md": "Agreed, it was off: the cal.com panel cropped the black hole, its grey profile card clashed with the page, and 'Book a call' appeared twice. Rebuilt: the hole sits whole on the right; the left holds the title, one line, and two rows (email with Copy, call with 15 and 30 minute buttons). The buttons open cal.com's booking modal over the page in the site's periwinkle; on phones the hole sits above the text."
+      }
+     ],
+     "cmx393yg3f4ju": [
+      {
+       "rev": "3",
+       "md": "Done: the nav logo itself starts at 76 px tall in the hero's top left (30 px on phones) and shrinks into its nav spot over the first half screen of scroll, so there is one logo, not two."
+      }
+     ],
+     "cmx394chgw1rq": [
+      {
+       "rev": "3",
+       "md": "Done with the 245×54 PNG you attached, so it looks soft at 620 px wide. Send the SVG (attach it here, or drop it at src/assets/tagline.svg) and I swap it in. Screen readers get 'HorizonLoop: your dreams, our journey!' as the page heading."
+      }
+     ],
+     "cmx393ucwltep": [
+      {
+       "rev": "3",
+       "md": "Used: the quote is now the hero line, bottom right, where 'the event horizon.' was."
+      }
+     ],
+     "cmx395a4n56md": [
+      {
+       "rev": "4",
+       "md": "Done: the renderer gained a roll angle, and Home sets it to 15° counter-clockwise. The disk now rises to the right. The tilt holds through the fall, the crossing and the closing return; Work and Contact keep a level disk."
+      }
+     ],
+     "cmx399boxiwhj": [
+      {
+       "rev": "5",
+       "md": "Added: each page now has a tablet and a phone frame beside it (12 frames plus the 404). The doc cannot pin a frame's width, so the copies open at 1440. Click Tablet or Mobile in each copy's title bar once; your browser keeps it from then on."
+      }
+     ],
+     "cmx39bsgmzbqo": [
+      {
+       "rev": "6",
+       "md": "Not hard: the camera already runs on distance, inclination and orbit angle, so the path is a new curve. Over the first 1.75 screens it orbits about 140° with the disk's flow and lifts over the disk mid-way. Then it skims the disk and plunges to the centre, where the shadow fills the screen and fades to black. Scroll Home in Viewport mode to see it."
+      }
+     ],
+     "cmx3gl3o9m8se": [
+      {
+       "rev": "10",
+       "md": "Updated: Contact's title now matches the new closing line, 'Let's build past the horizon.' Its lead reads 'Tell us what you want an agent to do, or pick a time to talk it through.' If you meant something else on Contact, point at it on the page."
+      }
+     ],
+     "cmx3h1luy5eh7": [
+      {
+       "rev": "11",
+       "md": "Done: the nav and the hero's logo, intro, quote and coordinates now share the content's 1440 px column. On a 2560 px screen they sit 560 px in from each edge, aligned with the sections below. The black hole and the dust ring still fill the whole screen."
+      }
+     ],
+     "cmx3h2wd36uzx": [
+      {
+       "rev": "12",
+       "md": "Done: the hole opens at 15° and rolls counter-clockwise to 45° over the fall, about 1.7 screens of scroll, then crosses at 45°. The closing return near the contact section stays at 15°."
+      }
+     ],
+     "cmx3hwbl288tf": [
+      {
+       "rev": "14",
+       "md": "Done: the tagline is now at most 500 px wide on desktop, down from 620, about 20% smaller. Phones keep the full-width version."
+      }
+     ],
+     "cmx3lxfb6onx2": [
+      {
+       "rev": "15",
+       "md": "Done, in two layers. The black hole's starfield now drifts slowly and steadily, so stars glide in straight lines and bend as they pass the hole; there are more of them, in three depths. Over it, 140 motes (70 on phones) glide down-left at constant speed, nearer ones larger and faster. Both fade with the hole as you cross."
+      }
+     ],
+     "cmx3m0aqa4gfd": [
+      {
+       "rev": "15",
+       "md": "Done: the hero logo is now 60 px tall (26 on phones), down from 76 (30). It still settles into the nav at 22 px as you scroll."
+      }
+     ],
+     "cmx5e7h82uvrr": [
+      {
+       "rev": "19",
+       "md": "Done. Our kit and Our tools are now one section, Our products: four equal cards in each product's own colour. HorizonUI's card says it ships on the web and natively; horizon-gpui, Native and Desktop are gone from Home."
+      }
+     ],
+     "cmx5e9yj6bglq": [
+      {
+       "rev": "20",
+       "md": "Done. HorizonUI has its own page now, /products/horizonui/: components, agent components, docs, native, and install for all four platforms. Every HorizonUI card opens it. All four product pages are on the board, after Products."
+      }
+     ],
+     "cmx5ec16ht1yz": [
+      {
+       "rev": "21",
+       "md": "Done. Each card keeps its category as a tag and now leads with the job, then examples: invoices, tickets and PR reviews; MCP and OpenAPI over your APIs for Claude, ChatGPT and Cursor; chat, approvals and diffs on every platform; IntelliJ, Claude Code and omp plugins like CRISP and Agent Cache Meter."
+      }
+     ],
+     "cmx5eocj9m9sn": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eoktxznw2": [
+      {
+       "rev": "22",
+       "md": "Done. The generic cards are gone. Each card in What we build is now a real product."
+      }
+     ],
+     "cmx5eorb77u7v": [
+      {
+       "rev": "22",
+       "md": "Merged into one section, What we build. It has four large cards, one per product, each showing its card art, the kind of work it is, what it does and its install line. Each card opens the product's page."
+      }
+     ],
+     "cmx5ew3b7ovw1": [
+      {
+       "rev": "23",
+       "md": "Agreed: both were HorizonUI, which its product card above already covers. I removed Selected work from Home. The Work page keeps both, and Home now runs hero, What we build, We build yours, close."
+      }
+     ],
+     "cmx5ewv9pnhrx": [
+      {
+       "rev": "24",
+       "md": "Fixed. The dev server only served public files by exact path, so /products/crisp/ was a 404 here while the live site worked. It now serves the folder's index.html, the same as GitHub Pages does."
+      }
+     ],
+     "cmx5ex9wnl0bv": [
+      {
+       "rev": "25",
+       "md": "Done. The card fills its grid cell now, so the mark, the line and the button sit in its centre, both ways."
+      }
+     ],
+     "cmx5f1jx47976": [
+      {
+       "rev": "26",
+       "md": "Got it. Selected work is back with the right-hand card only, the HorizonUI website, now one wide card. Apollo stays on the Work page."
+      }
+     ],
+     "cmx6hqxlq1587": [
+      {
+       "rev": "28",
+       "md": "Done: a Benchmark button sits between the install command and GitHub, and the line under it keeps the two headline numbers."
+      }
+     ],
+     "cmx6hrc9ie3m9": [
+      {
+       "rev": "28",
+       "md": "Not HorizonUI: the charts are plain SVG and CSS drawn by the page's own script (src/pages/crisp-benchmark.js) in the site's tokens, so nothing to update."
+      }
+     ],
+     "cmx6hwnlu871g": [
+      {
+       "rev": "29",
+       "md": "Done on every page: GitHub buttons now carry the GitHub mark and a brighter, solid look. Repo buttons read Star on GitHub, and the small ones in each page's close keep GitHub. HorizonUI's page and its Products panel get one they lacked, and the footer's GitHub link has the mark too. Live except on CRISP's pages, which ship with the CRISP move."
+      }
+     ],
+     "cmx6i2434q8vy": [
+      {
+       "rev": "30",
+       "md": "Done on all four product pages: the link buttons sit on the first row and the install command on its own row below, at every width. It's pushed."
+      }
+     ],
+     "cmx6ieb0286yl": [
+      {
+       "rev": "32",
+       "md": "You're right, one pasted screenshot was lazy. titan is now cut into its parts: the four stat cards in a row, then a GPU card (gauges, sparklines, VRAM map), the CPU threads and the memory map. Each piece sits in its own frame with a caption, next to a short note on what titan takes from HorizonUI. horizonui.dev got the same showcase, in light or dark to match the reader. Home keeps titan only as the thumbnail of its Selected work card."
+      }
+     ],
+     "cmx6jdopm73tn": [
+      {
+       "rev": "34",
+       "md": "Rewritten: titan is a home server with two RTX 3090s serving a local model. Its console is built on HorizonUI, and these are three of its panels running for real (GPU, memory and CPU), fed by a simulated machine that changes every half second."
+      }
+     ],
+     "cmx6jdue0p3xo": [
+      {
+       "rev": "34",
+       "md": "Moved to the end, after Install and before the close, under the eyebrow Case study: titan: a home AI server, watched live. horizonui.dev got the same move and title."
+      }
+     ],
+     "cmx6jeuafjc82": [
+      {
+       "rev": "34",
+       "md": "Fixed. The rim was the frame itself: the embedded page didn't declare a dark colour scheme, so the browser painted the frame white behind the rounded card corners. It now matches the host, and the frame stays see-through."
+      }
+     ],
+     "cmx6jkpbkxc45": [
+      {
+       "rev": "35",
+       "md": "Done: GPU and memory now share the taller one's height, with the memory card stretched to match. When they stack on a phone, each keeps its own height. The white lines are gone too: the frames now paint the page's own background behind the cards. Checked in Chromium and WebKit."
+      }
+     ],
+     "cmx7nnw8m5pqm": [
+      {
+       "rev": "37",
+       "md": "Done: the components section now shows the current horizonui.dev home page (hero, install card and the live IDE), uncropped. The home page's HorizonUI website card uses the same fresh capture."
+      }
+     ],
+     "cmx7noqf6jwps": [
+      {
+       "rev": "37",
+       "md": "Done: A2UI is the first section after the hero. The text now uses A2UI's own terms: an A2UI catalog, createSurface, updateComponents as a flat adjacency list, JSON Pointer bindings into the data model, updateDataModel, inputs writing back to bound paths, and actions with their event context. The picture is the samples gallery from horizonui.dev/a2ui/ with Preview on (API health, deploy approval, upgrade plan, pipeline, PR review, incident), shown whole."
+      }
+     ],
+     "cmx7npp6lf24g": [
+      {
+       "rev": "37",
+       "md": "Done: 'Tactile, with real depth.' The body leads with the materials: keys that press, wells that sink, trays and cards that lift, across window chrome, dock panels, the editor surface, grids and settings."
+      }
+     ]
+    },
+    "resolves": [
+     "cmx7nnw8m5pqm",
+     "cmx7noqf6jwps",
+     "cmx7npp6lf24g"
+    ]
+   },
+   "sections": [
+    {
+     "id": "brief",
+     "title": "Brief",
+     "lead": "Show what HorizonLoop builds first, take client work second, and get a visitor to hello@ or cal.com in one click.",
+     "blocks": [
+      "5b72603f1a877df7",
+      "0429a3a8132c791e"
+     ]
+    },
+    {
+     "id": "pages",
+     "title": "Pages",
+     "lead": "Five live pages. Home is the one to scroll; the others read top to bottom.",
+     "blocks": [
+      "d4d8217fe1e1efd1"
+     ]
+    }
+   ]
   }
  ],
  "blocks": {
@@ -9012,6 +11463,538 @@
      "choice": "gh"
     }
    ]
+  },
+  "d4d8217fe1e1efd1": {
+   "type": "board",
+   "id": "site",
+   "targets": [
+    "web"
+   ],
+   "breakpoints": [
+    1440,
+    768,
+    390
+   ],
+   "artboards": [
+    {
+     "id": "home",
+     "title": "Home: the black hole, what we build, work, client work",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/",
+     "source": [
+      "index.html",
+      "src/pages/home.js",
+      "src/lib/blackhole.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": "#hero",
+       "source": [
+        "index.html#hero",
+        "src/pages/home.js"
+       ]
+      },
+      {
+       "id": "products",
+       "title": "What we build: the four products",
+       "sel": "#products",
+       "source": "index.html#products"
+      },
+      {
+       "id": "work",
+       "title": "Selected work",
+       "sel": "#work",
+       "source": "index.html#work"
+      },
+      {
+       "id": "services",
+       "title": "Client work",
+       "sel": "#services",
+       "source": "index.html#services"
+      },
+      {
+       "id": "close",
+       "title": "Contact close",
+       "sel": "#close",
+       "source": "index.html#close",
+       "decision": "close-line",
+       "variants": {
+        "a": [
+         {
+          "sel": "h2",
+          "html": "Bring us<br>the hard one."
+         }
+        ],
+        "b": [
+         {
+          "sel": "h2",
+          "html": "Let's build past<br>the horizon."
+         }
+        ],
+        "c": []
+       }
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "work",
+     "title": "Work",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/work/",
+     "source": [
+      "work/index.html",
+      "src/pages/work.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-work",
+       "source": "work/index.html"
+      },
+      {
+       "id": "cases",
+       "title": "Case studies",
+       "sel": ".cases",
+       "source": "work/index.html"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "products",
+     "title": "Products: every product; HorizonUI one of them",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/",
+     "source": [
+      "products/index.html",
+      "src/pages/products.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "band",
+       "title": "Header",
+       "sel": ".band-products",
+       "source": "products/index.html"
+      },
+      {
+       "id": "index",
+       "title": "All products",
+       "sel": ".products.index",
+       "source": "products/index.html"
+      },
+      {
+       "id": "horizonui",
+       "title": "HorizonUI",
+       "sel": "#horizonui",
+       "source": "products/index.html#horizonui"
+      },
+      {
+       "id": "runtimes",
+       "title": "HorizonUI platforms",
+       "sel": ".runtimes",
+       "source": "products/index.html"
+      },
+      {
+       "id": "crisp",
+       "title": "CRISP",
+       "sel": "#crisp",
+       "source": "products/index.html#crisp"
+      },
+      {
+       "id": "cache-meter",
+       "title": "Agent Cache Meter",
+       "sel": "#cache-meter",
+       "source": "products/index.html#cache-meter"
+      },
+      {
+       "id": "collective",
+       "title": "Agent Collective",
+       "sel": "#collective",
+       "source": "products/index.html#collective"
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "p-horizonui",
+     "title": "HorizonUI",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/horizonui/",
+     "source": [
+      "products/horizonui/index.html",
+      "src/styles/product.css"
+     ],
+     "sections": [
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": ".pd-hero",
+       "source": "products/horizonui/index.html"
+      },
+      {
+       "id": "components",
+       "title": "The components",
+       "sel": "#components",
+       "source": "products/horizonui/index.html#components"
+      },
+      {
+       "id": "agents",
+       "title": "Agent components",
+       "sel": "#agents",
+       "source": "products/horizonui/index.html#agents"
+      },
+      {
+       "id": "docs",
+       "title": "Docs",
+       "sel": "#docs",
+       "source": "products/horizonui/index.html#docs"
+      },
+      {
+       "id": "native",
+       "title": "Native",
+       "sel": "#native",
+       "source": "products/horizonui/index.html#native"
+      },
+      {
+       "id": "platforms",
+       "title": "Install",
+       "sel": "#platforms",
+       "source": "products/horizonui/index.html#platforms"
+      }
+     ]
+    },
+    {
+     "id": "p-crisp",
+     "title": "CRISP",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/crisp/",
+     "source": [
+      "products/crisp/index.html",
+      "src/styles/crisp.css",
+      "src/pages/crisp.js"
+     ],
+     "sections": [
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": ".pd-hero",
+       "source": "products/crisp/index.html"
+      },
+      {
+       "id": "stands",
+       "title": "Five letters",
+       "sel": "#stands",
+       "source": "products/crisp/index.html#stands"
+      },
+      {
+       "id": "example",
+       "title": "Before and after",
+       "sel": "#example",
+       "source": "products/crisp/index.html#example"
+      },
+      {
+       "id": "rules",
+       "title": "Ten rules",
+       "sel": "#rules",
+       "source": "products/crisp/index.html#rules"
+      },
+      {
+       "id": "depths",
+       "title": "Depths",
+       "sel": "#depths",
+       "source": "products/crisp/index.html#depths"
+      },
+      {
+       "id": "benchmark",
+       "title": "Benchmark",
+       "sel": "#benchmark",
+       "source": "products/crisp/index.html#benchmark"
+      },
+      {
+       "id": "install",
+       "title": "Install",
+       "sel": "#install",
+       "source": "products/crisp/index.html#install"
+      }
+     ]
+    },
+    {
+     "id": "p-crisp-bench",
+     "title": "CRISP benchmark",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/crisp/benchmark/",
+     "source": [
+      "products/crisp/benchmark/index.html",
+      "src/pages/crisp-benchmark.js",
+      "src/styles/crisp.css"
+     ],
+     "sections": [
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": ".pd-hero",
+       "source": "products/crisp/benchmark/index.html"
+      },
+      {
+       "id": "bench",
+       "title": "Results",
+       "sel": "#bench",
+       "source": "products/crisp/benchmark/index.html#bench"
+      },
+      {
+       "id": "method",
+       "title": "How we measure",
+       "sel": "#method",
+       "source": "products/crisp/benchmark/index.html#method"
+      }
+     ]
+    },
+    {
+     "id": "p-meter",
+     "title": "Agent Cache Meter",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/agent-cache-meter/",
+     "source": [
+      "products/agent-cache-meter/index.html",
+      "src/styles/product.css"
+     ],
+     "sections": [
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": ".pd-hero",
+       "source": "products/agent-cache-meter/index.html"
+      },
+      {
+       "id": "why",
+       "title": "Why it matters",
+       "sel": "#why",
+       "source": "products/agent-cache-meter/index.html#why"
+      },
+      {
+       "id": "compact",
+       "title": "Continue or /compact",
+       "sel": "#compact",
+       "source": "products/agent-cache-meter/index.html#compact"
+      },
+      {
+       "id": "meter",
+       "title": "The meter",
+       "sel": "#meter",
+       "source": "products/agent-cache-meter/index.html#meter"
+      },
+      {
+       "id": "cache",
+       "title": "Cache panel",
+       "sel": "#cache",
+       "source": "products/agent-cache-meter/index.html#cache"
+      },
+      {
+       "id": "claude-code",
+       "title": "Claude Code",
+       "sel": "#claude-code",
+       "source": "products/agent-cache-meter/index.html#claude-code"
+      },
+      {
+       "id": "tern",
+       "title": "Tern",
+       "sel": "#tern",
+       "source": "products/agent-cache-meter/index.html#tern"
+      },
+      {
+       "id": "settings",
+       "title": "Settings",
+       "sel": "#settings",
+       "source": "products/agent-cache-meter/index.html#settings"
+      },
+      {
+       "id": "install",
+       "title": "Install",
+       "sel": "#install",
+       "source": "products/agent-cache-meter/index.html#install"
+      }
+     ]
+    },
+    {
+     "id": "p-collective",
+     "title": "Agent Collective",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/products/agent-collective/",
+     "source": [
+      "products/agent-collective/index.html",
+      "src/styles/product.css"
+     ],
+     "sections": [
+      {
+       "id": "hero",
+       "title": "Hero",
+       "sel": ".pd-hero",
+       "source": "products/agent-collective/index.html"
+      },
+      {
+       "id": "ask",
+       "title": "Ask another session",
+       "sel": "#ask",
+       "source": "products/agent-collective/index.html#ask"
+      },
+      {
+       "id": "collective",
+       "title": "The collective",
+       "sel": "#collective",
+       "source": "products/agent-collective/index.html#collective"
+      },
+      {
+       "id": "callsigns",
+       "title": "Callsigns",
+       "sel": "#callsigns",
+       "source": "products/agent-collective/index.html#callsigns"
+      },
+      {
+       "id": "rules",
+       "title": "Rules",
+       "sel": "#rules",
+       "source": "products/agent-collective/index.html#rules"
+      },
+      {
+       "id": "cli",
+       "title": "CLI",
+       "sel": "#cli",
+       "source": "products/agent-collective/index.html#cli"
+      },
+      {
+       "id": "how",
+       "title": "How it works",
+       "sel": "#how",
+       "source": "products/agent-collective/index.html#how"
+      },
+      {
+       "id": "install",
+       "title": "Install",
+       "sel": "#install",
+       "source": "products/agent-collective/index.html#install"
+      }
+     ]
+    },
+    {
+     "id": "contact",
+     "title": "Contact",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/contact/",
+     "source": [
+      "contact/index.html",
+      "src/pages/contact.js"
+     ],
+     "sections": [
+      {
+       "id": "nav",
+       "title": "Nav",
+       "sel": "header.hl-nav",
+       "source": "src/partials/nav.html"
+      },
+      {
+       "id": "copy",
+       "title": "Title and lead",
+       "sel": ".contact-copy",
+       "source": "contact/index.html"
+      },
+      {
+       "id": "email",
+       "title": "Email",
+       "sel": "#email",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "call",
+       "title": "Book a call",
+       "sel": "#call",
+       "source": [
+        "contact/index.html",
+        "src/pages/contact.js"
+       ]
+      },
+      {
+       "id": "footer",
+       "title": "Footer",
+       "sel": "footer.hl-foot",
+       "source": "src/partials/footer.html"
+      }
+     ]
+    },
+    {
+     "id": "not-found",
+     "title": "404",
+     "device": "page",
+     "fidelity": "hifi",
+     "url": "http://127.0.0.1:4321/404.html",
+     "source": [
+      "404.html",
+      "src/pages/lost.js"
+     ],
+     "sections": [
+      {
+       "id": "lost",
+       "title": "Lost page",
+       "sel": "main.lost",
+       "source": "404.html"
+      }
+     ]
+    }
+   ],
+   "root": "..",
+   "viewport": {
+    "1440": 900,
+    "768": 1024,
+    "390": 844
+   }
   }
  }
 }

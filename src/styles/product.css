@@ -24,6 +24,11 @@
 .pd-hero .hl-actions::after { content: ""; flex-basis: 100%; order: 1; }
 .pd-hero .hl-actions .pd-cmd { order: 2; }
 .pd-hero .vis { box-shadow: 0 40px 120px -40px color-mix(in oklab, var(--a1) 60%, transparent); }
+/* The A2UI badge beside the product name, and the renderer line under each install. */
+.pd-h1-badge { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.pd-h1-badge .a2ui-badge { height: 26px; padding: 0 11px; font-size: 12px; }
+.pd-a2ui { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin: 0; font-size: 14px; line-height: 22px; color: var(--muted); }
+.pd-a2ui code { font-family: var(--mono); font-size: .9em; color: var(--fg); }
 .pd-also { margin: 0; font-size: 14px; line-height: 22px; color: var(--subtle); }
 .pd-also a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 4px; }
 .pd-also a:hover { color: var(--fg); text-decoration-color: var(--a2); }
